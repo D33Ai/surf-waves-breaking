@@ -1,0 +1,236 @@
+{
+  "build": "v4-hifi",
+  "checks": {
+    "initial": {
+      "build": "v4-hifi-embedded-dual-wave",
+      "preset": "deathpeak",
+      "graphics": {
+        "build": "v4-hifi",
+        "quality": "high",
+        "visualParticleBudget": 48000,
+        "visualParticlesEnabled": true,
+        "surfaceVertices": 144231,
+        "surfacePointStudy": false,
+        "reflection": 1.15,
+        "microDetail": 0.72,
+        "pixelRatio": 1,
+        "physicalReplayUnchanged": true
+      },
+      "peak": {
+        "h": 1.8178764363993147,
+        "x": -0.23587500000000006,
+        "z": 31.827194525593516,
+        "t": 9.502838617253435
+      },
+      "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "graphics_opens": true,
+    "quality_balanced": {
+      "build": "v4-hifi",
+      "quality": "balanced",
+      "visualParticleBudget": 16000,
+      "visualParticlesEnabled": true,
+      "surfaceVertices": 49059,
+      "surfacePointStudy": false,
+      "reflection": 1.15,
+      "microDetail": 0.72,
+      "pixelRatio": 1,
+      "physicalReplayUnchanged": true
+    },
+    "quality_high": {
+      "build": "v4-hifi",
+      "quality": "high",
+      "visualParticleBudget": 48000,
+      "visualParticlesEnabled": true,
+      "surfaceVertices": 144231,
+      "surfacePointStudy": false,
+      "reflection": 1.15,
+      "microDetail": 0.72,
+      "pixelRatio": 1,
+      "physicalReplayUnchanged": true
+    },
+    "quality_ultra": {
+      "build": "v4-hifi",
+      "quality": "ultra",
+      "visualParticleBudget": 96000,
+      "visualParticlesEnabled": true,
+      "surfaceVertices": 299863,
+      "surfacePointStudy": false,
+      "reflection": 1.15,
+      "microDetail": 0.72,
+      "pixelRatio": 1,
+      "physicalReplayUnchanged": true
+    },
+    "density_50_percent": 24000,
+    "surface_particle_study": {
+      "graphics": {
+        "build": "v4-hifi",
+        "quality": "high",
+        "visualParticleBudget": 48000,
+        "visualParticlesEnabled": true,
+        "surfaceVertices": 144231,
+        "surfacePointStudy": true,
+        "reflection": 1.15,
+        "microDetail": 0.72,
+        "pixelRatio": 1,
+        "physicalReplayUnchanged": true
+      },
+      "cloud": true,
+      "water": false
+    },
+    "six_preset_switches": [
+      "wedge",
+      "deathpeak",
+      "wedge",
+      "deathpeak",
+      "wedge",
+      "deathpeak"
+    ],
+    "wedge_peak_unchanged_m": 1.6319519737724022,
+    "wedge_bookmarks": [
+      {
+        "time": 8.333306244517654,
+        "playing": false,
+        "preset": "wedge",
+        "phase": "Mushy whitewash \u00b7 diagnostic foam"
+      },
+      {
+        "time": 9.233306244517655,
+        "playing": false,
+        "preset": "wedge",
+        "phase": "Overturning lip \u00b7 kinematic reconstruction"
+      },
+      {
+        "time": 9.633306244517655,
+        "playing": false,
+        "preset": "wedge",
+        "phase": "Slab barrel \u00b7 kinematic reconstruction"
+      }
+    ],
+    "identical_render_after_rewind": true,
+    "particle_toggle_changes_pixels": {
+      "different": true,
+      "affected_bbox": [
+        0,
+        438,
+        1440,
+        741
+      ]
+    },
+    "appearance_sliders": {
+      "build": "v4-hifi",
+      "quality": "high",
+      "visualParticleBudget": 48000,
+      "visualParticlesEnabled": true,
+      "surfaceVertices": 144231,
+      "surfacePointStudy": false,
+      "reflection": 0.3,
+      "microDetail": 0,
+      "pixelRatio": 1,
+      "physicalReplayUnchanged": true
+    },
+    "no_particles_in_still_water": true,
+    "numerical_mode": {
+      "fx": false,
+      "cosmetics": 0,
+      "preset": "wedge"
+    },
+    "wire_and_reef_toggles": true,
+    "playback_advances": {
+      "from": 9.1275,
+      "to": 9.273349999999999
+    },
+    "gl_error_after_desktop": 0,
+    "mobile_default": {
+      "build": "v4-hifi",
+      "quality": "balanced",
+      "visualParticleBudget": 16000,
+      "visualParticlesEnabled": true,
+      "surfaceVertices": 49059,
+      "surfacePointStudy": false,
+      "reflection": 1.15,
+      "microDetail": 0.72,
+      "pixelRatio": 1,
+      "physicalReplayUnchanged": true
+    },
+    "mobile_layout": {
+      "viewport": 390,
+      "scroll": 390,
+      "graphics": {
+        "x": 12,
+        "y": 122,
+        "width": 366,
+        "height": 566,
+        "top": 122,
+        "right": 378,
+        "bottom": 688,
+        "left": 12
+      },
+      "presets": [
+        {
+          "x": 20,
+          "y": 73,
+          "width": 171.5,
+          "height": 38,
+          "top": 73,
+          "right": 191.5,
+          "bottom": 111,
+          "left": 20
+        },
+        {
+          "x": 198.5,
+          "y": 73,
+          "width": 171.5,
+          "height": 38,
+          "top": 73,
+          "right": 370,
+          "bottom": 111,
+          "left": 198.5
+        }
+      ]
+    },
+    "mobile_switch_and_particle_view": true,
+    "gl_error_after_mobile": 0,
+    "errors": [],
+    "mobile_hero_and_banks_separated": {
+      "stats": {
+        "x": 15,
+        "y": 240.140625,
+        "width": 232,
+        "height": 29,
+        "top": 240.140625,
+        "right": 247,
+        "bottom": 269.140625,
+        "left": 15
+      },
+      "banks": {
+        "x": 15,
+        "y": 300,
+        "width": 190,
+        "height": 39,
+        "top": 300,
+        "right": 205,
+        "bottom": 339,
+        "left": 15
+      },
+      "overflow": false,
+      "toastCapturesClicks": false
+    },
+    "mobile_buttons_not_blocked_by_toast": true,
+    "immutable_numerical_and_engine_tags": {
+      "meta": true,
+      "wedgeMeta": true,
+      "kernelSource": true,
+      "recipeSource": true,
+      "poolSource": true,
+      "replay": true,
+      "wedgeReplay": true,
+      "engineURL": true
+    }
+  },
+  "browser": "Chromium WebGL2 / Mesa software renderer; desktop and mobile viewport emulation, not a physical device",
+  "errors": [],
+  "all_passed": true,
+  "htmlSha256": "7966071700f5cfac78edc8d2ee78e52d0d7dfefceb1931f0c7a19fa950ad0290",
+  "htmlBytes": 17697048
+}

@@ -1,0 +1,407 @@
+{
+  "parts": [
+    {
+      "part": 150,
+      "time_s": 9.75011631746961,
+      "surface": {
+        "part": 150,
+        "time_s": 9.75011631746961,
+        "source_water_particles": 26705290,
+        "fluid_particles": 26705290,
+        "available": true,
+        "vertex_file": "surface/frame_0150.vertices.bin",
+        "index_file": "surface/frame_0150.indices.bin",
+        "vertex_count": 2007118,
+        "index_count": 12043128,
+        "triangle_count": 4014376,
+        "bytes_vertices": 56199304,
+        "bytes_indices": 48172512,
+        "vertex_sha256": "32b3df09861307a11b62aa4f7768fe10918267f17668b3b62465170e55a11f29",
+        "index_sha256": "31b9cc2c5e75d975e1f5c998a2fe07463cceafdcdb7812d6bdbe2664c2619c67",
+        "bounds": {
+          "xmin": -98.77408599853516,
+          "xmax": 98.94815063476562,
+          "ymin": -42.756988525390625,
+          "ymax": 70.9814224243164,
+          "zmin": -3.5083494186401367,
+          "zmax": 2.0520081520080566
+        },
+        "mesh_area_m2": 25568.78560774568,
+        "enclosed_mesh_volume_m3": 26712.981689039712,
+        "open_or_nonmanifold_edges": 0,
+        "unreferenced_vertices_removed": 0,
+        "exact_duplicate_position_count": 0,
+        "normal_length_range": [
+          0.9999999403953552,
+          1.0
+        ],
+        "speed_range_m_s": [
+          1.9667684682644904e-05,
+          11.257040023803711
+        ],
+        "grid_spacing_m": 0.12,
+        "conversion_pipeline": "native-isosurface-aligned-two-tiles-exact-merge-v3",
+        "native_tiles": [
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:150",
+              "-last:150",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:-100.8:-43.2:-4.2:0.0:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0150/tile0.vtk"
+            ],
+            "bounds": [
+              -98.77408599853516,
+              0.0,
+              -42.756988525390625,
+              70.9814224243164,
+              -3.5083494186401367,
+              1.979451298713684
+            ],
+            "points": 1108219,
+            "triangles": 2215544,
+            "sha256": "c25be309b406e8b0810555483fd93821b363fb8b50d1536b691806ab98e8a227"
+          },
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:150",
+              "-last:150",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:0.0:-43.2:-4.2:100.8:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0150/tile1.vtk"
+            ],
+            "bounds": [
+              0.0,
+              98.94815063476562,
+              -14.989038467407227,
+              70.93222045898438,
+              -3.50813627243042,
+              2.0520081520080566
+            ],
+            "points": 899827,
+            "triangles": 1798848,
+            "sha256": "f9b663fd532c213f8b7475bab485c3e94d9f0b2889a8efc21794cec6043333fe"
+          }
+        ],
+        "vtk_exact_merged": true,
+        "vtk_sha256": "49edb59a718e250248eab506797afdeba91d783c483b48f44c48d33ac878052b",
+        "tile_bounds": [
+          [
+            -100.8,
+            -43.2,
+            -4.2,
+            0.0,
+            73.2,
+            8.04
+          ],
+          [
+            0.0,
+            -43.2,
+            -4.2,
+            100.8,
+            73.2,
+            8.04
+          ]
+        ],
+        "tile_seam_boundary_points": 0,
+        "reconstruction_note": "All native fluid input in each tile; common 0.12 m grid; adjacent output limits meet at x=0. Appended native triangles, exact coincident merge only. No spatial particle filter, smoothing, hole fill or simulated data change.",
+        "northeast_top_counts": {
+          "30": 22598,
+          "40": 23362,
+          "50": 19435,
+          "60": 11288,
+          "70": 7507,
+          "80": 3612
+        }
+      }
+    },
+    {
+      "part": 158,
+      "time_s": 10.27011061442507,
+      "surface": {
+        "part": 158,
+        "time_s": 10.27011061442507,
+        "source_water_particles": 26705290,
+        "fluid_particles": 26705290,
+        "available": true,
+        "vertex_file": "surface/frame_0158.vertices.bin",
+        "index_file": "surface/frame_0158.indices.bin",
+        "vertex_count": 2022340,
+        "index_count": 12134748,
+        "triangle_count": 4044916,
+        "bytes_vertices": 56625520,
+        "bytes_indices": 48538992,
+        "vertex_sha256": "1662b78650ec312949dcea4c3cc82ad882442aeb39a870d474e522712865f6f3",
+        "index_sha256": "d535bac3a17aefd3dae6a11feb4cea73d742e32284a707a403009a88ba7b8474",
+        "bounds": {
+          "xmin": -98.77408599853516,
+          "xmax": 98.94815826416016,
+          "ymin": -42.756988525390625,
+          "ymax": 71.37039947509766,
+          "zmin": -3.5096778869628906,
+          "zmax": 1.883920669555664
+        },
+        "mesh_area_m2": 25784.052148343635,
+        "enclosed_mesh_volume_m3": 26715.417847912795,
+        "open_or_nonmanifold_edges": 0,
+        "unreferenced_vertices_removed": 0,
+        "exact_duplicate_position_count": 0,
+        "normal_length_range": [
+          0.9999999403953552,
+          1.0
+        ],
+        "speed_range_m_s": [
+          2.0229152141837403e-05,
+          11.20744800567627
+        ],
+        "grid_spacing_m": 0.12,
+        "conversion_pipeline": "native-isosurface-aligned-two-tiles-exact-merge-v3",
+        "native_tiles": [
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:158",
+              "-last:158",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:-100.8:-43.2:-4.2:0.0:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0158/tile0.vtk"
+            ],
+            "bounds": [
+              -98.77408599853516,
+              0.0,
+              -42.756988525390625,
+              71.37039947509766,
+              -3.5096778869628906,
+              1.883920669555664
+            ],
+            "points": 1118111,
+            "triangles": 2235428,
+            "sha256": "f588e6129875841e5b4612e0e0ce3665cfea876337f6892aa69294e8b4930852"
+          },
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:158",
+              "-last:158",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:0.0:-43.2:-4.2:100.8:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0158/tile1.vtk"
+            ],
+            "bounds": [
+              0.0,
+              98.94815826416016,
+              -14.98908519744873,
+              71.31575012207031,
+              -3.508234739303589,
+              1.8185299634933472
+            ],
+            "points": 905169,
+            "triangles": 1809496,
+            "sha256": "ca8fbaa5f7efe2a0873a2a8c96f7d4bb36c1f0479561fe2b66280ba995cffb61"
+          }
+        ],
+        "vtk_exact_merged": true,
+        "vtk_sha256": "77e33cb31c3d3427194dbcc5959c015cfebe1ed71230316cf6886468e4326fb6",
+        "tile_bounds": [
+          [
+            -100.8,
+            -43.2,
+            -4.2,
+            0.0,
+            73.2,
+            8.04
+          ],
+          [
+            0.0,
+            -43.2,
+            -4.2,
+            100.8,
+            73.2,
+            8.04
+          ]
+        ],
+        "tile_seam_boundary_points": 0,
+        "reconstruction_note": "All native fluid input in each tile; common 0.12 m grid; adjacent output limits meet at x=0. Appended native triangles, exact coincident merge only. No spatial particle filter, smoothing, hole fill or simulated data change.",
+        "northeast_top_counts": {
+          "30": 21013,
+          "40": 22966,
+          "50": 19582,
+          "60": 11384,
+          "70": 7309,
+          "80": 3794
+        }
+      }
+    },
+    {
+      "part": 166,
+      "time_s": 10.79003028715403,
+      "surface": {
+        "part": 166,
+        "time_s": 10.79003028715403,
+        "source_water_particles": 26705290,
+        "fluid_particles": 26705290,
+        "available": true,
+        "vertex_file": "surface/frame_0166.vertices.bin",
+        "index_file": "surface/frame_0166.indices.bin",
+        "vertex_count": 2034489,
+        "index_count": 12207366,
+        "triangle_count": 4069122,
+        "bytes_vertices": 56965692,
+        "bytes_indices": 48829464,
+        "vertex_sha256": "b5c1021baf337f5f170d55c4764f71da34c64ee92b32c846479d3be261bdf556",
+        "index_sha256": "3f5125737b173be9cc0b2c14115191f1260a9c47d70ade2c0d870463e212ce88",
+        "bounds": {
+          "xmin": -98.77398681640625,
+          "xmax": 98.94818878173828,
+          "ymin": -42.757041931152344,
+          "ymax": 71.72496032714844,
+          "zmin": -3.5120060443878174,
+          "zmax": 1.8653346300125122
+        },
+        "mesh_area_m2": 25981.698228877536,
+        "enclosed_mesh_volume_m3": 26715.57445958979,
+        "open_or_nonmanifold_edges": 0,
+        "unreferenced_vertices_removed": 0,
+        "exact_duplicate_position_count": 0,
+        "normal_length_range": [
+          0.9999998807907104,
+          1.0
+        ],
+        "speed_range_m_s": [
+          3.417164407437667e-05,
+          11.374665260314941
+        ],
+        "grid_spacing_m": 0.12,
+        "conversion_pipeline": "native-isosurface-aligned-two-tiles-exact-merge-v3",
+        "native_tiles": [
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:166",
+              "-last:166",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:-100.8:-43.2:-4.2:0.0:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0166/tile0.vtk"
+            ],
+            "bounds": [
+              -98.77398681640625,
+              0.0,
+              -42.757041931152344,
+              71.72496032714844,
+              -3.5120060443878174,
+              1.7584108114242554
+            ],
+            "points": 1125353,
+            "triangles": 2249876,
+            "sha256": "2a2eb14a410377897379c2c2528edbfffa0eb8084434402de6fd6f4c1263816a"
+          },
+          {
+            "command": [
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64",
+              "-dirdata",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim/data",
+              "-first:166",
+              "-last:166",
+              "-filexml",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml",
+              "-onlytype:+fluid,-bound",
+              "-threads:3",
+              "-distnode:0.12",
+              "-vars:vel",
+              "-iso_limits:0.0:-43.2:-4.2:100.8:73.2:8.04",
+              "-saveiso",
+              "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/surface_repair_20261003/staging/0166/tile1.vtk"
+            ],
+            "bounds": [
+              0.0,
+              98.94818878173828,
+              -14.989089965820312,
+              71.6333236694336,
+              -3.509063959121704,
+              1.8653346300125122
+            ],
+            "points": 910085,
+            "triangles": 1819248,
+            "sha256": "c8ebeb11b3066567d3f458313aca141ee52a4317ddf505a134b087ad9ab3f5dd"
+          }
+        ],
+        "vtk_exact_merged": true,
+        "vtk_sha256": "81657be69d8371db1dab3b3a2bacf014763695e229eb137679e888bc3582c09f",
+        "tile_bounds": [
+          [
+            -100.8,
+            -43.2,
+            -4.2,
+            0.0,
+            73.2,
+            8.04
+          ],
+          [
+            0.0,
+            -43.2,
+            -4.2,
+            100.8,
+            73.2,
+            8.04
+          ]
+        ],
+        "tile_seam_boundary_points": 0,
+        "reconstruction_note": "All native fluid input in each tile; common 0.12 m grid; adjacent output limits meet at x=0. Appended native triangles, exact coincident merge only. No spatial particle filter, smoothing, hole fill or simulated data change.",
+        "northeast_top_counts": {
+          "30": 20158,
+          "40": 22889,
+          "50": 19807,
+          "60": 11472,
+          "70": 7084,
+          "80": 3934
+        }
+      }
+    }
+  ],
+  "source_saved_states": 201,
+  "full_resolution": true,
+  "mesh_smoothing": false,
+  "mesh_decimation": false
+}

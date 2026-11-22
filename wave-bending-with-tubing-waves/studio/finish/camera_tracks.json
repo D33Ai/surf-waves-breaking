@@ -1,0 +1,8650 @@
+{
+  "kind": "camera_only",
+  "source_water_modified": false,
+  "frames": {
+    "0": {
+      "time_s": 0.0,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "1": {
+      "time_s": 0.06503233898881654,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "2": {
+      "time_s": 0.1300344288932667,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "3": {
+      "time_s": 0.1950426065135308,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "4": {
+      "time_s": 0.2601273655572307,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "5": {
+      "time_s": 0.3250631391890704,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "6": {
+      "time_s": 0.3901078906671929,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "7": {
+      "time_s": 0.4551259518276641,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "8": {
+      "time_s": 0.5200706250389998,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "9": {
+      "time_s": 0.5850720596819279,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "10": {
+      "time_s": 0.650118879423264,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "11": {
+      "time_s": 0.7151238729801971,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "12": {
+      "time_s": 0.7800707629195,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "13": {
+      "time_s": 0.8451277380509526,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "14": {
+      "time_s": 0.9101132342121713,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "15": {
+      "time_s": 0.975082741907718,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "16": {
+      "time_s": 1.040101765114269,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "17": {
+      "time_s": 1.105115209187188,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "18": {
+      "time_s": 1.17010447727236,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "19": {
+      "time_s": 1.235032676324292,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "20": {
+      "time_s": 1.300022863809966,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "21": {
+      "time_s": 1.365082935509161,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "22": {
+      "time_s": 1.430033679948186,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "23": {
+      "time_s": 1.495033164519178,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "24": {
+      "time_s": 1.560076819327128,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "25": {
+      "time_s": 1.625035112913049,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "26": {
+      "time_s": 1.690144013893617,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "27": {
+      "time_s": 1.755145793615479,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "28": {
+      "time_s": 1.820071768133478,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "29": {
+      "time_s": 1.885103043737248,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "30": {
+      "time_s": 1.950116923813169,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "31": {
+      "time_s": 2.015136343752676,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "32": {
+      "time_s": 2.080136903771322,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.0,
+            41.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -23.0,
+          0.39999999999999997,
+          -40.65
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "33": {
+      "time_s": 2.145090808655407,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.0639206171035767,
+            61.0329704284668,
+            0.362708181142807
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -22.38516879658548,
+          0.39872250408984156,
+          -41.161840755813806
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "34": {
+      "time_s": 2.21012967350429,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.1883838176727295,
+            60.92078399658203,
+            0.4048832654953003
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -21.767566635929946,
+          0.3974460259836,
+          -41.670334552980755
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "35": {
+      "time_s": 2.275042275626135,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2755699157714844,
+            60.855247497558594,
+            0.46526670455932617
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -21.148157112869132,
+          0.39617065618922787,
+          -42.176625196952635
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "36": {
+      "time_s": 2.340102479094035,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.296344518661499,
+            60.78661346435547,
+            0.5289664268493652
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -20.52758930087027,
+          0.39489408415567245,
+          -42.681495438772046
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "37": {
+      "time_s": 2.405098131511854,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.361240267753601,
+            60.702613830566406,
+            0.5880370736122131
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -19.90512072629671,
+          0.39469908635711765,
+          -43.18402189145311
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "38": {
+      "time_s": 2.470064226616677,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.318935513496399,
+            60.606693267822266,
+            0.6531873941421509
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -19.281767868357843,
+          0.39641689436713656,
+          -43.6854481209576
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "39": {
+      "time_s": 2.535065809732017,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2973017692565918,
+            60.56578063964844,
+            0.7430436015129089
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -18.65807534966389,
+          0.4008607288989171,
+          -44.18643504140548
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "40": {
+      "time_s": 2.600013280476477,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.3792271614074707,
+            60.51414489746094,
+            0.8362487554550171
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -18.032613634883525,
+          0.4082083346281412,
+          -44.685177115060846
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "41": {
+      "time_s": 2.665135312847251,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.276766300201416,
+            60.45818328857422,
+            0.9478188753128052
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -17.407590940994066,
+          0.4192011420474153,
+          -45.18440230503848
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "42": {
+      "time_s": 2.730134005368903,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.1703370809555054,
+            60.42827606201172,
+            1.090765118598938
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -16.78353537007906,
+          0.43504155903375097,
+          -45.684705938444885
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "43": {
+      "time_s": 2.795073781647522,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2781317234039307,
+            60.357025146484375,
+            1.2259472608566284
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -16.156901667981046,
+          0.45554251421178654,
+          -46.181606244574525
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "44": {
+      "time_s": 2.860005574338566,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2019468545913696,
+            60.25751495361328,
+            1.3564627170562744
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -15.529600887112817,
+          0.47702456381565334,
+          -46.67762262723434
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "45": {
+      "time_s": 2.925097396309753,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.3008025884628296,
+            60.184322357177734,
+            1.475555419921875
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -14.899552379826055,
+          0.49847397938099125,
+          -47.17014552115668
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "46": {
+      "time_s": 2.990084179303753,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2414467334747314,
+            59.985687255859375,
+            1.5296872854232788
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -14.266622030166365,
+          0.5201007420507912,
+          -47.65895167457139
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "47": {
+      "time_s": 3.055082018883029,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.2014662027359009,
+            59.77919006347656,
+            1.5526068210601807
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -13.630216173634198,
+          0.5419024660940767,
+          -48.14321634456116
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "48": {
+      "time_s": 3.120009065632943,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.1093618869781494,
+            59.55403137207031,
+            1.5592889785766602
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -12.990587040562659,
+          0.5639515358701304,
+          -48.62320427216785
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "49": {
+      "time_s": 3.18511653398596,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            1.0003128051757812,
+            59.280330657958984,
+            1.5587142705917358
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -12.346751122952545,
+          0.5863186074921433,
+          -49.09751959481956
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "50": {
+      "time_s": 3.250062556252835,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            0.7665359973907471,
+            58.99601745605469,
+            1.5667341947555542
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -11.700297642193757,
+          0.609176983687138,
+          -49.56823754843146
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "51": {
+      "time_s": 3.315002217902979,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.0,
+            40.0,
+            0.6
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            0.4232594072818756,
+            58.73113250732422,
+            1.5653444528579712
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.0,
+          0.39999999999999997,
+          -39.65
+        ],
+        "right": [
+          -11.053480900643258,
+          0.6326957996458817,
+          -50.03842364791325
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "52": {
+      "time_s": 3.380081623239575,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.391542434692383,
+            56.98786926269531,
+            0.35981976985931396
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -0.28928396105766296,
+            58.43967056274414,
+            1.5735927820205688
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          24.672999619102285,
+          0.39785107311113393,
+          -40.380113780862935
+        ],
+        "right": [
+          -10.413164288346437,
+          0.657519463999822,
+          -50.51735832164732
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "53": {
+      "time_s": 3.445087707392564,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.568265914916992,
+            56.85714340209961,
+            0.3927108645439148
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -1.1123870611190796,
+            58.14929962158203,
+            1.5864238739013672
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          24.35047371417052,
+          0.3956788297449916,
+          -41.11221508669889
+        ],
+        "right": [
+          -9.783608699927216,
+          0.6840858797678881,
+          -51.010261949797254
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "54": {
+      "time_s": 3.510065888443006,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.763463973999023,
+            56.87285232543945,
+            0.4505043923854828
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -1.272396445274353,
+            63.07213592529297,
+            0.6095188856124878
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          24.036047298103014,
+          0.3934983819707483,
+          -41.84783134163515
+        ],
+        "right": [
+          -9.313391355262274,
+          0.6689169286171507,
+          -51.657305651333125
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "55": {
+      "time_s": 3.575111800019488,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.730220794677734,
+            56.713706970214844,
+            0.49435660243034363
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -1.2572095394134521,
+            62.904056549072266,
+            0.5688835382461548
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          23.717298205059624,
+          0.3912996107558252,
+          -42.58158482959222
+        ],
+        "right": [
+          -8.83791632723925,
+          0.651208988558767,
+          -52.30043077647239
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "56": {
+      "time_s": 3.640082227704867,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.705856323242188,
+            56.623661041259766,
+            0.5553787350654602
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -1.1921125650405884,
+            62.792266845703125,
+            0.5161375403404236
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          23.395694234069428,
+          0.38937789272368245,
+          -43.31409229907164
+        ],
+        "right": [
+          -8.35646381522834,
+          0.6322420063169703,
+          -52.93905721834825
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "57": {
+      "time_s": 3.705050808664617,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.728084564208984,
+            56.53093719482422,
+            0.6125785708427429
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -4.1772050857543945,
+            57.08824920654297,
+            1.6650123596191406
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          23.07320834826209,
+          0.39069800678770206,
+          -44.04621326636729
+        ],
+        "right": [
+          -7.766114964533201,
+          0.6912531772933427,
+          -53.47571904499789
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "58": {
+      "time_s": 3.770060860788194,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.793766021728516,
+            56.48725128173828,
+            0.6827820539474487
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -4.536491870880127,
+            56.817195892333984,
+            1.6674716472625732
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          22.753089795994672,
+          0.3962815154313238,
+          -44.77935236430535
+        ],
+        "right": [
+          -7.181143931717572,
+          0.7562318120481082,
+          -54.017555429704586
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "59": {
+      "time_s": 3.835038292240015,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.82839584350586,
+            56.35169219970703,
+            0.7415938973426819
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -5.049641132354736,
+            56.555606842041016,
+            1.663307785987854
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          22.431640035847366,
+          0.405766496784984,
+          -45.51186863499834
+        ],
+        "right": [
+          -6.625475631412468,
+          0.8328151830536421,
+          -54.58796556927213
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "60": {
+      "time_s": 3.900142711369385,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.86025619506836,
+            56.309078216552734,
+            0.821245014667511
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -5.269639492034912,
+            56.24999237060547,
+            1.6549776792526245
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          22.110999242170355,
+          0.4208803453263976,
+          -46.24464489895102
+        ],
+        "right": [
+          -6.19160806681165,
+          0.9023143244764766,
+          -55.007814145698795
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "61": {
+      "time_s": 3.965065572988451,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.922718048095703,
+            56.223140716552734,
+            0.8952798843383789
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -5.643877983093262,
+            55.94045639038086,
+            1.6480295658111572
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.792000481343855,
+          0.4417798763894078,
+          -46.97799542918367
+        ],
+        "right": [
+          -6.016334440021765,
+          0.9495737406440041,
+          -55.19425966399705
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "62": {
+      "time_s": 4.030025113891706,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.936519622802734,
+            56.17416763305664,
+            0.986907422542572
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -5.749226093292236,
+            55.615814208984375,
+            1.6349451541900635
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.472574198996547,
+          0.4703736661262007,
+          -47.71090009237955
+        ],
+        "right": [
+          -5.9308597690683165,
+          0.9817101436379229,
+          -55.217157118393
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "63": {
+      "time_s": 4.095132838637173,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.868528366088867,
+            56.07831954956055,
+            1.079096794128418
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.047671318054199,
+            55.30624771118164,
+            1.6231520175933838
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.144923547355543,
+          0.5075314619588451,
+          -48.43977892228757
+        ],
+        "right": [
+          -5.968239464743799,
+          1.0035628976737876,
+          -55.133666108085364
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "64": {
+      "time_s": 4.160044020447178,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            17.99113655090332,
+            56.03692626953125,
+            1.1726336479187012
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.264998912811279,
+            54.95810317993164,
+            1.6149808168411255
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.826251068667208,
+          0.5545274279546212,
+          -49.17206249475575
+        ],
+        "right": [
+          -6.063202488125392,
+          1.0184227704181756,
+          -54.96548597107617
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "65": {
+      "time_s": 4.225067717236808,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.01948356628418,
+            55.93482971191406,
+            1.2577497959136963
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.373837947845459,
+            54.610755920410156,
+            1.6026262044906616
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.506283141854194,
+          0.6110106712355377,
+          -49.903109804469324
+        ],
+        "right": [
+          -6.162605835235813,
+          1.0285274838843594,
+          -54.73997235486304
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "66": {
+      "time_s": 4.290031800099144,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.123241424560547,
+            55.838134765625,
+            1.338843584060669
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.746152400970459,
+            54.272666931152344,
+            1.5921136140823364
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.19313857319664,
+          0.6686962430002371,
+          -50.637012287044804
+        ],
+        "right": [
+          -6.3493407362709,
+          1.0353986890413645,
+          -54.47843461927562
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "67": {
+      "time_s": 4.355040727581359,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.11407470703125,
+            55.72086715698242,
+            1.4176398515701294
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.8666462898254395,
+            53.912506103515625,
+            1.5844268798828125
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.87231582758087,
+          0.7275356659853037,
+          -51.36749889759858
+        ],
+        "right": [
+          -6.514878513408353,
+          1.0400711085481278,
+          -54.18533749423242
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "68": {
+      "time_s": 4.420044749055909,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.10997772216797,
+            55.55611038208008,
+            1.473625659942627
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -6.841078758239746,
+            53.55002975463867,
+            1.5729880332946777
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.53949505212549,
+          0.788433645421735,
+          -52.09242769929281
+        ],
+        "right": [
+          -6.619262591754398,
+          1.0432483538127268,
+          -53.87003901756242
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "69": {
+      "time_s": 4.485131006873916,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.2474422454834,
+            55.36391067504883,
+            1.4938424825668335
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -7.219440460205078,
+            53.1915283203125,
+            1.5666415691375732
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.216999195526352,
+          0.8537205014570224,
+          -52.82162866535458
+        ],
+        "right": [
+          -6.811319509658616,
+          1.0454088805926542,
+          -53.540915594442446
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "70": {
+      "time_s": 4.550116808992301,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.25217056274414,
+            55.11923599243164,
+            1.506474256515503
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -7.364708423614502,
+            52.82149887084961,
+            1.5542902946472168
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.908254033036044,
+          0.9165299409907752,
+          -53.44486301001924
+        ],
+        "right": [
+          -6.988403962124499,
+          1.046878038803005,
+          -53.198702242892736
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "71": {
+      "time_s": 4.615108341705723,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.452486038208008,
+            54.891868591308594,
+            1.5013837814331055
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -7.7675018310546875,
+            52.45941162109375,
+            1.544487476348877
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.762408274691072,
+          0.9592403598737271,
+          -53.795904796031834
+        ],
+        "right": [
+          -7.23771528018216,
+          1.0478770663860435,
+          -52.85012924391706
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "72": {
+      "time_s": 4.680008946771809,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.615341186523438,
+            54.6213493347168,
+            1.4923386573791504
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -7.995135307312012,
+            52.0936279296875,
+            1.5378105640411377
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.71534680647743,
+          0.9882834447141344,
+          -53.94804704841102
+        ],
+        "right": [
+          -7.480089688863712,
+          1.0485564051425096,
+          -52.4960488233636
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "73": {
+      "time_s": 4.745116282853479,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.734834671020508,
+            54.317047119140625,
+            1.4859181642532349
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -8.155980110168457,
+            51.7297248840332,
+            1.531175971031189
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.721582923131216,
+          1.0080327424056115,
+          -53.954127071044496
+        ],
+        "right": [
+          -7.696374623681231,
+          1.0490183554969066,
+          -52.13882516277787
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "74": {
+      "time_s": 4.810090246349787,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.8865966796875,
+            54.010013580322266,
+            1.480070948600769
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -8.607266426086426,
+            51.39187240600586,
+            1.524430513381958
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.774387325229227,
+          1.0214622648358158,
+          -53.86001075401338
+        ],
+        "right": [
+          -7.987860000450893,
+          1.0493324817378964,
+          -51.787800280610824
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "75": {
+      "time_s": 4.875058150318019,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            18.965229034423828,
+            53.658443450927734,
+            1.4725184440612793
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -8.686993598937988,
+            51.0305061340332,
+            1.5085208415985107
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.8354566721715,
+          1.0305943400883548,
+          -53.68350921702597
+        ],
+        "right": [
+          -8.211582751966764,
+          1.0495460875817695,
+          -51.433466153705986
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "76": {
+      "time_s": 4.940059874048271,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            19.26957893371582,
+            53.377716064453125,
+            1.4597201347351074
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -9.282917022705078,
+            50.6572380065918,
+            1.4958174228668213
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          18.974375795865683,
+          1.0368041512600812,
+          -53.47365540820266
+        ],
+        "right": [
+          -8.554409718603024,
+          1.0496913395556033,
+          -51.07307314662945
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "77": {
+      "time_s": 5.00504523839071,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            19.559444427490234,
+            53.061439514160156,
+            1.451348900794983
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -9.634350776672363,
+            50.26209259033203,
+            1.4774750471115112
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.16159775798554,
+          1.0410268228568553,
+          -53.22974632210906
+        ],
+        "right": [
+          -8.899990857185212,
+          1.0497901108978103,
+          -50.70155936861428
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "78": {
+      "time_s": 5.070019896363602,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            19.667346954345703,
+            52.715511322021484,
+            1.4451861381530762
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -9.965688705444336,
+            49.86936950683594,
+            1.4607839584350586
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.32343750082079,
+          1.0438982395426617,
+          -52.95319112208104
+        ],
+        "right": [
+          -9.241014168628132,
+          1.049857275410511,
+          -50.32325861284521
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "79": {
+      "time_s": 5.135038667787684,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            19.901405334472656,
+            52.359397888183594,
+            1.4374902248382568
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -10.344465255737305,
+            49.48777770996094,
+            1.4499610662460327
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.508387207589386,
+          1.04585080288901,
+          -52.65117728723386
+        ],
+        "right": [
+          -9.594118516503068,
+          1.0499029472791475,
+          -49.943904723922245
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "80": {
+      "time_s": 5.200129374389337,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            20.18917465209961,
+            52.009483337402344,
+            1.428153395652771
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -11.174579620361328,
+            49.121768951416016,
+            1.4434088468551636
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.726239189832658,
+          1.0471785459645266,
+          -52.33383522328777
+        ],
+        "right": [
+          -10.099866069737711,
+          1.0499340041498202,
+          -49.56882127672025
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "81": {
+      "time_s": 5.265033638699379,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            20.484041213989258,
+            51.67146301269531,
+            1.4215844869613647
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -12.142852783203125,
+            48.764957427978516,
+            1.4401897192001343
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          19.968735837562768,
+          1.048081411255878,
+          -52.00987611589819
+        ],
+        "right": [
+          -10.753621818046643,
+          1.0499551228218778,
+          -49.19958484512289
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "82": {
+      "time_s": 5.33005325900153,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            20.643024444580078,
+            51.28623580932617,
+            1.4108929634094238
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -13.069324493408203,
+            48.442996978759766,
+            1.4417023658752441
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.18450819180831,
+          1.0486953596539972,
+          -51.66631121779514
+        ],
+        "right": [
+          -11.475441032832116,
+          1.0499691113230003,
+          -48.854654386956604
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "83": {
+      "time_s": 5.395093591333926,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            20.988664627075195,
+            50.94847106933594,
+            1.405045986175537
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -14.110681533813477,
+            48.125030517578125,
+            1.4471555948257446
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.441838251093714,
+          1.0491128445647182,
+          -51.3246023702882
+        ],
+        "right": [
+          -12.215723850164842,
+          1.0499777884653045,
+          -48.5513701138948
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "84": {
+      "time_s": 5.460111134824992,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            21.29878044128418,
+            50.595027923583984,
+            1.3964108228683472
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -15.02052116394043,
+            47.76007080078125,
+            1.4569618701934814
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          20.716059751954663,
+          1.0493967343040085,
+          -50.97913854734285
+        ],
+        "right": [
+          -12.956726527039882,
+          1.0499836565565872,
+          -48.24984891591762
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "85": {
+      "time_s": 5.525127432525862,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            21.64105796813965,
+            50.2115592956543,
+            1.3898769617080688
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -16.065336227416992,
+            47.46722412109375,
+            1.4694079160690308
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.012059181133857,
+          1.0495897793267257,
+          -50.62151318680251
+        ],
+        "right": [
+          -13.70838861604541,
+          1.0499876084025896,
+          -47.97598014453938
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "86": {
+      "time_s": 5.590147434983454,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            21.95444107055664,
+            49.80474853515625,
+            1.3817156553268433
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -17.12434959411621,
+            47.177978515625,
+            1.4836254119873047
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.313621385749148,
+          1.0497210499421734,
+          -50.248148498275704
+        ],
+        "right": [
+          -14.466710399349525,
+          1.049990359259027,
+          -47.72113102651285
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "87": {
+      "time_s": 5.655013212675716,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            22.401615142822266,
+            49.389652252197266,
+            1.374741792678833
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -18.081262588500977,
+            46.87751388549805,
+            1.496024489402771
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          21.661779388012544,
+          1.049810313960678,
+          -49.8614296995306
+        ],
+        "right": [
+          -15.2263623351243,
+          1.04999238540422,
+          -47.47027462043653
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "88": {
+      "time_s": 5.720111014650321,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            22.99359130859375,
+            48.97378158569336,
+            1.3671705722808838
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -18.931800842285156,
+            46.572044372558594,
+            1.504319429397583
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          22.08795920259853,
+          1.0498710134932612,
+          -49.465382303102686
+        ],
+        "right": [
+          -15.98450204111645,
+          1.0499939433648755,
+          -47.21488435790542
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "89": {
+      "time_s": 5.785010376083945,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            23.716806411743164,
+            48.4522590637207,
+            1.3589069843292236
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -19.562803268432617,
+            46.217830657958984,
+            1.5097678899765015
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          22.609190309524813,
+          1.0499122891754176,
+          -49.02918286650045
+        ],
+        "right": [
+          -16.733207709218505,
+          1.0499952106246055,
+          -46.93303364821987
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "90": {
+      "time_s": 5.850075488186526,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.05912971496582,
+            47.75633239746094,
+            1.3640538454055786
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -20.196157455444336,
+            45.885005950927734,
+            1.5155997276306152
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          23.27613967976748,
+          1.0499361667778957,
+          -48.58739271613178
+        ],
+        "right": [
+          -17.475036224814104,
+          1.0499962365982696,
+          -46.633550003510884
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "91": {
+      "time_s": 5.915061834429626,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.995281219482422,
+            47.18295669555664,
+            1.367580533027649
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -21.069393157958984,
+            45.56892395019531,
+            1.528064250946045
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          23.94835997456658,
+          1.049951947489107,
+          -48.15366483483847
+        ],
+        "right": [
+          -18.219457028731476,
+          1.0499970160296377,
+          -46.34056934426115
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "92": {
+      "time_s": 5.980015638699968,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            27.33745002746582,
+            46.533912658691406,
+            1.3805475234985352
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -21.69559669494629,
+            45.215049743652344,
+            1.532810091972351
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          24.640023270938602,
+          1.0499617542978859,
+          -47.75166746624558
+        ],
+        "right": [
+          -18.95586198928481,
+          1.0499976481706872,
+          -46.02798698059991
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "93": {
+      "time_s": 6.045106780665402,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            28.735980987548828,
+            45.93507766723633,
+            1.3963433504104614
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -22.407697677612305,
+            44.865623474121094,
+            1.536643147468567
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          25.347186236031824,
+          1.0499683573797487,
+          -47.37760792451865
+        ],
+        "right": [
+          -19.68861739809223,
+          1.049998147416829,
+          -45.70694257422718
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "94": {
+      "time_s": 6.110011798754255,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            29.729772567749023,
+            45.4132194519043,
+            1.4089441299438477
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -23.173824310302734,
+            44.5234375,
+            1.5462217330932617
+          ],
+          "kind": "elevated-region"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.054603612260514,
+          1.049973464989206,
+          -47.004029745573966
+        ],
+        "right": [
+          -20.420868337172056,
+          1.0499985366493196,
+          -45.38474921269321
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "95": {
+      "time_s": 6.175093169928155,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.75154685974121,
+            44.94541931152344,
+            1.4241808652877808
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -12.567098617553711,
+            39.74179458618164,
+            1.0770848989486694
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.766462407710733,
+          1.049977486579382,
+          -46.6389858368123
+        ],
+        "right": [
+          -19.784976941001666,
+          1.035998343312901,
+          -44.899521300405574
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "96": {
+      "time_s": 6.24007317464189,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            31.38092803955078,
+            44.56221008300781,
+            1.4380029439926147
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -13.44816780090332,
+            39.486873626708984,
+            1.06532883644104
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          27.47451649766225,
+          1.049980941089789,
+          -46.2666158518632
+        ],
+        "right": [
+          -19.193231243203453,
+          1.0200608353015426,
+          -44.361392110549
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "97": {
+      "time_s": 6.305050604310768,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            32.216915130615234,
+            44.122371673583984,
+            1.4470033645629883
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -14.51210880279541,
+            39.25119400024414,
+            1.079703688621521
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.18255904399343,
+          1.049983786594851,
+          -45.89422391777122
+        ],
+        "right": [
+          -18.672636187040986,
+          1.0044514942537746,
+          -43.75415481264047
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "98": {
+      "time_s": 6.370096710285711,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            32.60972595214844,
+            43.79515838623047,
+            1.4530103206634521
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -14.786712646484375,
+            38.83964538574219,
+            1.0847563743591309
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.882586647897565,
+          1.049986350273021,
+          -45.506975478438456
+        ],
+        "right": [
+          -18.19761686571604,
+          0.9898198387348609,
+          -43.11061572367636
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "99": {
+      "time_s": 6.435025090297295,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.05063247680664,
+            43.46519470214844,
+            1.4575817584991455
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -15.688511848449707,
+            38.58993911743164,
+            1.0782197713851929
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          29.5764600076093,
+          1.0499886226045418,
+          -45.10880496135164
+        ],
+        "right": [
+          -17.831331195070423,
+          0.97352817089634,
+          -42.39958169563078
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "100": {
+      "time_s": 6.500049057896291,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.38658905029297,
+            43.11268997192383,
+            1.4592136144638062
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -16.387859344482422,
+            38.283302307128906,
+            1.0783566236495972
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.25767329991743,
+          1.0499906567700337,
+          -44.689342864877375
+        ],
+        "right": [
+          -17.585357108552845,
+          0.9573105117941234,
+          -41.6385076280821
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "101": {
+      "time_s": 6.56509874994969,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.5589599609375,
+            42.81399154663086,
+            1.4618384838104248
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -17.059104919433594,
+            37.99197006225586,
+            1.074873685836792
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.921033247433947,
+          1.0499925341969816,
+          -44.242181171496384
+        ],
+        "right": [
+          -17.480938862709507,
+          0.940953508560059,
+          -40.84552006299662
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "102": {
+      "time_s": 6.630036629637792,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.750205993652344,
+            42.48051452636719,
+            1.4610509872436523
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -17.725364685058594,
+            37.64381790161133,
+            1.0857555866241455
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          31.562142404033253,
+          1.049994225997061,
+          -43.76366361766824
+        ],
+        "right": [
+          -17.535857826492716,
+          0.9285513300726426,
+          -40.04750371392491
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "103": {
+      "time_s": 6.695019866935787,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.90341567993164,
+            42.116905212402344,
+            1.458131194114685
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -18.299840927124023,
+            37.34117126464844,
+            1.0638567209243774
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.17083651844343,
+          1.049995727146731,
+          -43.24453793435046
+        ],
+        "right": [
+          -17.72982152976012,
+          0.9121263516124312,
+          -39.27154733506243
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "104": {
+      "time_s": 6.760136646423712,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.874755859375,
+            41.75098419189453,
+            1.458213210105896
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -18.84296226501465,
+            36.99127197265625,
+            1.0614210367202759
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.71383514861569,
+          1.0499970888035983,
+          -42.6570411363769
+        ],
+        "right": [
+          -18.041563255692598,
+          0.8979260246656181,
+          -38.5349229755499
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "105": {
+      "time_s": 6.825006508312763,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.96132278442383,
+            41.41151428222656,
+            1.454211950302124
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -19.67813491821289,
+            36.752689361572266,
+            1.0586282014846802
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.113031192074295,
+          1.049998020386447,
+          -42.14647254304879
+        ],
+        "right": [
+          -18.528604880389185,
+          0.8862310429624591,
+          -37.90037299074502
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "106": {
+      "time_s": 6.890101022977378,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.88822937011719,
+            41.027469635009766,
+            1.4527958631515503
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -20.060073852539062,
+            36.39651107788086,
+            1.0471949577331543
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.361094609048024,
+          1.049998653862784,
+          -41.6763916124763
+        ],
+        "right": [
+          -19.018674951477145,
+          0.8737394956890816,
+          -37.30713717862849
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "107": {
+      "time_s": 6.955024748110938,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.970191955566406,
+            40.63220977783203,
+            1.448829174041748
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -20.57140350341797,
+            36.07487487792969,
+            1.0357598066329956
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.5560057599339,
+          1.0499990846266931,
+          -41.23025342539013
+        ],
+        "right": [
+          -19.515548088098207,
+          0.8615859951911341,
+          -36.80081324240487
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "108": {
+      "time_s": 7.020021738489048,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.972408294677734,
+            40.25611877441406,
+            1.4457273483276367
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -21.216835021972656,
+            35.76836395263672,
+            1.0422528982162476
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.689254571051926,
+          1.0499993775461514,
+          -40.80653033707779
+        ],
+        "right": [
+          -20.05995990693803,
+          0.8553994041591704,
+          -36.35842946967906
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "109": {
+      "time_s": 7.085136699107838,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.95747756958008,
+            39.834957122802734,
+            1.4399670362472534
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -21.633241653442383,
+            35.412052154541016,
+            1.0428270101547241
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.775085930580936,
+          1.049999576731383,
+          -40.38362690850977
+        ],
+        "right": [
+          -20.563410065819422,
+          0.8513762380777475,
+          -35.94358872883488
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "110": {
+      "time_s": 7.150049003270074,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.06886672973633,
+            39.392547607421875,
+            1.4374884366989136
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -22.138683319091797,
+            35.06178665161133,
+            1.0364052057266235
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.86909578631066,
+          1.0499997121773406,
+          -39.954481532161644
+        ],
+        "right": [
+          -21.067497506866584,
+          0.8465855077253879,
+          -35.549412064123345
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "111": {
+      "time_s": 7.215036645296983,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.154293060302734,
+            38.945457458496094,
+            1.4346717596054077
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -22.56376838684082,
+            34.701499938964844,
+            1.0238436460494995
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.960358913988124,
+          1.0499998042805916,
+          -39.51959382858867
+        ],
+        "right": [
+          -21.54630418845834,
+          0.8393081119891036,
+          -35.16608018407263
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "112": {
+      "time_s": 7.28010121209965,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            21.464780807495117,
+            36.33564376831055,
+            1.0021861791610718
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -22.99567985534668,
+            34.34082794189453,
+            1.019060492515564
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.19069331718804,
+          1.0347357148525325,
+          -39.301920043588495
+        ],
+        "right": [
+          -22.01010440186261,
+          0.832828873757571,
+          -34.78999946657564
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "113": {
+      "time_s": 7.345025322815795,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            21.92580795288086,
+            36.018218994140625,
+            1.003204345703125
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -23.462499618530273,
+            33.988826751708984,
+            1.0188997983932495
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.42946941677973,
+          1.0190899975468573,
+          -39.05637293002951
+        ],
+        "right": [
+          -22.474870871196263,
+          0.8283715696409881,
+          -34.42162419781831
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "114": {
+      "time_s": 7.410061334947446,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            22.126813888549805,
+            35.64372253417969,
+            0.9729130864143372
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -23.66678810119629,
+            33.60810089111328,
+            1.0022802352905273
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          31.67820480592001,
+          1.001138897382646,
+          -38.78200230027354
+        ],
+        "right": [
+          -22.856284384796272,
+          0.8200223426488407,
+          -34.0492967396727
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "115": {
+      "time_s": 7.475016175935052,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            22.679685592651367,
+            35.40050506591797,
+            1.0225502252578735
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -24.182687759399414,
+            33.281455993652344,
+            1.0158823728561401
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.93934700151313,
+          0.9864751920494973,
+          -38.475613461356474
+        ],
+        "right": [
+          -23.28073346466928,
+          0.8186975523151765,
+          -33.69158770094619
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "116": {
+      "time_s": 7.540073777698325,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            22.866708755493164,
+            35.03435516357422,
+            1.0015532970428467
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -24.37960433959961,
+            32.8889274597168,
+            0.9919812083244324
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.215384168579433,
+          0.9698911987005463,
+          -38.1356093618294
+        ],
+        "right": [
+          -23.632372144646986,
+          0.8101483222381384,
+          -33.32273642375278
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "117": {
+      "time_s": 7.605094893709402,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            23.273279190063477,
+            34.69087219238281,
+            0.9940716028213501
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -24.717296600341797,
+            32.52519607543945,
+            0.9922147393226624
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          29.513587052445178,
+          0.9521170962158144,
+          -37.751988599791545
+        ],
+        "right": [
+          -23.979547970469326,
+          0.804409575705186,
+          -32.955523512292515
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "118": {
+      "time_s": 7.670107279053492,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            23.651397705078125,
+            34.339622497558594,
+            0.9727320671081543
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -25.1378116607666,
+            32.16539001464844,
+            0.9954858422279358
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.840544531495862,
+          0.9315217614258502,
+          -37.32002841970653
+        ],
+        "right": [
+          -24.350192351364456,
+          0.801553980992466,
+          -32.59068079304641
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "119": {
+      "time_s": 7.73505232856365,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            23.951641082763672,
+            34.02238082885742,
+            1.0110257863998413
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -25.615711212158203,
+            31.802459716796875,
+            0.9956092834472656
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.199473589333614,
+          0.915721394524206,
+          -36.841720573731806
+        ],
+        "right": [
+          -24.755158386818454,
+          0.799651677778002,
+          -32.226450048646555
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "120": {
+      "time_s": 7.800081803094412,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            24.352846145629883,
+            33.65013122558594,
+            0.9966047406196594
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -26.221874237060547,
+            31.44774627685547,
+            1.0102500915527344
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          27.611086718517345,
+          0.8975011025206951,
+          -36.29999286425928
+        ],
+        "right": [
+          -25.224507458895925,
+          0.8030431701859163,
+          -31.865264841673408
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "121": {
+      "time_s": 7.865137715478445,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            24.605274200439453,
+            33.283390045166016,
+            0.9848824739456177
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -26.721057891845703,
+            31.092056274414062,
+            1.0330268144607544
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          27.0784480763833,
+          0.8775447569261317,
+          -35.70342114084615
+        ],
+        "right": [
+          -25.703403597439856,
+          0.8126379363538645,
+          -31.505838100150417
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "122": {
+      "time_s": 7.930104139504708,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.260032653808594,
+            33.01485061645508,
+            1.0244489908218384
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -27.148048400878906,
+            30.725242614746094,
+            1.0431220531463623
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.667683123571372,
+          0.8655508640083833,
+          -35.01703327668035
+        ],
+        "right": [
+          -26.165689934540353,
+          0.8223928537274638,
+          -31.14404754482103
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "123": {
+      "time_s": 7.995124997179788,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.610780715942383,
+            32.654239654541016,
+            1.016961693763733
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -27.442129135131836,
+            30.289836883544922,
+            1.0231395959854126
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.377306636135867,
+          0.8522013319407071,
+          -34.271712348798815
+        ],
+        "right": [
+          -26.574150478729628,
+          0.8226318112500075,
+          -30.758700133212677
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "124": {
+      "time_s": 8.06013429931154,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            25.813236236572266,
+            32.22714614868164,
+            0.9810943007469177
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -27.957963943481445,
+            29.893695831298828,
+            1.0171700716018677
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.196804108275515,
+          0.8294470819586945,
+          -33.50545116476132
+        ],
+        "right": [
+          -27.01697078745021,
+          0.8208840545626028,
+          -30.369898756600247
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "125": {
+      "time_s": 8.12506234440349,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            26.41160011291504,
+            31.928319931030273,
+            1.0514143705368042
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -28.426055908203125,
+            29.501087188720703,
+            1.031371831893921
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.265538829760164,
+          0.8364766143036897,
+          -32.88876916996738
+        ],
+        "right": [
+          -27.467878026091142,
+          0.8242401433086246,
+          -29.979879054878793
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "126": {
+      "time_s": 8.190093832377935,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            26.705202102661133,
+            31.504920959472656,
+            1.0355827808380127
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -28.787242889404297,
+            29.10530662536621,
+            1.0354262590408325
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.406231077088474,
+          0.836190587594673,
+          -32.333937742609066
+        ],
+        "right": [
+          -27.890074782351352,
+          0.8278197003429312,
+          -29.588015877434767
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "127": {
+      "time_s": 8.255036387694819,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            27.34003448486328,
+            31.156618118286133,
+            1.0976600646972656
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -29.082542419433594,
+            28.646404266357422,
+            0.9858518838882446
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.70504816757641,
+          0.8558608202675027,
+          -31.84519546282573
+        ],
+        "right": [
+          -28.27166442621767,
+          0.8143899990774315,
+          -29.174700161890016
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "128": {
+      "time_s": 8.320070517195088,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            27.56015396118164,
+            30.725440979003906,
+            1.075480341911316
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -29.497900009155273,
+            28.277935028076172,
+            1.0464550256729126
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          26.978682021530084,
+          0.862139067193523,
+          -31.374874028002743
+        ],
+        "right": [
+          -28.664059812757703,
+          0.8246508075879855,
+          -28.775735319069586
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "129": {
+      "time_s": 8.385132104900755,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            28.2088565826416,
+            30.32244110107422,
+            1.1104412078857422
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -30.016061782836914,
+            27.89565658569336,
+            1.0680783987045288
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          27.37233788108577,
+          0.8775957522150332,
+          -30.926095491385617
+        ],
+        "right": [
+          -29.09670044318305,
+          0.8385476367452793,
+          -28.382110124389193
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "130": {
+      "time_s": 8.450145523694024,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            28.614139556884766,
+            29.90263557434082,
+            1.1211034059524536
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -30.510120391845703,
+            27.42850685119629,
+            1.0618879795074463
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          27.769714417341447,
+          0.8915182014110077,
+          -30.486588317931282
+        ],
+        "right": [
+          -29.5489948267551,
+          0.8460165464291728,
+          -27.964957076967462
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "131": {
+      "time_s": 8.51508422577055,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            29.045608520507812,
+            29.478347778320312,
+            1.1178197860717773
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -30.855504989624023,
+            26.954631805419922,
+            1.0450431108474731
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.178000530354684,
+          0.8999347085024539,
+          -30.051951345255773
+        ],
+        "right": [
+          -29.967078078873154,
+          0.845705047043029,
+          -27.529652990072247
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "132": {
+      "time_s": 8.580132390449169,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            29.433500289916992,
+            29.033992767333984,
+            1.1133462190628052
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -31.18448829650879,
+            26.493515014648438,
+            1.029341459274292
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.57976045341462,
+          0.9042263918817663,
+          -29.6142046003208
+        ],
+        "right": [
+          -30.35664934851656,
+          0.8404686989570331,
+          -27.08608883793663
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "133": {
+      "time_s": 8.645141033044753,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            29.675472259521484,
+            28.617219924926758,
+            1.1403249502182007
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -31.55908966064453,
+            26.061555862426758,
+            1.0622539520263672
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          28.930388231368816,
+          0.9157779305494254,
+          -29.183169504194705
+        ],
+        "right": [
+          -30.74143024839751,
+          0.84743997993922,
+          -26.64623828577347
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "134": {
+      "time_s": 8.710119015429111,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.005250930786133,
+            28.13299560546875,
+            1.1152878999710083
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -31.97256088256836,
+            25.611446380615234,
+            1.074168086051941
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          29.274344295182356,
+          0.9156211207643319,
+          -28.7351138566024
+        ],
+        "right": [
+          -31.135392051332182,
+          0.8559929738952907,
+          -26.203104876122836
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "135": {
+      "time_s": 8.775075080768833,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.273540496826172,
+            27.675825119018555,
+            1.1307718753814697
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -32.32500076293945,
+            25.149658203125,
+            1.0734156370162964
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          29.594087079708377,
+          0.920469362241816,
+          -28.28414146057557
+        ],
+        "right": [
+          -31.51606683904651,
+          0.8615682260940125,
+          -25.75400194076353
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "136": {
+      "time_s": 8.84007614469354,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.522907257080078,
+            27.20342254638672,
+            1.1331863403320312
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -32.671993255615234,
+            24.673160552978516,
+            1.0722346305847168
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          29.891309536467322,
+          0.9245387952306848,
+          -27.826311408035135
+        ],
+        "right": [
+          -31.8859632923485,
+          0.8649814755310379,
+          -25.296132696672323
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "137": {
+      "time_s": 8.905117911482709,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.871627807617188,
+            26.717391967773438,
+            1.1466009616851807
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -33.080322265625,
+            24.17974281311035,
+            1.0721330642700195
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.205011383235277,
+          0.9315986884961235,
+          -27.359457187151392
+        ],
+        "right": [
+          -32.26815816379698,
+          0.867269983927512,
+          -24.826887933932493
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "138": {
+      "time_s": 8.970092464987426,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            30.851167678833008,
+            26.285715103149414,
+            1.1384066343307495
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -33.48415756225586,
+            23.69008445739746,
+            1.0924415588378906
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.41178139782655,
+          0.9337772311632039,
+          -26.90385972027076
+        ],
+        "right": [
+          -32.65727797130382,
+          0.8753248878988331,
+          -24.35111082144128
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "139": {
+      "time_s": 9.035065122419457,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            31.256608963012695,
+            25.693464279174805,
+            1.0773401260375977
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -33.81907653808594,
+            23.214447021484375,
+            1.1036702394485474
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.68212621868612,
+          0.9157173575230099,
+          -26.404533179120055
+        ],
+        "right": [
+          -33.029053512674096,
+          0.8843954003947417,
+          -23.87537840545507
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "140": {
+      "time_s": 9.100145562562231,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            31.487449645996094,
+            25.2294921875,
+            1.0733861923217773
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -33.947261810302734,
+            22.78164291381836,
+            1.0886934995651245
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          30.93982971542531,
+          0.9021713846586155,
+          -25.916520061801638
+        ],
+        "right": [
+          -33.32288016791526,
+          0.8857707921292642,
+          -23.413383048131323
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "141": {
+      "time_s": 9.165142251232368,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            31.98856544494629,
+            24.71066665649414,
+            1.0824768543243408
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -34.08211898803711,
+            22.298295974731445,
+            1.0595752000808716
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          31.275425148872024,
+          0.8958691349516475,
+          -25.41864697210324
+        ],
+        "right": [
+          -33.56583659035425,
+          0.8773882026737786,
+          -22.944555184643363
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "142": {
+      "time_s": 9.230067818026896,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            31.996593475341797,
+            24.312545776367188,
+            1.0818958282470703
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -34.304527282714844,
+            21.82510757446289,
+            1.057132363319397
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          31.50619901334235,
+          0.8913976768061829,
+          -24.952694589467704
+        ],
+        "right": [
+          -33.80221761190964,
+          0.8709063340803765,
+          -22.47433194938561
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "143": {
+      "time_s": 9.295009281817157,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            32.599205017089844,
+            23.705469131469727,
+            1.0730667114257812
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -34.570404052734375,
+            21.347543716430664,
+            1.0703322887420654
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          31.85596093454155,
+          0.8855317678844543,
+          -24.441582442908352
+        ],
+        "right": [
+          -34.04803727297355,
+          0.870722639572117,
+          -22.001759714840027
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "144": {
+      "time_s": 9.360117929088164,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            32.89064025878906,
+            23.195491790771484,
+            1.0672693252563477
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -34.899845123291016,
+            20.864824295043945,
+            1.0668238401412964
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.18705831830076,
+          0.8796877862434602,
+          -23.930833434224553
+        ],
+        "right": [
+          -34.32061578507514,
+          0.8694750237542545,
+          -21.52594038050528
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "145": {
+      "time_s": 9.42503861092653,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.229522705078125,
+            22.67405891418457,
+            1.0480951070785522
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -35.14231491088867,
+            20.381046295166016,
+            1.053451418876648
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.52064692206952,
+          0.8695781289106896,
+          -23.416665587811757
+        ],
+        "right": [
+          -34.58355950533547,
+          0.8643474701934204,
+          -21.047574273196716
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "146": {
+      "time_s": 9.490088429063709,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.385414123535156,
+            22.211780548095703,
+            1.032749891281128
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -35.415557861328125,
+            19.90190315246582,
+            1.0493478775024414
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          32.79737242653852,
+          0.8577930928692299,
+          -22.919102375102618
+        ],
+        "right": [
+          -34.84979897925312,
+          0.8595476005323072,
+          -20.568959514562827
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "147": {
+      "time_s": 9.555140554352885,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.56412887573242,
+            21.747467041015625,
+            1.0295177698135376
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -35.52259826660156,
+            19.47489356994629,
+            1.056180477142334
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.04273449028057,
+          0.8487449894914084,
+          -22.43217906819478
+        ],
+        "right": [
+          -35.065094751204626,
+          0.8584701210475157,
+          -20.106858412285536
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "148": {
+      "time_s": 9.620115657963638,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.82743835449219,
+            21.202674865722656,
+            1.0246063470840454
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -35.80727767944336,
+            18.993637084960938,
+            1.0718109607696533
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.29383972682829,
+          0.8410206239210523,
+          -21.9267377234037
+        ],
+        "right": [
+          -35.30259328824102,
+          0.8627391897585998,
+          -19.638627587541663
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "149": {
+      "time_s": 9.685119627082617,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.0153694152832,
+            20.718408584594727,
+            1.0313093662261963
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -35.9963264465332,
+            18.482444763183594,
+            1.054261565208435
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.52472922713386,
+          0.8379130214586984,
+          -21.428072398984828
+        ],
+        "right": [
+          -35.52458789889452,
+          0.8600263499025471,
+          -19.15664908374708
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "150": {
+      "time_s": 9.75011631746961,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.31028747558594,
+            20.194236755371094,
+            0.9880409240722656
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -36.286808013916016,
+            18.008588790893555,
+            1.0626063346862793
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.776107866638526,
+          0.8219539502950399,
+          -20.92124499302843
+        ],
+        "right": [
+          -35.768498335701395,
+          0.8608519450333414,
+          -18.67726979003395
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "151": {
+      "time_s": 9.81500747977254,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.40814971923828,
+            19.721763610839844,
+            0.982125461101532
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -36.48581314086914,
+            17.532499313354492,
+            1.0418685674667358
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          33.97836125947045,
+          0.8092088337531174,
+          -20.425410950728082
+        ],
+        "right": [
+          -35.99803907335507,
+          0.8547772642120276,
+          -18.198943237496522
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "152": {
+      "time_s": 9.880027735149985,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.496482849121094,
+            19.301523208618164,
+            1.00690758228302
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -36.747562408447266,
+            17.06669807434082,
+            1.017595887184143
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.144160168158656,
+          0.8084724332826863,
+          -19.953766873252906
+        ],
+        "right": [
+          -36.237886540584576,
+          0.8428792235631045,
+          -17.724624785286696
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "153": {
+      "time_s": 9.945106043899393,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.634979248046875,
+            18.865110397338867,
+            1.0217078924179077
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -36.865447998046875,
+            16.67665672302246,
+            1.0499300956726074
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.301222273722885,
+          0.8127077802059571,
+          -19.493396800960415
+        ],
+        "right": [
+          -36.43870620697251,
+          0.8451355026381454,
+          -17.277275005362142
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "154": {
+      "time_s": 10.01009790895985,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.874332427978516,
+            18.280202865600586,
+            0.9669790267944336
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.06515884399414,
+            16.202062606811523,
+            1.0525274276733398
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.48461752308469,
+          0.7980745791142696,
+          -18.99317474164527
+        ],
+        "right": [
+          -36.639171050819435,
+          0.8475009186494077,
+          -16.821207037825943
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "155": {
+      "time_s": 10.07504643166876,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.90353775024414,
+            17.934627532958984,
+            1.0129002332687378
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.267704010009766,
+            15.728662490844727,
+            1.0297502279281616
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.61867199577571,
+          0.8028187884436995,
+          -18.54243963486566
+        ],
+        "right": [
+          -36.84030159776034,
+          0.841820697618609,
+          -16.359592782791953
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "156": {
+      "time_s": 10.14007493953311,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.01214599609375,
+            17.50515365600586,
+            1.0091211795806885
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.43489074707031,
+            15.283773422241211,
+            1.0266152620315552
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.744583675877486,
+          0.804835553607536,
+          -18.098508121630523
+        ],
+        "right": [
+          -37.030570125539526,
+          0.8369549582307518,
+          -15.903330587415716
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "157": {
+      "time_s": 10.20508784055826,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.49549865722656,
+            17.352176666259766,
+            1.0876491069793701
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.47404098510742,
+            14.87042236328125,
+            1.0250645875930786
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.66487646990919,
+          0.8313358906865229,
+          -17.74768205591188
+        ],
+        "right": [
+          -37.17248080060125,
+          0.8331500396266964,
+          -15.460799955692687
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "158": {
+      "time_s": 10.27011061442507,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.62190628051758,
+            16.762306213378906,
+            1.0585672855377197
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.64097595214844,
+            14.401269912719727,
+            1.0066879987716675
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.65112600930387,
+          0.840049937038906,
+          -17.32036178630133
+        ],
+        "right": [
+          -37.32239924909635,
+          0.8246821865530872,
+          -15.00975034194134
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "159": {
+      "time_s": 10.33500219692452,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.2357063293457,
+            16.293926239013672,
+            1.026854157447815
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.948123931884766,
+            13.930901527404785,
+            0.9965112209320068
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.51819171171726,
+          0.8358272875697569,
+          -16.87990241116928
+        ],
+        "right": [
+          -37.52263114758864,
+          0.8156674775543415,
+          -14.552518721289642
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "160": {
+      "time_s": 10.40005938039873,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.60585403442383,
+            15.819389343261719,
+            0.9996136426925659
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -38.12554931640625,
+            13.469685554504395,
+            0.9690824747085571
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.54624365498336,
+          0.8242389212090558,
+          -16.42853822943886
+        ],
+        "right": [
+          -37.715564961610276,
+          0.8007602766436905,
+          -14.094012107918363
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "161": {
+      "time_s": 10.46510818293199,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.67578125,
+            15.394248008728027,
+            1.005125641822815
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.603084564208984,
+            12.972275733947754,
+            0.9084157347679138
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.58769568538868,
+          0.8181226718054587,
+          -15.985565358811394
+        ],
+        "right": [
+          -37.679571234441866,
+          0.771210023243442,
+          -13.623056468247768
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "162": {
+      "time_s": 10.53002702829852,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.93386459350586,
+            14.854806900024414,
+            0.9727558493614197
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.665225982666016,
+            12.436941146850586,
+            0.8876498341560364
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.69846973598618,
+          0.8036052886233662,
+          -15.51172265199956
+        ],
+        "right": [
+          -37.67498075387359,
+          0.7444707627354722,
+          -13.13149956540067
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "163": {
+      "time_s": 10.59505120937265,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.035133361816406,
+            14.448418617248535,
+            0.9782922863960266
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -37.90047073364258,
+            12.075927734375,
+            0.8869991302490234
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.80620209625185,
+          0.7955051279106176,
+          -15.059465360879233
+        ],
+        "right": [
+          -37.74713754739967,
+          0.7260798403398087,
+          -12.681716579472456
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "164": {
+      "time_s": 10.66010055289665,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.39521789550781,
+            13.964301109313965,
+            0.9512738585472107
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -38.21311950683594,
+            11.66871452331543,
+            0.8963305950164795
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.99468715201376,
+          0.7813511217143274,
+          -14.597012800378348
+        ],
+        "right": [
+          -37.89625177441928,
+          0.7165600818363433,
+          -12.245555921502207
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "165": {
+      "time_s": 10.72510500685057,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.591819763183594,
+            13.59953784942627,
+            0.9729158282279968
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -38.34053421020508,
+            11.250988960266113,
+            0.8779734969139099
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.185769587588105,
+          0.7786518277987017,
+          -14.165820816073683
+        ],
+        "right": [
+          -38.038422153870734,
+          0.7042123746611647,
+          -11.815294493906658
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "166": {
+      "time_s": 10.79003028715403,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.32521057128906,
+            13.266436576843262,
+            0.9628780484199524
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -38.41320037841797,
+            10.722382545471191,
+            0.8461606502532959
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.23039070237241,
+          0.7736042183975019,
+          -13.766017859519948
+        ],
+        "right": [
+          -38.15835118572585,
+          0.6856358228506467,
+          -11.353562670407308
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "167": {
+      "time_s": 10.85505553207162,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.49631118774414,
+            12.805933952331543,
+            0.938125729560852
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -38.554866790771484,
+            10.302157402038574,
+            0.8654727339744568
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.315485257691364,
+          0.762251101969774,
+          -13.34679100921966
+        ],
+        "right": [
+          -38.28523617934045,
+          0.679183634410266,
+          -10.905112984529314
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "168": {
+      "time_s": 10.92012797855493,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.81333541870117,
+            12.374505043029785,
+            0.909087061882019
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -39.14364242553711,
+            9.932445526123047,
+            0.887625515460968
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.4747973092145,
+          0.7452386091416924,
+          -12.9236595000389
+        ],
+        "right": [
+          -38.55992617812338,
+          0.6818850363464907,
+          -10.481859397839308
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "169": {
+      "time_s": 10.98514503260035,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.941650390625,
+            12.01547908782959,
+            0.8960235714912415
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -39.264610290527344,
+            9.576428413391113,
+            0.9031447768211365
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.62419029526586,
+          0.7294897970935481,
+          -12.521041768131921
+        ],
+        "right": [
+          -38.78542509409265,
+          0.6886881532983773,
+          -10.080121482815885
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "170": {
+      "time_s": 11.0500739254589,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.82056427001953,
+            11.744823455810547,
+            0.9124535918235779
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -39.43366622924805,
+            9.225996971130371,
+            0.9056735038757324
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.36702996718704,
+          0.7240382114071576,
+          -12.160651908189081
+        ],
+        "right": [
+          -38.99286225734238,
+          0.694123465483131,
+          -9.694801639076521
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "171": {
+      "time_s": 11.11504311743021,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.975868225097656,
+            11.361254692077637,
+            0.9372188448905945
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -39.7569465637207,
+            8.82646656036377,
+            0.8969287276268005
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.24185820971844,
+          0.7282560141218575,
+          -11.79284479903342
+        ],
+        "right": [
+          -39.23736923538345,
+          0.6950211493691052,
+          -9.304934413888441
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "172": {
+      "time_s": 11.18013924127302,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            36.3298454284668,
+            10.862503051757812,
+            0.9068090915679932
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.07866287231445,
+            8.493449211120605,
+            0.910831868648529
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.590014119717914,
+          0.7213929989046209,
+          -11.383135439905224
+        ],
+        "right": [
+          -39.506583199201366,
+          0.7000805795385209,
+          -8.933259149002733
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "173": {
+      "time_s": 11.24513419474214,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            36.995140075683594,
+            10.42836856842041,
+            0.9192994832992554
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.07537078857422,
+            7.994078159332275,
+            0.8684877157211304
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          36.03965442562693,
+          0.720723073910904,
+          -10.965610041030084
+        ],
+        "right": [
+          -39.688595227800676,
+          0.6899708631169559,
+          -8.520721232308187
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "174": {
+      "time_s": 11.31005736285444,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.79616165161133,
+            10.064599990844727,
+            0.8538398146629333
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.27296447753906,
+            7.62871789932251,
+            0.8698588013648987
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.96173673794193,
+          0.6993204309515534,
+          -10.56528682497077
+        ],
+        "right": [
+          -39.87559338771696,
+          0.6835350033562976,
+          -8.123280165752771
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "175": {
+      "time_s": 11.37506239184347,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.66667556762695,
+            9.526700019836426,
+            0.6993618607521057
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.43846130371094,
+            7.224019527435303,
+            0.8444898128509521
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.54731716344114,
+          0.6353336884877301,
+          -10.120939047327779
+        ],
+        "right": [
+          -40.055711120835035,
+          0.6710405423945871,
+          -7.723516761491181
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "176": {
+      "time_s": 11.44012031324647,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.19576644897461,
+            9.08849811553955,
+            0.6412269473075867
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.605892181396484,
+            6.837712287902832,
+            0.8592408895492554
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.11482093481185,
+          0.5732195313100842,
+          -9.678557949155547
+        ],
+        "right": [
+          -40.231769060214695,
+          0.6672646534840809,
+          -7.32805932994291
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "177": {
+      "time_s": 11.50511847446233,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            33.99885559082031,
+            8.664918899536133,
+            0.6523818969726562
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.83445358276367,
+            6.482926368713379,
+            0.8790604472160339
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.75771202473456,
+          0.5345514883221072,
+          -9.242193453277334
+        ],
+        "right": [
+          -40.424628107430365,
+          0.6710393074783059,
+          -6.94561678234946
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "178": {
+      "time_s": 11.57007208304493,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.38352966308594,
+            8.291726112365723,
+            0.6816539168357849
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.70646286010742,
+            5.9554266929626465,
+            0.8816852569580078
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.637973669007,
+          0.5176242654464841,
+          -8.82604390418562
+        ],
+        "right": [
+          -40.51481522828702,
+          0.6744460113118105,
+          -6.51675595374568
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "179": {
+      "time_s": 11.63502060062313,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.24396514892578,
+            7.8360676765441895,
+            0.6578251719474792
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.67219161987305,
+            5.417732238769531,
+            0.866113543510437
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.51189094258101,
+          0.49848855552680255,
+          -8.397251511340361
+        ],
+        "right": [
+          -40.565175673594545,
+          0.671779621615371,
+          -6.053068364953313
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "180": {
+      "time_s": 11.7000388239009,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.36947250366211,
+            7.540277481079102,
+            0.6678499579429626
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.74943923950195,
+            5.069005489349365,
+            0.8584208488464355
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.46631704212696,
+          0.4886842042999738,
+          -8.011019821656758
+        ],
+        "right": [
+          -40.62414001468492,
+          0.6675048143293116,
+          -5.626168244760049
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "181": {
+      "time_s": 11.76510743838532,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            34.69084930419922,
+            7.179605484008789,
+            0.6652570366859436
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.87392044067383,
+            4.685301303863525,
+            0.8557847738265991
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.538167365990084,
+          0.48118751066348414,
+          -7.632967233609408
+        ],
+        "right": [
+          -40.70406975100137,
+          0.6637544013684437,
+          -5.213090823673162
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "182": {
+      "time_s": 11.83001691612255,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.25910568237305,
+            6.868144512176514,
+            0.6260907053947449
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -40.8800163269043,
+            4.2192912101745605,
+            0.826974630355835
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.76886762723263,
+          0.46355653297748756,
+          -7.276223962750882
+        ],
+        "right": [
+          -40.760372655290304,
+          0.6519848746444089,
+          -4.78307494735361
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "183": {
+      "time_s": 11.89514673875856,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            35.121192932128906,
+            6.444921016693115,
+            0.6078826785087585
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -39.548301696777344,
+            3.685368061065674,
+            0.8503077626228333
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          34.88161172479944,
+          0.4457408995474943,
+          -6.898207020012396
+        ],
+        "right": [
+          -40.372509948566154,
+          0.6514481987975047,
+          -4.31980874374147
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "184": {
+      "time_s": 11.96009591888474,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.0482177734375,
+            8.131482124328613,
+            0.97639000415802
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -40.87902069091797,
+            3.416114091873169,
+            0.8202276229858398
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          35.66187234259752,
+          0.5076599942797932,
+          -7.063613773262972
+        ],
+        "right": [
+          -40.534593386118736,
+          0.641457614537772,
+          -3.9186264551436136
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "185": {
+      "time_s": 12.02503640087673,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.07515335083008,
+            7.771068096160889,
+            0.970301628112793
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -41.119537353515625,
+            3.0504815578460693,
+            0.8397514820098877
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          36.45520149082842,
+          0.5687042690278014,
+          -7.146694812542214
+        ],
+        "right": [
+          -40.72177545568574,
+          0.640911652128849,
+          -3.5288200880083993
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "186": {
+      "time_s": 12.09005635063673,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.17579650878906,
+            7.444157123565674,
+            0.9572784304618835
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -40.34553527832031,
+            2.400987148284912,
+            0.7999055981636047
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          37.25313858155895,
+          0.6240121398311718,
+          -7.131285767675599
+        ],
+        "right": [
+          -40.601378598928804,
+          0.6277897148599709,
+          -3.0559135472968832
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "187": {
+      "time_s": 12.15508362898778,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.28498458862305,
+            7.1006622314453125,
+            0.9452880620956421
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -41.49036407470703,
+            2.2800848484039307,
+            0.7692411541938782
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          37.90332930381946,
+          0.6628204349558022,
+          -7.009486236081908
+        ],
+        "right": [
+          -40.885853951177836,
+          0.6090541754468213,
+          -2.6956483636511384
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "188": {
+      "time_s": 12.22002457475658,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.32374572753906,
+            6.797011375427246,
+            0.9399030208587646
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -41.689735412597656,
+            1.973297119140625,
+            0.7759935259819031
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.35786255940973,
+          0.6874868624447502,
+          -6.829494280672416
+        ],
+        "right": [
+          -41.14309601883218,
+          0.5984747676180475,
+          -2.352495965407774
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "189": {
+      "time_s": 12.28505556638527,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.26848220825195,
+            6.526739120483398,
+            0.9257894158363342
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -42.10043716430664,
+            1.8506138324737549,
+            0.8239870071411133
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.649260847039244,
+          0.6997436795300571,
+          -6.620612629411931
+        ],
+        "right": [
+          -41.44944518538401,
+          0.6066386842654286,
+          -2.079893682868888
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "190": {
+      "time_s": 12.35006434012979,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.4503173828125,
+            6.152318954467773,
+            0.9143089056015015
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -41.965118408203125,
+            1.3779021501541138,
+            0.8171805739402771
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.90559893848668,
+          0.7044045518729193,
+          -6.358758653429801
+        ],
+        "right": [
+          -41.614460616686124,
+          0.6100120889613802,
+          -1.74325639240016
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "191": {
+      "time_s": 12.41504540702466,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.48765563964844,
+            5.822638034820557,
+            0.9091833233833313
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -41.91693878173828,
+            0.9898614883422852,
+            0.8057476282119751
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          39.091857082858446,
+          0.7059337587562512,
+          -6.075200055474843
+        ],
+        "right": [
+          -41.711253629502814,
+          0.6086474615215706,
+          -1.39017002310164
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "192": {
+      "time_s": 12.48000214205685,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            37.611331939697266,
+            3.2904393672943115,
+            0.7077361345291138
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -42.13863754272461,
+            0.7828688025474548,
+            0.8515200614929199
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.750767208922454,
+          0.6602721210769996,
+          -5.353000143578714
+        ],
+        "right": [
+          -41.84801648173379,
+          0.6223666935124024,
+          -1.0838336325243008
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "193": {
+      "time_s": 12.54502608831769,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            37.726375579833984,
+            2.8978161811828613,
+            0.6771228909492493
+          ],
+          "kind": "connected-underside"
+        },
+        "right": {
+          "point": [
+            -42.11960983276367,
+            0.2559756636619568,
+            0.815882682800293
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.47686440213056,
+          0.6113015059633211,
+          -4.602947391242647
+        ],
+        "right": [
+          -41.93492635406335,
+          0.6202918100845274,
+          -0.7069190824883507
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "194": {
+      "time_s": 12.61005207432058,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.78396987915039,
+            4.808853626251221,
+            0.8831117749214172
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -42.38341522216797,
+            0.04134053736925125,
+            0.8339915871620178
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          38.8951381547769,
+          0.6342807920299118,
+          -4.55683738644539
+        ],
+        "right": [
+          -42.07844279185683,
+          0.6246757387493244,
+          -0.3819339480502389
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "195": {
+      "time_s": 12.67511525515765,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            39.87385177612305,
+            4.474218368530273,
+            0.8743298053741455
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -42.37320327758789,
+            -0.36561018228530884,
+            0.8163072466850281
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          39.208326513607666,
+          0.6470964763000666,
+          -4.418399300712553
+        ],
+        "right": [
+          -42.17276614729077,
+          0.6219978212887496,
+          -0.030719826342863576
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "196": {
+      "time_s": 12.74000056527247,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            40.03596115112305,
+            4.155332088470459,
+            0.8685482740402222
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -36.788169860839844,
+            -2.02124285697937,
+            0.6741893887519836
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          39.47316959761259,
+          0.6539610515769164,
+          -4.222217792795083
+        ],
+        "right": [
+          -41.44239064346714,
+          0.6019488421934985,
+          0.2950863458694162
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "197": {
+      "time_s": 12.80514963760351,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            40.13640213012695,
+            3.8217461109161377,
+            0.862591028213501
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -36.655120849609375,
+            -2.341160774230957,
+            0.6821656823158264
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          39.68540400801719,
+          0.6567226441006235,
+          -3.9820668545938203
+        ],
+        "right": [
+          -40.72717378467949,
+          0.5840532693445886,
+          0.6530592406231044
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "198": {
+      "time_s": 12.8700165715568,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            40.37704086303711,
+            3.5073070526123047,
+            0.8569770455360413
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -35.99800491333008,
+            -2.7433762550354004,
+            0.7005600333213806
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          39.90672780162356,
+          0.6568040525599572,
+          -3.718143717959735
+        ],
+        "right": [
+          -40.016331394374234,
+          0.571503383078395,
+          1.0198638159759938
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "199": {
+      "time_s": 12.93510145683233,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            40.514625549316406,
+            3.1832380294799805,
+            0.8478978872299194
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -35.869510650634766,
+            -3.0674068927764893,
+            0.7296847105026245
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          40.101255080885274,
+          0.6539540796543452,
+          -3.4349738976462136
+        ],
+        "right": [
+          -39.32378166984406,
+          0.5645193555637523,
+          1.4202712365027106
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    },
+    "200": {
+      "time_s": 13.00006421579038,
+      "native_aim_points": {
+        "left": {
+          "point": [
+            40.702022552490234,
+            2.841379165649414,
+            0.8459936380386353
+          ],
+          "kind": "elevated-region"
+        },
+        "right": {
+          "point": [
+            -36.1219482421875,
+            -3.340226411819458,
+            0.7633890509605408
+          ],
+          "kind": "connected-underside"
+        }
+      },
+      "graphics_targets": {
+        "left": [
+          40.29350067179886,
+          0.651406738337318,
+          -3.1330235834072377
+        ],
+        "right": [
+          -38.671153473326804,
+          0.5642889661099046,
+          1.8829551286270583
+        ]
+      },
+      "eye_heights": {
+        "face": {
+          "left": 1.15,
+          "right": 1.15
+        },
+        "elevated": {
+          "left": 2.2,
+          "right": 2.2
+        }
+      }
+    }
+  },
+  "note": "Outboard underside samples guide the camera. Camera eye heights are raised when needed to clear the native surface. These are appearance cues, not validated barrel or surfer trajectories."
+}

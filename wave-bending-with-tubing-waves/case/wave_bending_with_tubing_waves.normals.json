@@ -1,0 +1,7 @@
+{
+  "count": 8438296,
+  "physical_fields_unchanged": true,
+  "near_zero_floor_offsets_regularized": 28795,
+  "method": "Local tangent projection on exact sampled bed; inward wall-distance vectors; exact translated piston planes.",
+  "near_zero_offset_rule": "Only interface-coincident floor normals receive a 0.00001*dp offset; no particle fields moved."
+}

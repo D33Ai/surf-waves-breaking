@@ -1,0 +1,1223 @@
+[
+  {
+    "id": 1,
+    "x": -65.75343322753906,
+    "y": 43.38508987426758,
+    "nx": 0.672591507434845,
+    "ny": -0.7400139570236206,
+    "pitch": 3.9438431912818355,
+    "delay": 2.3491577631767795,
+    "amp": 2.1028107209169455,
+    "target": {
+      "x": -58.58800336988331,
+      "y": -25.625993974758543,
+      "s": 106.40815888394482,
+      "side": 0
+    },
+    "travel": 13.101697012679182,
+    "dry": 0,
+    "direction_unit": [
+      0.6725915099694273,
+      -0.7400139598122766,
+      0.0
+    ],
+    "patch": "C01",
+    "cut_area_m2": 14.768330364937341,
+    "projected_cut_area_m2": 14.612400359886971,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9446395410420575,
+    "projected_centroid_xy": [
+      -66.13206545,
+      43.3449624
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 2,
+    "x": -62.84614181518555,
+    "y": 46.049957275390625,
+    "nx": 0.6748282313346863,
+    "ny": -0.7379748225212097,
+    "pitch": 3.9438431912818355,
+    "delay": 2.2486951746644817,
+    "amp": 2.152038990790877,
+    "target": {
+      "x": -53.66660009217563,
+      "y": -22.3567556893861,
+      "s": 100.49659450150345,
+      "side": 0
+    },
+    "travel": 13.347519048697965,
+    "dry": 0,
+    "direction_unit": [
+      0.6748282379204997,
+      -0.7379748297232862,
+      0.0
+    ],
+    "patch": "C02",
+    "cut_area_m2": 14.748233087926348,
+    "projected_cut_area_m2": 14.735420857675743,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9367531000851019,
+    "projected_centroid_xy": [
+      -63.269635249999986,
+      46.417213000000004
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 3,
+    "x": -59.92009353637695,
+    "y": 48.69416046142578,
+    "nx": 0.6647260189056396,
+    "ny": -0.7470872402191162,
+    "pitch": 3.9438431912818355,
+    "delay": 2.1756458311939118,
+    "amp": 2.208493868821918,
+    "target": {
+      "x": -49.26640922987719,
+      "y": -18.419795971439996,
+      "s": 94.58503011906207,
+      "side": 0
+    },
+    "travel": 13.319525711519702,
+    "dry": 0,
+    "direction_unit": [
+      0.6647260106934961,
+      -0.7470872309894675,
+      0.0
+    ],
+    "patch": "C03",
+    "cut_area_m2": 13.187992152445071,
+    "projected_cut_area_m2": 13.174331338640158,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0477534544012161,
+    "projected_centroid_xy": [
+      -60.29457266666667,
+      49.07638061111111
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 4,
+    "x": -56.942195892333984,
+    "y": 51.27968215942383,
+    "nx": 0.6446851491928101,
+    "ny": -0.7644482254981995,
+    "pitch": 3.9438431912818355,
+    "delay": 2.142646498821347,
+    "amp": 2.2776032268573525,
+    "target": {
+      "x": -45.48350002437294,
+      "y": -13.882889022279647,
+      "s": 88.67346573662068,
+      "side": 0
+    },
+    "travel": 13.443735904488229,
+    "dry": 0,
+    "direction_unit": [
+      0.6446851391817842,
+      -0.7644482136274267,
+      0.0
+    ],
+    "patch": "C04",
+    "cut_area_m2": 14.329265822054289,
+    "projected_cut_area_m2": 14.29683474650192,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9654900132956902,
+    "projected_centroid_xy": [
+      -57.1906018,
+      51.498375800000005
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 5,
+    "x": -53.87322998046875,
+    "y": 53.75590515136719,
+    "nx": 0.6082212924957275,
+    "ny": -0.793767511844635,
+    "pitch": 3.9438431912818355,
+    "delay": 2.1378631716353356,
+    "amp": 2.3629360611428667,
+    "target": {
+      "x": -42.44689418173106,
+      "y": -8.82784389815656,
+      "s": 82.76190135417932,
+      "side": 0
+    },
+    "travel": 13.574991922398963,
+    "dry": 0,
+    "direction_unit": [
+      0.6082212914297601,
+      -0.7937675104534796,
+      0.0
+    ],
+    "patch": "C05",
+    "cut_area_m2": 13.374504794302545,
+    "projected_cut_area_m2": 13.354263449017644,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0336362781956216,
+    "projected_centroid_xy": [
+      -53.98551885185186,
+      53.77401774074073
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 6,
+    "x": -50.63764953613281,
+    "y": 56.008209228515625,
+    "nx": 0.5331935286521912,
+    "ny": -0.8459932804107666,
+    "pitch": 3.9438431912818355,
+    "delay": 2.119381017623751,
+    "amp": 2.458624575830744,
+    "target": {
+      "x": -40.95715720200316,
+      "y": -3.126667341696068,
+      "s": 76.85033697173793,
+      "side": 0
+    },
+    "travel": 13.314826010291306,
+    "dry": 0,
+    "direction_unit": [
+      0.5331935367842604,
+      -0.8459932933135413,
+      0.0
+    ],
+    "patch": "C06",
+    "cut_area_m2": 14.275625143460369,
+    "projected_cut_area_m2": 14.274046190912172,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9670314208647187,
+    "projected_centroid_xy": [
+      -50.65522666666667,
+      55.96879266666666
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 7,
+    "x": -47.24676513671875,
+    "y": 58.020713806152344,
+    "nx": 0.47758394479751587,
+    "ny": -0.8785861730575562,
+    "pitch": 3.9438431912818355,
+    "delay": 2.034675759204325,
+    "amp": 2.5462088970557057,
+    "target": {
+      "x": -41.69539558896397,
+      "y": 2.447314468514586,
+      "s": 70.93877258929655,
+      "side": 0
+    },
+    "travel": 12.259343011904267,
+    "dry": 0,
+    "direction_unit": [
+      0.4775839238276948,
+      -0.8785861344804745,
+      0.0
+    ],
+    "patch": "C07",
+    "cut_area_m2": 13.516374757823552,
+    "projected_cut_area_m2": 13.513836186691355,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.02143099700145,
+    "projected_centroid_xy": [
+      -47.27292129629629,
+      57.97703296296296
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 8,
+    "x": -43.72658920288086,
+    "y": 59.796974182128906,
+    "nx": 0.41615450382232666,
+    "ny": -0.9092939496040344,
+    "pitch": 3.9438431912818355,
+    "delay": 1.8593810176237513,
+    "amp": 2.589356435160419,
+    "target": {
+      "x": -42.44507220252512,
+      "y": 8.283344266738041,
+      "s": 65.02720820685516,
+      "side": 0
+    },
+    "travel": 11.006582379013066,
+    "dry": 0,
+    "direction_unit": [
+      0.41615449178753194,
+      -0.9092939233081133,
+      0.0
+    ],
+    "patch": "C08",
+    "cut_area_m2": 14.749488806241729,
+    "projected_cut_area_m2": 14.744946434335185,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9361479359018634,
+    "projected_centroid_xy": [
+      -43.655848,
+      59.79880275000001
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 9,
+    "x": -40.08769226074219,
+    "y": 61.31519317626953,
+    "nx": 0.35363635420799255,
+    "ny": -0.9353829622268677,
+    "pitch": 3.9438431912818355,
+    "delay": 1.617863171635335,
+    "amp": 2.5457905098662104,
+    "target": {
+      "x": -41.701260478991195,
+      "y": 14.132400004015711,
+      "s": 59.11564382441379,
+      "side": 0
+    },
+    "travel": 9.930824604772202,
+    "dry": 0,
+    "direction_unit": [
+      0.353636361803778,
+      -0.9353829823180382,
+      0.0
+    ],
+    "patch": "C09",
+    "cut_area_m2": 13.330261373800392,
+    "projected_cut_area_m2": 13.325221739118073,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0358890410779764,
+    "projected_centroid_xy": [
+      -39.96252625,
+      61.334748125000004
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 10,
+    "x": -36.3537712097168,
+    "y": 62.58247375488281,
+    "nx": 0.29532402753829956,
+    "ny": -0.9553971886634827,
+    "pitch": 3.9438431912818355,
+    "delay": 1.3626464988213467,
+    "amp": 2.450873615975783,
+    "target": {
+      "x": -39.950011575546306,
+      "y": 19.769220285265252,
+      "s": 53.20407944197241,
+      "side": 0
+    },
+    "travel": 8.9460777294945,
+    "dry": 0,
+    "direction_unit": [
+      0.2953240172983044,
+      -0.9553971555362675,
+      0.0
+    ],
+    "patch": "C10",
+    "cut_area_m2": 13.721928773841316,
+    "projected_cut_area_m2": 13.713349408506794,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.006570368645587,
+    "projected_centroid_xy": [
+      -36.31071819444444,
+      62.563915486111114
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 11,
+    "x": -32.536399841308594,
+    "y": 63.56819152832031,
+    "nx": 0.2153725028038025,
+    "ny": -0.976531982421875,
+    "pitch": 3.9438431912818355,
+    "delay": 1.1356458311939122,
+    "amp": 2.3564667192872655,
+    "target": {
+      "x": -37.40733223694716,
+      "y": 25.096583322256883,
+      "s": 47.292515059531034,
+      "side": 0
+    },
+    "travel": 8.007331236969417,
+    "dry": 0,
+    "direction_unit": [
+      0.2153724998255485,
+      -0.9765319689180144,
+      0.0
+    ],
+    "patch": "C11",
+    "cut_area_m2": 13.328006735143038,
+    "projected_cut_area_m2": 13.320669595714582,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0362430409599799,
+    "projected_centroid_xy": [
+      -32.513368703703705,
+      63.54314938271605
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 12,
+    "x": -28.657527923583984,
+    "y": 64.27755737304688,
+    "nx": 0.15406541526317596,
+    "ny": -0.9880605936050415,
+    "pitch": 3.9438431912818355,
+    "delay": 0.9489284987716595,
+    "amp": 2.3025121651300973,
+    "target": {
+      "x": -34.02775286355456,
+      "y": 29.93803480070957,
+      "s": 41.38095067708966,
+      "side": 0
+    },
+    "travel": 7.149711849938725,
+    "dry": 0,
+    "direction_unit": [
+      0.1540654238280304,
+      -0.9880606485336259,
+      0.0
+    ],
+    "patch": "C12",
+    "cut_area_m2": 14.294907836076717,
+    "projected_cut_area_m2": 14.290951428291272,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9658874875300631,
+    "projected_centroid_xy": [
+      -28.680986666666666,
+      64.25194155555555
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 13,
+    "x": -24.748035430908203,
+    "y": 64.79463195800781,
+    "nx": 0.11220412701368332,
+    "ny": -0.9936851263046265,
+    "pitch": 3.9438431912818355,
+    "delay": 0.792998262036847,
+    "amp": 2.3053060398499756,
+    "target": {
+      "x": -30.035926994744212,
+      "y": 34.28819200511991,
+      "s": 35.469386294648274,
+      "side": 0
+    },
+    "travel": 6.347368668416587,
+    "dry": 0,
+    "direction_unit": [
+      0.11220413282821697,
+      -0.9936851777984151,
+      0.0
+    ],
+    "patch": "C13",
+    "cut_area_m2": 14.238306304586201,
+    "projected_cut_area_m2": 14.236662188848648,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9695707453323188,
+    "projected_centroid_xy": [
+      -24.632502499999998,
+      64.79401516666667
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 14,
+    "x": -20.82363510131836,
+    "y": 65.18457794189453,
+    "nx": 0.0871938094496727,
+    "ny": -0.9961913824081421,
+    "pitch": 3.9438431912818355,
+    "delay": 0.6535628230646584,
+    "amp": 2.3614171119364653,
+    "target": {
+      "x": -25.425702901618898,
+      "y": 37.9777579767027,
+      "s": 29.557821912206894,
+      "side": 0
+    },
+    "travel": 5.652622280184459,
+    "dry": 0,
+    "direction_unit": [
+      0.08719380810729828,
+      -0.9961913670714818,
+      0.0
+    ],
+    "patch": "C14",
+    "cut_area_m2": 13.644609870035348,
+    "projected_cut_area_m2": 13.644167102637498,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0116741509870644,
+    "projected_centroid_xy": [
+      -20.70171888888889,
+      65.18884606481483
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 15,
+    "x": -16.89202880859375,
+    "y": 65.49349975585938,
+    "nx": 0.06089015677571297,
+    "ny": -0.9981444478034973,
+    "pitch": 3.9438431912818355,
+    "delay": 0.5208019899300546,
+    "amp": 2.4584665391051024,
+    "target": {
+      "x": -20.375537652225546,
+      "y": 41.039557801566836,
+      "s": 23.646257529765517,
+      "side": 0
+    },
+    "travel": 5.055643280064953,
+    "dry": 0,
+    "direction_unit": [
+      0.06089015830182983,
+      -0.998144472820432,
+      0.0
+    ],
+    "patch": "C15",
+    "cut_area_m2": 13.112909703836884,
+    "projected_cut_area_m2": 13.11239292913652,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0527026793724532,
+    "projected_centroid_xy": [
+      -16.850383333333337,
+      65.47863319444446
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 16,
+    "x": -12.951078414916992,
+    "y": 65.63239288330078,
+    "nx": 0.014762547798454762,
+    "ny": -0.9998910427093506,
+    "pitch": 3.9438431912818355,
+    "delay": 0.39014824419640826,
+    "amp": 2.5860403244921457,
+    "target": {
+      "x": -14.931954760582137,
+      "y": 43.32429896508308,
+      "s": 17.734693147324137,
+      "side": 0
+    },
+    "travel": 4.5859449828228245,
+    "dry": 0,
+    "direction_unit": [
+      0.014762547576220156,
+      -0.9998910276570443,
+      0.0
+    ],
+    "patch": "C16",
+    "cut_area_m2": 14.140169033552267,
+    "projected_cut_area_m2": 14.138858597244605,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9762776163683011,
+    "projected_centroid_xy": [
+      -12.972461904761905,
+      65.61631936507938
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 17,
+    "x": -9.00755500793457,
+    "y": 65.60015869140625,
+    "nx": -0.022712914273142815,
+    "ny": -0.9997420310974121,
+    "pitch": 3.9438431912818355,
+    "delay": 0.2600224619529586,
+    "amp": 2.714255864624688,
+    "target": {
+      "x": -9.204579302408817,
+      "y": 44.760890835145176,
+      "s": 11.823128764882759,
+      "side": 0
+    },
+    "travel": 4.271577818683875,
+    "dry": 0,
+    "direction_unit": [
+      -0.02271291421388984,
+      -0.9997420284893062,
+      0.0
+    ],
+    "patch": "C17",
+    "cut_area_m2": 13.872268555417488,
+    "projected_cut_area_m2": 13.871861766032172,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9950683911287767,
+    "projected_centroid_xy": [
+      -8.951445873015873,
+      65.59146674603173
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 18,
+    "x": -5.065333366394043,
+    "y": 65.48757934570312,
+    "nx": -0.030987471342086792,
+    "ny": -0.9995198249816895,
+    "pitch": 3.9438431912818355,
+    "delay": 0.1300027402377068,
+    "amp": 2.752796486613208,
+    "target": {
+      "x": -3.32671558319567,
+      "y": 45.36274088762551,
+      "s": 5.911564382441379,
+      "side": 0
+    },
+    "travel": 4.150238907273369,
+    "dry": 0,
+    "direction_unit": [
+      -0.030987469732107996,
+      -0.9995197730508395,
+      0.0
+    ],
+    "patch": "C18",
+    "cut_area_m2": 13.553889305285967,
+    "projected_cut_area_m2": 13.55385369777228,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0184152402172653,
+    "projected_centroid_xy": [
+      -5.055047500000001,
+      65.48877625
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 19,
+    "x": -1.122963786125183,
+    "y": 65.38035583496094,
+    "nx": -0.022391855716705322,
+    "ny": -0.9997493028640747,
+    "pitch": 3.9438431912818355,
+    "delay": 0,
+    "amp": 2.686294550364106,
+    "target": {
+      "x": 2.5824577702475517,
+      "y": 45.421682228282705,
+      "s": 0,
+      "side": 1
+    },
+    "travel": 4.177144673154983,
+    "dry": 0,
+    "direction_unit": [
+      -0.022391855002633094,
+      -0.9997492709822503,
+      0.0
+    ],
+    "patch": "C19",
+    "cut_area_m2": 13.937404525833726,
+    "projected_cut_area_m2": 13.937281719221447,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.990397657704626,
+    "projected_centroid_xy": [
+      -1.1473977631578944,
+      65.38462901315789
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 20,
+    "x": 2.820161819458008,
+    "y": 65.30531311035156,
+    "nx": -0.018262190744280815,
+    "ny": -0.9998331665992737,
+    "pitch": 3.9438431912818355,
+    "delay": 0.1800027402377068,
+    "amp": 2.6753653358912857,
+    "target": {
+      "x": 7.86447796098812,
+      "y": 45.060184667347656,
+      "s": 5.295863052318872,
+      "side": 1
+    },
+    "travel": 4.297542814791957,
+    "dry": 0,
+    "direction_unit": [
+      -0.018262191943716862,
+      -0.999833232266967,
+      0.0
+    ],
+    "patch": "C20",
+    "cut_area_m2": 14.129162136107603,
+    "projected_cut_area_m2": 14.129146557684287,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9769486864002603,
+    "projected_centroid_xy": [
+      2.8795423684210535,
+      65.30316763157894
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 21,
+    "x": 6.763197898864746,
+    "y": 65.22582244873047,
+    "nx": -0.024294538423419,
+    "ny": -0.999704897403717,
+    "pitch": 3.9438431912818355,
+    "delay": 0.36002246195295856,
+    "amp": 2.571827218209746,
+    "target": {
+      "x": 13.090535482560435,
+      "y": 44.21799918750049,
+      "s": 10.591726104637743,
+      "side": 1
+    },
+    "travel": 4.523817726469491,
+    "dry": 0,
+    "direction_unit": [
+      -0.024294537129854174,
+      -0.9997048441743424,
+      0.0
+    ],
+    "patch": "C21",
+    "cut_area_m2": 13.541058893579198,
+    "projected_cut_area_m2": 13.540855706105578,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.019392826353097,
+    "projected_centroid_xy": [
+      6.868837844231791,
+      65.21819766081872
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 22,
+    "x": 10.70527458190918,
+    "y": 65.10897827148438,
+    "nx": -0.03778102621436119,
+    "ny": -0.9992860555648804,
+    "pitch": 3.9438431912818355,
+    "delay": 0.5401482441964083,
+    "amp": 2.4014846256058053,
+    "target": {
+      "x": 18.19773777932458,
+      "y": 42.83442069506897,
+      "s": 15.887589156956615,
+      "side": 1
+    },
+    "travel": 4.850068520668878,
+    "dry": 0,
+    "direction_unit": [
+      -0.03778102570831784,
+      -0.9992860421803296,
+      0.0
+    ],
+    "patch": "C22",
+    "cut_area_m2": 13.353034468694913,
+    "projected_cut_area_m2": 13.352263327223978,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.033791113252127,
+    "projected_centroid_xy": [
+      10.644756772727275,
+      65.10241400000001
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 23,
+    "x": 14.644471168518066,
+    "y": 64.91990661621094,
+    "nx": -0.06045446917414665,
+    "ny": -0.9981709122657776,
+    "pitch": 3.9438431912818355,
+    "delay": 0.7208019899300546,
+    "amp": 2.2372837814857576,
+    "target": {
+      "x": 23.067238432997197,
+      "y": 40.76410410405588,
+      "s": 21.183452209275487,
+      "side": 1
+    },
+    "travel": 5.2906522033544965,
+    "dry": 0,
+    "direction_unit": [
+      -0.06045447180583196,
+      -0.9981709557178459,
+      0.0
+    ],
+    "patch": "C23",
+    "cut_area_m2": 13.94872609817735,
+    "projected_cut_area_m2": 13.946767384368096,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9897240549776212,
+    "projected_centroid_xy": [
+      14.563468401234568,
+      64.90923834567901
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 24,
+    "x": 18.575416564941406,
+    "y": 64.60505676269531,
+    "nx": -0.0967365950345993,
+    "ny": -0.9953100085258484,
+    "pitch": 3.9438431912818355,
+    "delay": 0.9035628230646584,
+    "amp": 2.102248240747448,
+    "target": {
+      "x": 27.631673028794598,
+      "y": 38.09063463677976,
+      "s": 26.47931526159436,
+      "side": 1
+    },
+    "travel": 5.807520966031931,
+    "dry": 0,
+    "direction_unit": [
+      -0.09673659591051956,
+      -0.9953100175380758,
+      0.0
+    ],
+    "patch": "C24",
+    "cut_area_m2": 14.061095851730414,
+    "projected_cut_area_m2": 14.05842903785702,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9818629899767618,
+    "projected_centroid_xy": [
+      18.55345487654321,
+      64.580797654321
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 25,
+    "x": 22.486528396606445,
+    "y": 64.0999984741211,
+    "nx": -0.1432390958070755,
+    "ny": -0.9896881580352783,
+    "pitch": 3.9438431912818355,
+    "delay": 1.0929982620368468,
+    "amp": 2.000111459516252,
+    "target": {
+      "x": 31.830042689617695,
+      "y": 34.873769445091625,
+      "s": 31.77517831391323,
+      "side": 1
+    },
+    "travel": 6.378139215445959,
+    "dry": 0,
+    "direction_unit": [
+      -0.1432390894527826,
+      -0.9896881141312842,
+      0.0
+    ],
+    "patch": "C25",
+    "cut_area_m2": 13.730124625641052,
+    "projected_cut_area_m2": 13.727752751612515,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0055142614558685,
+    "projected_centroid_xy": [
+      22.524395625,
+      64.077731875
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 26,
+    "x": 26.372844696044922,
+    "y": 63.43136215209961,
+    "nx": -0.20170864462852478,
+    "ny": -0.9794455766677856,
+    "pitch": 3.9438431912818355,
+    "delay": 1.2989284987716594,
+    "amp": 1.9327611803645834,
+    "target": {
+      "x": 35.5966906295912,
+      "y": 31.162540683202074,
+      "s": 37.0710413662321,
+      "side": 1
+    },
+    "travel": 7.000467182574677,
+    "dry": 0,
+    "direction_unit": [
+      -0.20170864311853715,
+      -0.979445569335672,
+      0.0
+    ],
+    "patch": "C26",
+    "cut_area_m2": 13.488155546757033,
+    "projected_cut_area_m2": 13.483808562750083,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0237056618869074,
+    "projected_centroid_xy": [
+      26.286384692460317,
+      63.42487066468253
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 27,
+    "x": 30.21017837524414,
+    "y": 62.524864196777344,
+    "nx": -0.26360759139060974,
+    "ny": -0.9646300077438354,
+    "pitch": 3.9438431912818355,
+    "delay": 1.535645831193912,
+    "amp": 1.898969684768334,
+    "target": {
+      "x": 38.789898237536015,
+      "y": 26.949448216334797,
+      "s": 42.36690441855097,
+      "side": 1
+    },
+    "travel": 7.6759655892227245,
+    "dry": 0,
+    "direction_unit": [
+      -0.2636075895349928,
+      -0.9646300009535007,
+      0.0
+    ],
+    "patch": "C27",
+    "cut_area_m2": 13.735098007316976,
+    "projected_cut_area_m2": 13.729385804110207,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0053946597781558,
+    "projected_centroid_xy": [
+      30.119094285714286,
+      62.52082214285714
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 28,
+    "x": 33.961246490478516,
+    "y": 61.311439514160156,
+    "nx": -0.3521718680858612,
+    "ny": -0.9359352588653564,
+    "pitch": 3.9438431912818355,
+    "delay": 1.8126464988213467,
+    "amp": 1.89481849060548,
+    "target": {
+      "x": 41.15783981406025,
+      "y": 22.225094459162925,
+      "s": 47.662767470869845,
+      "side": 1
+    },
+    "travel": 8.428889516423164,
+    "dry": 0,
+    "direction_unit": [
+      -0.3521718974114898,
+      -0.9359353368014219,
+      0.0
+    ],
+    "patch": "C28",
+    "cut_area_m2": 13.510007365939414,
+    "projected_cut_area_m2": 13.501850957807077,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0223376937444977,
+    "projected_centroid_xy": [
+      33.807346666666675,
+      61.339209841269835
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 29,
+    "x": 37.57997131347656,
+    "y": 59.748191833496094,
+    "nx": -0.45270851254463196,
+    "ny": -0.8916585445404053,
+    "pitch": 3.9438431912818355,
+    "delay": 2.117863171635335,
+    "amp": 1.913406586755593,
+    "target": {
+      "x": 42.66550009936339,
+      "y": 17.157092204827443,
+      "s": 52.95863052318872,
+      "side": 1
+    },
+    "travel": 9.242573886309165,
+    "dry": 0,
+    "direction_unit": [
+      -0.45270852219133295,
+      -0.8916585635406298,
+      0.0
+    ],
+    "patch": "C29",
+    "cut_area_m2": 15.179263476855501,
+    "projected_cut_area_m2": 15.168311439876913,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9100189710766141,
+    "projected_centroid_xy": [
+      37.563350285714286,
+      59.71102428571429
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 30,
+    "x": 41.02445983886719,
+    "y": 57.83023452758789,
+    "nx": -0.5203073024749756,
+    "ny": -0.8539791107177734,
+    "pitch": 3.9438431912818355,
+    "delay": 2.409381017623751,
+    "amp": 1.9421900601962125,
+    "target": {
+      "x": 44.16083377725796,
+      "y": 12.081317120369102,
+      "s": 58.254493575507595,
+      "side": 1
+    },
+    "travel": 9.929083022401613,
+    "dry": 0,
+    "direction_unit": [
+      -0.5203072997300672,
+      -0.8539791062125619,
+      0.0
+    ],
+    "patch": "C30",
+    "cut_area_m2": 13.531373176620825,
+    "projected_cut_area_m2": 13.524911145389234,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0205945917945751,
+    "projected_centroid_xy": [
+      41.152689285714274,
+      57.71795571428571
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 31,
+    "x": 44.297183990478516,
+    "y": 55.631431579589844,
+    "nx": -0.5884143710136414,
+    "ny": -0.8085595965385437,
+    "pitch": 3.9438431912818355,
+    "delay": 2.634675759204325,
+    "amp": 1.9626066630737302,
+    "target": {
+      "x": 44.25641992523307,
+      "y": 7.4564787540956265,
+      "s": 63.55035662782646,
+      "side": 1
+    },
+    "travel": 10.629537476231338,
+    "dry": 0,
+    "direction_unit": [
+      -0.588414343602374,
+      -0.8085595588718171,
+      0.0
+    ],
+    "patch": "C31",
+    "cut_area_m2": 12.928364371623697,
+    "projected_cut_area_m2": 12.923957737312122,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0680514011304107,
+    "projected_centroid_xy": [
+      44.297795,
+      55.60525793650793
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 32,
+    "x": 47.39356231689453,
+    "y": 53.19045639038086,
+    "nx": -0.6466482281684875,
+    "ny": -0.7627883553504944,
+    "pitch": 3.9438431912818355,
+    "delay": 2.769381017623751,
+    "amp": 1.9817604734253262,
+    "target": {
+      "x": 45.69754023885273,
+      "y": 3.4323634160932857,
+      "s": 68.84621968014534,
+      "side": 1
+    },
+    "travel": 10.73644487737939,
+    "dry": 0,
+    "direction_unit": [
+      -0.6466482262118087,
+      -0.7627883530423897,
+      0.0
+    ],
+    "patch": "C32",
+    "cut_area_m2": 14.004548068775053,
+    "projected_cut_area_m2": 13.983128684956124,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9871504067853564,
+    "projected_centroid_xy": [
+      47.25984171428571,
+      53.249930857142864
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 33,
+    "x": 50.10765075683594,
+    "y": 50.339027404785156,
+    "nx": -0.7881643176078796,
+    "ny": -0.615464985370636,
+    "pitch": 3.9438431912818355,
+    "delay": 2.837863171635335,
+    "amp": 1.99493671562277,
+    "target": {
+      "x": 49.66067021467093,
+      "y": -0.05986927543315346,
+      "s": 74.1420827324642,
+      "side": 1
+    },
+    "travel": 10.318282739676112,
+    "dry": 0,
+    "direction_unit": [
+      -0.788164262527979,
+      -0.6154649423596172,
+      0.0
+    ],
+    "patch": "C33",
+    "cut_area_m2": 14.184024849642615,
+    "projected_cut_area_m2": 14.15777909464261,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9749729161058697,
+    "projected_centroid_xy": [
+      50.083274333333335,
+      50.30547833333334
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 34,
+    "x": 52.39802932739258,
+    "y": 47.12944793701172,
+    "nx": -0.8243485689163208,
+    "ny": -0.5660826563835144,
+    "pitch": 3.9438431912818355,
+    "delay": 2.892646498821346,
+    "amp": 1.9940782462545315,
+    "target": {
+      "x": 54.31010783991317,
+      "y": -2.567156783168161,
+      "s": 79.43794578478307,
+      "side": 1
+    },
+    "travel": 9.835704263863558,
+    "dry": 0,
+    "direction_unit": [
+      -0.8243485124762294,
+      -0.5660826176259328,
+      0.0
+    ],
+    "patch": "C34",
+    "cut_area_m2": 13.404368398152986,
+    "projected_cut_area_m2": 13.403738297271968,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0298209994368368,
+    "projected_centroid_xy": [
+      52.40424966666667,
+      47.13084466666667
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 35,
+    "x": 54.79071044921875,
+    "y": 43.9989013671875,
+    "nx": -0.7422536015510559,
+    "ny": -0.6701191663742065,
+    "pitch": 3.9438431912818355,
+    "delay": 2.975645831193911,
+    "amp": 1.9779621298676748,
+    "target": {
+      "x": 59.413279607603364,
+      "y": -3.948959934436294,
+      "s": 84.73380883710195,
+      "side": 1
+    },
+    "travel": 9.447452521867929,
+    "dry": 0,
+    "direction_unit": [
+      -0.7422535621531378,
+      -0.6701191308050964,
+      0.0
+    ],
+    "patch": "C35",
+    "cut_area_m2": 14.531025542087225,
+    "projected_cut_area_m2": 14.523532626758044,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9504196757237321,
+    "projected_centroid_xy": [
+      54.863269999999986,
+      43.953545
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 36,
+    "x": 57.644142150878906,
+    "y": 41.27908706665039,
+    "nx": -0.6548786163330078,
+    "ny": -0.7557340860366821,
+    "pitch": 3.9438431912818355,
+    "delay": 3.0986951746644817,
+    "amp": 1.949914192414666,
+    "target": {
+      "x": 64.66175914040795,
+      "y": -4.61546928236104,
+      "s": 90.02967188942083,
+      "side": 1
+    },
+    "travel": 9.127516272219488,
+    "dry": 0,
+    "direction_unit": [
+      -0.6548786127547727,
+      -0.755734081907376,
+      0.0
+    ],
+    "patch": "C36",
+    "cut_area_m2": 13.762617206467326,
+    "projected_cut_area_m2": 13.695650532735797,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 1.0078711585472306,
+    "projected_centroid_xy": [
+      57.55955466666666,
+      40.97046511111111
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  },
+  {
+    "id": 37,
+    "x": 60.673152923583984,
+    "y": 38.753787994384766,
+    "nx": -0.6299813389778137,
+    "ny": -0.7766103148460388,
+    "pitch": 3.9438431912818355,
+    "delay": 3.24915776317678,
+    "amp": 1.9148409242104631,
+    "target": {
+      "x": 69.93955755973052,
+      "y": -4.356346722410377,
+      "s": 95.32553494173969,
+      "side": 1
+    },
+    "travel": 8.436277989755636,
+    "dry": 0,
+    "direction_unit": [
+      -0.6299813173740089,
+      -0.7766102882139203,
+      0.0
+    ],
+    "patch": "C37",
+    "cut_area_m2": 15.050762600456352,
+    "projected_cut_area_m2": 14.89245462552946,
+    "reference_area_m2": 13.803451169486424,
+    "static_speed_multiplier": 0.9268754894054734,
+    "projected_centroid_xy": [
+      60.70415923376624,
+      38.41486055844156
+    ],
+    "interpretation": "Effective full-depth water-side boundary, not manufacturer mouth geometry; final mesh aperture is checked and used to recalculate the multiplier."
+  }
+]

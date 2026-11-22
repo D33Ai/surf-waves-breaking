@@ -1,0 +1,15 @@
+{
+  "source_state": 158,
+  "source_geometry_identical_before_and_after": true,
+  "vertex_positions_and_indices_sha256": {
+    "positions": "1c914e8f3920cc32d1b4ebcd6f8c256ca78a8ff0e97297eec0dfab95589d2937",
+    "indices": "d535bac3a17aefd3dae6a11feb4cea73d742e32284a707a403009a88ba7b8474"
+  },
+  "water_vertices": 2022340,
+  "water_triangles": 4044916,
+  "dune_vertices": 161122,
+  "dunes_outside_native_water_footprint": true,
+  "source_solver_rerun": false,
+  "water_mesh_smoothed_or_displaced": false,
+  "changes": "independent cosmetic scenery, calmer roughness and optional reflection texture disabled by default"
+}

@@ -1,0 +1,744 @@
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/diagnose_wave_bending_with_tubing_waves.py'), '--project', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002'), '--run', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves')]
+{"part": 0, "time_s": 0.0, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [1000.0, 1001.2978515625], "max_speed_m_s": 0.0, "bounds_min_m": [-98.8, -42.7, -3.45], "bounds_max_m": [98.9, 72.6, -0.04999999999999982], "speed_sound_ratio": 0.0}
+{"part": 50, "time_s": 3.250062556252835, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [989.7169799804688, 1016.4874267578125], "max_speed_m_s": 7.482468605041504, "bounds_min_m": [-98.80231953675224, -42.70993283435478, -3.4948661975171182], "bounds_max_m": [98.90882760493358, 68.23750513039712, 2.7937849851708956], "speed_sound_ratio": 0.0467654287815094}
+{"part": 92, "time_s": 5.980015638699968, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [982.0958251953125, 1005.3955078125], "max_speed_m_s": 7.941946983337402, "bounds_min_m": [-98.80489475329873, -42.711104453144024, -3.5273931063047925], "bounds_max_m": [98.90928983470978, 68.39657238002906, 2.4253585597699487], "speed_sound_ratio": 0.049637168645858765}
+{"part": 100, "time_s": 6.500049057896291, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [980.1448364257812, 1006.2089233398438], "max_speed_m_s": 11.031843185424805, "bounds_min_m": [-98.80434474649326, -42.70689856814231, -3.526792849482203], "bounds_max_m": [98.90927679336373, 68.5921115450447, 2.4829883873713845], "speed_sound_ratio": 0.06894901990890503}
+{"part": 108, "time_s": 7.020021738489048, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [971.0718383789062, 1012.3777465820312], "max_speed_m_s": 11.343689918518066, "bounds_min_m": [-98.80373549281656, -42.706851930045744, -3.515873572699226], "bounds_max_m": [98.9093117078467, 68.84373559068666, 2.4380854615425127], "speed_sound_ratio": 0.07089806199073792}
+{"part": 123, "time_s": 7.995124997179788, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [991.4069213867188, 1009.2473754882812], "max_speed_m_s": 11.311882972717285, "bounds_min_m": [-98.80362928007999, -42.706504999977135, -3.4732885833591163], "bounds_max_m": [98.9095221019367, 69.50224981895529, 2.077209558448172], "speed_sound_ratio": 0.07069926857948303}
+{"part": 138, "time_s": 8.970092464987426, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [989.1622314453125, 1005.6748046875], "max_speed_m_s": 12.866337776184082, "bounds_min_m": [-98.80469731753088, -42.70642967173867, -3.4725972735766364], "bounds_max_m": [98.90934202793704, 70.29467406403349, 1.9967802118244278], "speed_sound_ratio": 0.08041461110115052}
+{"part": 150, "time_s": 9.75011631746961, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [988.1600952148438, 1007.428955078125], "max_speed_m_s": 12.950557708740234, "bounds_min_m": [-98.80433838025426, -42.70671417711491, -3.474617968106703], "bounds_max_m": [98.90809142591405, 70.9335126058422, 1.9966724270847147], "speed_sound_ratio": 0.08094098567962646}
+{"part": 154, "time_s": 10.01009790895985, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [990.2305297851562, 1007.0355834960938], "max_speed_m_s": 13.221028327941895, "bounds_min_m": [-98.80425641916308, -42.70669275234329, -3.473383360425264], "bounds_max_m": [98.9085800564356, 71.13748608219302, 1.9107858274539575], "speed_sound_ratio": 0.08263142704963684}
+{"part": 169, "time_s": 10.98514503260035, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [992.6128540039062, 1007.8434448242188], "max_speed_m_s": 11.487903594970703, "bounds_min_m": [-98.80529608117622, -42.70653891719104, -3.473535327392723], "bounds_max_m": [98.90676714015277, 71.8177261333981, 1.7938151633751471], "speed_sound_ratio": 0.0717993974685669}
+{"part": 185, "time_s": 12.02503640087673, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [995.0949096679688, 1005.9409790039062], "max_speed_m_s": 9.981081008911133, "bounds_min_m": [-98.80521679244173, -42.70639781742035, -3.4717572817338316], "bounds_max_m": [98.9069175237961, 72.30548105353482, 1.5654466848148085], "speed_sound_ratio": 0.06238175630569458}
+{"part": 200, "time_s": 13.00006421579038, "source_particles": 35143586, "source_boundary": 8438296, "source_water": 26705290, "nonfinite_values": 0, "density_range_kg_m3": [993.5218505859375, 1005.6633911132812], "max_speed_m_s": 8.957680702209473, "bounds_min_m": [-98.8047958670721, -42.706554327872006, -3.473350419629387], "bounds_max_m": [98.90691147598395, 72.5446836486252, 1.5044140522281806], "speed_sound_ratio": 0.055985504388809205}
+{
+  "status": "complete",
+  "case": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves",
+  "run": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim",
+  "native_frames": 201,
+  "final_saved_time_s": 13.00006421579038,
+  "cumulative_exclusions": 0,
+  "excluded_fraction": 0.0,
+  "method": "All particles within selected native frames; no spatial/ID filtering for field extrema. Unexamined times may have other extrema.",
+  "morphology_status": "Requires visual 3D surface/particle review; no barrel or target-height claim from extrema.",
+  "max_reviewed_speed_m_s": 13.221028327941895,
+  "screening_pass": true,
+  "screening_limits": "Finite field, c0>=10*sampled vmax, excluded fraction<0.1%; these engineering screening criteria do not establish convergence or physical accuracy.",
+  "gauge_files": [
+    {
+      "file": "GaugesSWL_driver_01.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-63.7357;41.165;-0.000350189;-63.7357;41.165;-3.4;-63.7357;41.165;5",
+        "0.020034;-63.7357;41.165;-0.000477219;-63.7357;41.165;-3.4;-63.7357;41.165;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_07.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-45.814;55.385;-1.90735e-06;-45.814;55.385;-3.4;-45.814;55.385;5",
+        "0.020034;-45.814;55.385;-0.000128555;-45.814;55.385;-3.4;-45.814;55.385;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_13.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-24.4114;61.8136;2.74658e-05;-24.4114;61.8136;-3.4;-24.4114;61.8136;5",
+        "0.020034;-24.4114;61.8136;-0.000102234;-24.4114;61.8136;-3.4;-24.4114;61.8136;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_19.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-1.19014;62.3811;-7.24792e-06;-1.19014;62.3811;-3.4;-1.19014;62.3811;5",
+        "0.020034;-1.19014;62.3811;-0.000131226;-1.19014;62.3811;-3.4;-1.19014;62.3811;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_25.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;22.0568;61.1309;-0.000360107;22.0568;61.1309;-3.4;22.0568;61.1309;5",
+        "0.020034;22.0568;61.1309;-0.000487518;22.0568;61.1309;-3.4;22.0568;61.1309;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_31.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;42.7952;53.0345;-0.000131989;42.7952;53.0345;-3.4;42.7952;53.0345;5",
+        "0.020034;42.7952;53.0345;-0.000261307;42.7952;53.0345;-3.4;42.7952;53.0345;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_driver_37.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;59.1259;36.1836;-0.000116348;59.1259;36.1836;-3.4;59.1259;36.1836;5",
+        "0.020034;59.1259;36.1836;-0.000243378;59.1259;36.1836;-3.4;59.1259;36.1836;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_10_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;21.3352;45.9467;-0.000385542;21.3352;45.9467;-0.900641;21.3352;45.9467;5",
+        "0.020034;21.3352;45.9467;-0.000530517;21.3352;45.9467;-0.900641;21.3352;45.9467;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_10_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;19.6052;41.2555;-0.000205056;19.6052;41.2555;-0.899123;19.6052;41.2555;5",
+        "0.020034;19.6052;41.2555;-0.000319671;19.6052;41.2555;-0.899123;19.6052;41.2555;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_10_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;23.0652;50.6379;-0.000318702;23.0652;50.6379;-2.15242;23.0652;50.6379;5",
+        "0.020034;23.0652;50.6379;-0.000662332;23.0652;50.6379;-2.15242;23.0652;50.6379;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_20_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;38.3005;34.3161;5.95033e-05;38.3005;34.3161;-0.889822;38.3005;34.3161;5",
+        "0.020034;38.3005;34.3161;-7.89218e-05;38.3005;34.3161;-0.889822;38.3005;34.3161;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_20_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;34.8522;30.6954;-0.000134221;34.8522;30.6954;-0.883741;34.8522;30.6954;5",
+        "0.020034;34.8522;30.6954;-0.000245113;34.8522;30.6954;-0.883741;34.8522;30.6954;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_20_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;41.7487;37.9368;-0.000446514;41.7487;37.9368;-2.14582;41.7487;37.9368;5",
+        "0.020034;41.7487;37.9368;-0.000779343;41.7487;37.9368;-2.14582;41.7487;37.9368;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_30_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;46.1612;19.5629;-0.000295656;46.1612;19.5629;-0.855532;46.1612;19.5629;5",
+        "0.020034;46.1612;19.5629;-0.000428158;46.1612;19.5629;-0.855532;46.1612;19.5629;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_30_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;41.8767;16.9854;2.27265e-05;41.8767;16.9854;-0.855356;41.8767;16.9854;5",
+        "0.020034;41.8767;16.9854;-8.88605e-05;41.8767;16.9854;-0.855356;41.8767;16.9854;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_30_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;50.4457;22.1403;-0.000377982;50.4457;22.1403;-2.08183;50.4457;22.1403;5",
+        "0.020034;50.4457;22.1403;-0.000695884;50.4457;22.1403;-2.08183;50.4457;22.1403;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_45_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;46.7112;9.54205;-0.000136869;46.7112;9.54205;-0.808354;46.7112;9.54205;5",
+        "0.020034;46.7112;9.54205;-0.000216843;46.7112;9.54205;-0.808354;46.7112;9.54205;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_45_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;43.4767;5.72917;-0.000168178;43.4767;5.72917;-0.801496;43.4767;5.72917;5",
+        "0.020034;43.4767;5.72917;-0.00026109;43.4767;5.72917;-0.801496;43.4767;5.72917;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_45_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;49.9457;13.3549;-0.000451879;49.9457;13.3549;-1.59924;49.9457;13.3549;5",
+        "0.020034;49.9457;13.3549;-0.000716207;49.9457;13.3549;-1.59924;49.9457;13.3549;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_60_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;54.1092;2.56797;-0.000114173;54.1092;2.56797;-0.739051;54.1092;2.56797;5",
+        "0.020034;54.1092;2.56797;-0.000190512;54.1092;2.56797;-0.739051;54.1092;2.56797;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_60_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;52.0659;-1.99549;-8.84232e-05;52.0659;-1.99549;-1.27668;52.0659;-1.99549;5",
+        "0.020034;52.0659;-1.99549;-0.000287795;52.0659;-1.99549;-1.27668;52.0659;-1.99549;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_60_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;56.1524;7.13144;-0.000409906;56.1524;7.13144;-1.99263;56.1524;7.13144;5",
+        "0.020034;56.1524;7.13144;-0.000716094;56.1524;7.13144;-1.99263;56.1524;7.13144;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_75_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;63.4884;0.196075;0.000188115;63.4884;0.196075;-0.703369;63.4884;0.196075;5",
+        "0.020034;63.4884;0.196075;0.000129116;63.4884;0.196075;-0.703369;63.4884;0.196075;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_75_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;62.9937;-4.77938;9.99053e-05;62.9937;-4.77938;-1.30343;62.9937;-4.77938;5",
+        "0.020034;62.9937;-4.77938;-8.69478e-05;62.9937;-4.77938;-1.30343;62.9937;-4.77938;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_east_75_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;63.9832;5.17153;-5.62063e-05;63.9832;5.17153;-1.95351;63.9832;5.17153;5",
+        "0.020034;63.9832;5.17153;-0.000352265;63.9832;5.17153;-1.95351;63.9832;5.17153;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_nose_beach_02.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.28838;24.4217;-4.36544e-05;2.28838;24.4217;-0.15;2.28838;24.4217;5",
+        "0.020034;2.28838;24.4217;-6.19292e-05;2.28838;24.4217;-0.15;2.28838;24.4217;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_nose_beach_04.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.36335;26.4203;-0.000239515;2.36335;26.4203;-0.4;2.36335;26.4203;5",
+        "0.020034;2.36335;26.4203;-0.000278926;2.36335;26.4203;-0.4;2.36335;26.4203;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_nose_beach_08.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.51329;30.4175;-1.64986e-05;2.51329;30.4175;-0.9;2.51329;30.4175;5",
+        "0.020034;2.51329;30.4175;-0.000129032;2.51329;30.4175;-0.9;2.51329;30.4175;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_nose_beach_12.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.66323;34.4147;-0.000197697;2.66323;34.4147;-1.4;2.66323;34.4147;5",
+        "0.020034;2.66323;34.4147;-0.000438118;2.66323;34.4147;-1.4;2.66323;34.4147;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_00_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.95826;49.4128;-0.000215435;2.95826;49.4128;-0.9;2.95826;49.4128;5",
+        "0.020034;2.95826;49.4128;-0.000355434;2.95826;49.4128;-0.9;2.95826;49.4128;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_00_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;2.82033;44.4147;-5.18799e-05;2.82033;44.4147;-0.9;2.82033;44.4147;5",
+        "0.020034;2.82033;44.4147;-0.000166798;2.82033;44.4147;-0.9;2.82033;44.4147;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_00_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;3.0962;54.4109;7.9155e-05;3.0962;54.4109;-2.15;3.0962;54.4109;5",
+        "0.020034;3.0962;54.4109;-0.00025425;3.0962;54.4109;-2.15;3.0962;54.4109;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_10_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-14.8751;47.5692;-0.000206511;-14.8751;47.5692;-0.901121;-14.8751;47.5692;5",
+        "0.020034;-14.8751;47.5692;-0.000351306;-14.8751;47.5692;-0.901121;-14.8751;47.5692;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_10_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-13.5466;42.7489;-0.000461937;-13.5466;42.7489;-0.89912;-13.5466;42.7489;5",
+        "0.020034;-13.5466;42.7489;-0.000576647;-13.5466;42.7489;-0.89912;-13.5466;42.7489;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_10_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-16.2035;52.3895;0.000183254;-16.2035;52.3895;-2.15335;-16.2035;52.3895;5",
+        "0.020034;-16.2035;52.3895;-0.000149905;-16.2035;52.3895;-2.15335;-16.2035;52.3895;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_20_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-30.8248;38.893;1.33269e-05;-30.8248;38.893;-0.884957;-30.8248;38.893;5",
+        "0.020034;-30.8248;38.893;-0.00012194;-30.8248;38.893;-0.884957;-30.8248;38.893;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_20_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-28.0808;34.7132;3.60798e-05;-28.0808;34.7132;-0.884877;-28.0808;34.7132;5",
+        "0.020034;-28.0808;34.7132;-7.53093e-05;-28.0808;34.7132;-0.884877;-28.0808;34.7132;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_20_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-33.5688;43.0728;-0.000282544;-33.5688;43.0728;-2.12246;-33.5688;43.0728;5",
+        "0.020034;-33.5688;43.0728;-0.000612969;-33.5688;43.0728;-2.12246;-33.5688;43.0728;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_30_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-43.7328;21.5623;-0.000262587;-43.7328;21.5623;-0.856067;-43.7328;21.5623;5",
+        "0.020034;-43.7328;21.5623;-0.000397097;-43.7328;21.5623;-0.856067;-43.7328;21.5623;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_30_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-39.3668;19.1254;-0.000163766;-39.3668;19.1254;-0.855009;-39.3668;19.1254;5",
+        "0.020034;-39.3668;19.1254;-0.000275631;-39.3668;19.1254;-0.855009;-39.3668;19.1254;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_30_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-48.0987;23.9992;0.000195996;-48.0987;23.9992;-2.10689;-48.0987;23.9992;5",
+        "0.020034;-48.0987;23.9992;-0.000126478;-48.0987;23.9992;-2.10689;-48.0987;23.9992;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_45_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-45.0387;1.39116;-0.000189205;-45.0387;1.39116;-0.799205;-45.0387;1.39116;5",
+        "0.020034;-45.0387;1.39116;-0.000293904;-45.0387;1.39116;-0.799205;-45.0387;1.39116;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_45_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-40.2606;-0.0818814;-0.000263186;-40.2606;-0.0818814;-0.798222;-40.2606;-0.0818814;5",
+        "0.020034;-40.2606;-0.0818814;-0.000341935;-40.2606;-0.0818814;-0.798222;-40.2606;-0.0818814;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_45_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-49.8168;2.8642;-0.000131702;-49.8168;2.8642;-2.00467;-49.8168;2.8642;5",
+        "0.020034;-49.8168;2.8642;-0.000432191;-49.8168;2.8642;-2.00467;-49.8168;2.8642;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_60_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-47.3346;-8.40766;-0.000141222;-47.3346;-8.40766;-0.739962;-47.3346;-8.40766;5",
+        "0.020034;-47.3346;-8.40766;-0.000219573;-47.3346;-8.40766;-0.739962;-47.3346;-8.40766;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_60_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-43.1776;-11.186;-6.88692e-05;-43.1776;-11.186;-1.27478;-43.1776;-11.186;5",
+        "0.020034;-43.1776;-11.186;-0.000265033;-43.1776;-11.186;-1.27478;-43.1776;-11.186;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_60_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-51.4917;-5.62934;-0.000114402;-51.4917;-5.62934;-1.99028;-51.4917;-5.62934;5",
+        "0.020034;-51.4917;-5.62934;-0.00041763;-51.4917;-5.62934;-1.99028;-51.4917;-5.62934;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_75_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-54.0443;-16.5431;-0.000340445;-54.0443;-16.5431;-0.704277;-54.0443;-16.5431;5",
+        "0.020034;-54.0443;-16.5431;-0.000402352;-54.0443;-16.5431;-0.704277;-54.0443;-16.5431;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_75_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-50.7811;-20.3314;-9.28268e-05;-50.7811;-20.3314;-1.30388;-50.7811;-20.3314;5",
+        "0.020034;-50.7811;-20.3314;-0.000284636;-50.7811;-20.3314;-1.30388;-50.7811;-20.3314;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_75_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-57.3074;-12.7547;-0.000158961;-57.3074;-12.7547;-1.95216;-57.3074;-12.7547;5",
+        "0.020034;-57.3074;-12.7547;-0.000462896;-57.3074;-12.7547;-1.95216;-57.3074;-12.7547;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_90_crest.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-63.4603;-22.9546;-0.000421333;-63.4603;-22.9546;-1.925;-63.4603;-22.9546;5",
+        "0.020034;-63.4603;-22.9546;-0.000730705;-63.4603;-22.9546;-1.925;-63.4603;-22.9546;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_90_inshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-61.1064;-27.3659;-0.00013361;-61.1064;-27.3659;-1.3;-61.1064;-27.3659;5",
+        "0.020034;-61.1064;-27.3659;-0.000351906;-61.1064;-27.3659;-1.3;-61.1064;-27.3659;5"
+      ]
+    },
+    {
+      "file": "GaugesSWL_west_90_offshore.csv",
+      "rows": 651,
+      "header": [
+        "time [s];swlx [m];swly [m];swlz [m];pos0x [m];pos0y [m];pos0z [m];pos2x [m];pos2y [m];pos2z [m]",
+        "0.000000;-65.8141;-18.5433;-0.000230789;-65.8141;-18.5433;-2.55;-65.8141;-18.5433;5",
+        "0.020034;-65.8141;-18.5433;-0.000576591;-65.8141;-18.5433;-2.55;-65.8141;-18.5433;5"
+      ]
+    }
+  ]
+}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/export_gauge_review.py'), '--run', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves'), '--output', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/gauges')]
+{"gauges": 53, "expected": 53, "maximum_sample": {"id": "driver_07", "x_m": -45.81401336523567, "y_m": 55.38495540271092, "zeta_m": 2.29687, "time_s": 4.660023}, "quality": {"missing_gauges": [], "unreadable_gauges": [], "invalid_rows": 0, "short_gauges": [], "all_expected_gauges_present": true, "all_expected_gauges_reach_end": true}, "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/gauges"}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/export_particles.py'), '--run', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim'), '--helper', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/native_fields'), '--case-xml', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml'), '--output', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles'), '--dp', 0.1, '--parts', '0,62,69,77,85,92,100,108,115,123,131,138,146,154,162,169,177,185,192,200']
+wave_bending_with_tubing_waves full frame 0: 35,143,586 records at 0s
+wave_bending_with_tubing_waves full frame 62: 35,143,586 records at 4.03003s
+wave_bending_with_tubing_waves full frame 69: 35,143,586 records at 4.48513s
+wave_bending_with_tubing_waves full frame 77: 35,143,586 records at 5.00505s
+wave_bending_with_tubing_waves full frame 85: 35,143,586 records at 5.52513s
+wave_bending_with_tubing_waves full frame 92: 35,143,586 records at 5.98002s
+wave_bending_with_tubing_waves full frame 100: 35,143,586 records at 6.50005s
+wave_bending_with_tubing_waves full frame 108: 35,143,586 records at 7.02002s
+wave_bending_with_tubing_waves full frame 115: 35,143,586 records at 7.47502s
+wave_bending_with_tubing_waves full frame 123: 35,143,586 records at 7.99512s
+wave_bending_with_tubing_waves full frame 131: 35,143,586 records at 8.51508s
+wave_bending_with_tubing_waves full frame 138: 35,143,586 records at 8.97009s
+wave_bending_with_tubing_waves full frame 146: 35,143,586 records at 9.49009s
+wave_bending_with_tubing_waves full frame 154: 35,143,586 records at 10.0101s
+wave_bending_with_tubing_waves full frame 162: 35,143,586 records at 10.53s
+wave_bending_with_tubing_waves full frame 169: 35,143,586 records at 10.9851s
+wave_bending_with_tubing_waves full frame 177: 35,143,586 records at 11.5051s
+wave_bending_with_tubing_waves full frame 185: 35,143,586 records at 12.025s
+wave_bending_with_tubing_waves full frame 192: 35,143,586 records at 12.48s
+wave_bending_with_tubing_waves full frame 200: 35,143,586 records at 13.0001s
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/export_surface.py'), '--run', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim'), '--case-xml', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml'), '--binary', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64'), '--output', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface'), '--node-spacing', 0.12, '--interval', 0, '--start', 0, '--end', 13.0, '--threads', 6, '--parts', '77,92,123,154,185,200']
+wave_bending_with_tubing_waves surface 77: 4,222,600 triangles at 5.00505s; 1/6
+wave_bending_with_tubing_waves surface 92: 4,193,302 triangles at 5.98002s; 2/6
+wave_bending_with_tubing_waves surface 123: 4,287,356 triangles at 7.99512s; 3/6
+wave_bending_with_tubing_waves surface 154: 4,380,546 triangles at 10.0101s; 4/6
+wave_bending_with_tubing_waves surface 185: 4,517,908 triangles at 12.025s; 5/6
+wave_bending_with_tubing_waves surface 200: 4,536,698 triangles at 13.0001s; 6/6
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0077.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0077.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0077'), '--time', 5.005]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0077", "time_s": 5.00504523839071, "section_particle_counts": [4986, 10634, 9866], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0092.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0092.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0092'), '--time', 5.98]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0092", "time_s": 5.980015638699968, "section_particle_counts": [4919, 10634, 9974], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0123.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0123.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0123'), '--time', 7.995]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0123", "time_s": 7.995124997179788, "section_particle_counts": [4831, 10615, 10651], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0154.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0154.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0154'), '--time', 10.01]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0154", "time_s": 10.01009790895985, "section_particle_counts": [4798, 11037, 10330], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0185.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0185.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0185'), '--time', 12.025]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0185", "time_s": 12.02503640087673, "section_particle_counts": [4634, 11895, 10541], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/compare_review.py'), '--particles', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/particles/frame_0200.bin'), '--surface', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface/surface_0200.vtk'), '--case', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/case_manifest.json'), '--out', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0200'), '--time', 13.0]
+{"status": "ready_for_visual_review", "output": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/comparison_0200", "time_s": 13.00006421579038, "section_particle_counts": [4584, 13067, 10744], "warnings": []}
+Running [PosixPath('/home/user/SlabLabRuns/wedge-20260927-235303/Wedge_Slab_SPH/.venv/bin/python'), PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/scripts/export_surface.py'), '--run', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/production_dp100_reef2aim'), '--case-xml', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves.xml'), '--binary', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/bin/IsoSurface_linux64'), '--output', PosixPath('/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/viewer/production_reef2aim/review/surface'), '--node-spacing', 0.12, '--interval', 0, '--start', 0, '--end', 13.0, '--threads', 6, '--parts', 'all']
+wave_bending_with_tubing_waves surface 0: 4,383,716 triangles at 0s; 7/201
+wave_bending_with_tubing_waves surface 1: 4,355,012 triangles at 0.0650323s; 8/201
+wave_bending_with_tubing_waves surface 2: 4,354,744 triangles at 0.130034s; 9/201
+wave_bending_with_tubing_waves surface 3: 4,361,322 triangles at 0.195043s; 10/201
+wave_bending_with_tubing_waves surface 4: 4,376,920 triangles at 0.260127s; 11/201
+wave_bending_with_tubing_waves surface 5: 4,386,866 triangles at 0.325063s; 12/201
+wave_bending_with_tubing_waves surface 6: 4,393,720 triangles at 0.390108s; 13/201
+wave_bending_with_tubing_waves surface 7: 4,396,196 triangles at 0.455126s; 14/201
+wave_bending_with_tubing_waves surface 8: 4,396,666 triangles at 0.520071s; 15/201
+wave_bending_with_tubing_waves surface 9: 4,396,450 triangles at 0.585072s; 16/201
+wave_bending_with_tubing_waves surface 10: 4,399,210 triangles at 0.650119s; 17/201
+wave_bending_with_tubing_waves surface 11: 4,403,626 triangles at 0.715124s; 18/201
+wave_bending_with_tubing_waves surface 12: 4,405,754 triangles at 0.780071s; 19/201
+wave_bending_with_tubing_waves surface 13: 4,411,454 triangles at 0.845128s; 20/201
+wave_bending_with_tubing_waves surface 14: 4,414,086 triangles at 0.910113s; 21/201
+wave_bending_with_tubing_waves surface 15: 4,415,016 triangles at 0.975083s; 22/201
+wave_bending_with_tubing_waves surface 16: 4,423,986 triangles at 1.0401s; 23/201
+wave_bending_with_tubing_waves surface 17: 4,425,070 triangles at 1.10512s; 24/201
+wave_bending_with_tubing_waves surface 18: 4,428,472 triangles at 1.1701s; 25/201
+wave_bending_with_tubing_waves surface 19: 4,433,998 triangles at 1.23503s; 26/201
+wave_bending_with_tubing_waves surface 20: 4,436,438 triangles at 1.30002s; 27/201
+wave_bending_with_tubing_waves surface 21: 4,442,928 triangles at 1.36508s; 28/201
+wave_bending_with_tubing_waves surface 22: 4,443,898 triangles at 1.43003s; 29/201
+wave_bending_with_tubing_waves surface 23: 4,447,292 triangles at 1.49503s; 30/201
+wave_bending_with_tubing_waves surface 24: 4,450,964 triangles at 1.56008s; 31/201
+wave_bending_with_tubing_waves surface 25: 4,466,714 triangles at 1.62504s; 32/201
+wave_bending_with_tubing_waves surface 26: 4,470,210 triangles at 1.69014s; 33/201
+wave_bending_with_tubing_waves surface 27: 4,464,994 triangles at 1.75515s; 34/201
+wave_bending_with_tubing_waves surface 28: 4,502,782 triangles at 1.82007s; 35/201
+wave_bending_with_tubing_waves surface 29: 4,465,120 triangles at 1.8851s; 36/201
+wave_bending_with_tubing_waves surface 30: 4,463,896 triangles at 1.95012s; 37/201
+wave_bending_with_tubing_waves surface 31: 4,468,198 triangles at 2.01514s; 38/201
+wave_bending_with_tubing_waves surface 32: 4,460,854 triangles at 2.08014s; 39/201
+wave_bending_with_tubing_waves surface 33: 4,464,826 triangles at 2.14509s; 40/201
+wave_bending_with_tubing_waves surface 34: 4,463,756 triangles at 2.21013s; 41/201
+wave_bending_with_tubing_waves surface 35: 4,453,670 triangles at 2.27504s; 42/201
+wave_bending_with_tubing_waves surface 36: 4,458,510 triangles at 2.3401s; 43/201
+wave_bending_with_tubing_waves surface 37: 4,449,502 triangles at 2.4051s; 44/201
+wave_bending_with_tubing_waves surface 38: 4,450,430 triangles at 2.47006s; 45/201
+wave_bending_with_tubing_waves surface 39: 4,439,422 triangles at 2.53507s; 46/201
+wave_bending_with_tubing_waves surface 40: 4,430,690 triangles at 2.60001s; 47/201
+wave_bending_with_tubing_waves surface 41: 4,427,178 triangles at 2.66514s; 48/201
+wave_bending_with_tubing_waves surface 42: 4,422,694 triangles at 2.73013s; 49/201
+wave_bending_with_tubing_waves surface 43: 4,415,226 triangles at 2.79507s; 50/201
+wave_bending_with_tubing_waves surface 44: 4,405,312 triangles at 2.86001s; 51/201
+wave_bending_with_tubing_waves surface 45: 4,405,556 triangles at 2.9251s; 52/201
+wave_bending_with_tubing_waves surface 46: 4,401,484 triangles at 2.99008s; 53/201
+wave_bending_with_tubing_waves surface 47: 4,391,792 triangles at 3.05508s; 54/201
+wave_bending_with_tubing_waves surface 48: 4,392,202 triangles at 3.12001s; 55/201
+wave_bending_with_tubing_waves surface 49: 4,388,046 triangles at 3.18512s; 56/201
+wave_bending_with_tubing_waves surface 50: 4,378,828 triangles at 3.25006s; 57/201
+wave_bending_with_tubing_waves surface 51: 4,373,622 triangles at 3.315s; 58/201
+wave_bending_with_tubing_waves surface 52: 4,370,140 triangles at 3.38008s; 59/201
+wave_bending_with_tubing_waves surface 53: 4,369,700 triangles at 3.44509s; 60/201
+wave_bending_with_tubing_waves surface 54: 4,366,812 triangles at 3.51007s; 61/201
+wave_bending_with_tubing_waves surface 55: 4,359,090 triangles at 3.57511s; 62/201
+wave_bending_with_tubing_waves surface 56: 4,357,304 triangles at 3.64008s; 63/201
+wave_bending_with_tubing_waves surface 57: 4,352,242 triangles at 3.70505s; 64/201
+wave_bending_with_tubing_waves surface 58: 4,345,616 triangles at 3.77006s; 65/201
+wave_bending_with_tubing_waves surface 59: 4,339,402 triangles at 3.83504s; 66/201
+wave_bending_with_tubing_waves surface 60: 4,332,562 triangles at 3.90014s; 67/201
+wave_bending_with_tubing_waves surface 61: 4,320,090 triangles at 3.96507s; 68/201
+wave_bending_with_tubing_waves surface 62: 4,318,912 triangles at 4.03003s; 69/201
+wave_bending_with_tubing_waves surface 63: 4,311,114 triangles at 4.09513s; 70/201
+wave_bending_with_tubing_waves surface 64: 4,303,332 triangles at 4.16004s; 71/201
+wave_bending_with_tubing_waves surface 65: 4,292,826 triangles at 4.22507s; 72/201
+wave_bending_with_tubing_waves surface 66: 4,287,836 triangles at 4.29003s; 73/201
+wave_bending_with_tubing_waves surface 67: 4,285,150 triangles at 4.35504s; 74/201
+wave_bending_with_tubing_waves surface 68: 4,282,264 triangles at 4.42004s; 75/201
+wave_bending_with_tubing_waves surface 69: 4,274,788 triangles at 4.48513s; 76/201
+wave_bending_with_tubing_waves surface 70: 4,269,940 triangles at 4.55012s; 77/201
+wave_bending_with_tubing_waves surface 71: 4,265,224 triangles at 4.61511s; 78/201
+wave_bending_with_tubing_waves surface 72: 4,244,824 triangles at 4.68001s; 79/201
+wave_bending_with_tubing_waves surface 73: 4,241,122 triangles at 4.74512s; 80/201
+wave_bending_with_tubing_waves surface 74: 4,235,264 triangles at 4.81009s; 81/201
+wave_bending_with_tubing_waves surface 75: 4,229,942 triangles at 4.87506s; 82/201
+wave_bending_with_tubing_waves surface 76: 4,224,746 triangles at 4.94006s; 83/201
+wave_bending_with_tubing_waves surface 78: 4,219,360 triangles at 5.07002s; 84/201
+wave_bending_with_tubing_waves surface 79: 4,212,546 triangles at 5.13504s; 85/201
+wave_bending_with_tubing_waves surface 80: 4,208,184 triangles at 5.20013s; 86/201
+wave_bending_with_tubing_waves surface 81: 4,202,594 triangles at 5.26503s; 87/201
+wave_bending_with_tubing_waves surface 82: 4,195,382 triangles at 5.33005s; 88/201
+wave_bending_with_tubing_waves surface 83: 4,190,382 triangles at 5.39509s; 89/201
+wave_bending_with_tubing_waves surface 84: 4,191,536 triangles at 5.46011s; 90/201
+wave_bending_with_tubing_waves surface 85: 4,189,670 triangles at 5.52513s; 91/201
+wave_bending_with_tubing_waves surface 86: 4,191,126 triangles at 5.59015s; 92/201
+wave_bending_with_tubing_waves surface 87: 4,190,204 triangles at 5.65501s; 93/201
+wave_bending_with_tubing_waves surface 88: 4,190,606 triangles at 5.72011s; 94/201
+wave_bending_with_tubing_waves surface 89: 4,190,706 triangles at 5.78501s; 95/201
+wave_bending_with_tubing_waves surface 90: 4,191,732 triangles at 5.85008s; 96/201
+wave_bending_with_tubing_waves surface 91: 4,192,664 triangles at 5.91506s; 97/201
+wave_bending_with_tubing_waves surface 93: 4,195,318 triangles at 6.04511s; 98/201
+wave_bending_with_tubing_waves surface 94: 4,197,500 triangles at 6.11001s; 99/201
+wave_bending_with_tubing_waves surface 95: 4,198,260 triangles at 6.17509s; 100/201
+wave_bending_with_tubing_waves surface 96: 4,200,484 triangles at 6.24007s; 101/201
+wave_bending_with_tubing_waves surface 97: 4,203,928 triangles at 6.30505s; 102/201
+wave_bending_with_tubing_waves surface 98: 4,205,970 triangles at 6.3701s; 103/201
+wave_bending_with_tubing_waves surface 99: 4,208,136 triangles at 6.43503s; 104/201
+wave_bending_with_tubing_waves surface 100: 4,211,276 triangles at 6.50005s; 105/201
+wave_bending_with_tubing_waves surface 101: 4,214,218 triangles at 6.5651s; 106/201
+wave_bending_with_tubing_waves surface 102: 4,218,478 triangles at 6.63004s; 107/201
+wave_bending_with_tubing_waves surface 103: 4,223,584 triangles at 6.69502s; 108/201
+wave_bending_with_tubing_waves surface 104: 4,226,920 triangles at 6.76014s; 109/201
+wave_bending_with_tubing_waves surface 105: 4,231,256 triangles at 6.82501s; 110/201
+wave_bending_with_tubing_waves surface 106: 4,243,678 triangles at 6.8901s; 111/201
+wave_bending_with_tubing_waves surface 107: 4,254,042 triangles at 6.95502s; 112/201
+wave_bending_with_tubing_waves surface 108: 4,256,690 triangles at 7.02002s; 113/201
+wave_bending_with_tubing_waves surface 109: 4,260,452 triangles at 7.08514s; 114/201
+wave_bending_with_tubing_waves surface 110: 4,251,628 triangles at 7.15005s; 115/201
+wave_bending_with_tubing_waves surface 111: 4,252,758 triangles at 7.21504s; 116/201
+wave_bending_with_tubing_waves surface 112: 4,251,906 triangles at 7.2801s; 117/201
+wave_bending_with_tubing_waves surface 113: 4,276,780 triangles at 7.34503s; 118/201
+wave_bending_with_tubing_waves surface 114: 4,258,326 triangles at 7.41006s; 119/201
+wave_bending_with_tubing_waves surface 115: 4,271,780 triangles at 7.47502s; 120/201
+wave_bending_with_tubing_waves surface 116: 4,254,088 triangles at 7.54007s; 121/201
+wave_bending_with_tubing_waves surface 117: 4,255,616 triangles at 7.60509s; 122/201
+wave_bending_with_tubing_waves surface 118: 4,257,450 triangles at 7.67011s; 123/201
+wave_bending_with_tubing_waves surface 119: 4,260,158 triangles at 7.73505s; 124/201
+wave_bending_with_tubing_waves surface 120: 4,263,740 triangles at 7.80008s; 125/201
+wave_bending_with_tubing_waves surface 121: 4,273,004 triangles at 7.86514s; 126/201
+wave_bending_with_tubing_waves surface 122: 4,266,998 triangles at 7.9301s; 127/201
+wave_bending_with_tubing_waves surface 124: 4,269,994 triangles at 8.06013s; 128/201
+wave_bending_with_tubing_waves surface 125: 4,278,020 triangles at 8.12506s; 129/201
+wave_bending_with_tubing_waves surface 126: 4,314,156 triangles at 8.19009s; 130/201
+wave_bending_with_tubing_waves surface 127: 4,311,648 triangles at 8.25504s; 131/201
+wave_bending_with_tubing_waves surface 128: 4,276,080 triangles at 8.32007s; 132/201
+wave_bending_with_tubing_waves surface 129: 4,344,462 triangles at 8.38513s; 133/201
+wave_bending_with_tubing_waves surface 130: 4,301,576 triangles at 8.45015s; 134/201
+wave_bending_with_tubing_waves surface 131: 4,284,308 triangles at 8.51508s; 135/201
+wave_bending_with_tubing_waves surface 132: 4,301,928 triangles at 8.58013s; 136/201
+wave_bending_with_tubing_waves surface 133: 4,289,242 triangles at 8.64514s; 137/201
+wave_bending_with_tubing_waves surface 134: 4,322,996 triangles at 8.71012s; 138/201
+wave_bending_with_tubing_waves surface 135: 4,293,264 triangles at 8.77508s; 139/201
+wave_bending_with_tubing_waves surface 136: 4,311,592 triangles at 8.84008s; 140/201
+wave_bending_with_tubing_waves surface 137: 4,396,992 triangles at 8.90512s; 141/201
+wave_bending_with_tubing_waves surface 138: 4,321,470 triangles at 8.97009s; 142/201
+wave_bending_with_tubing_waves surface 139: 4,323,422 triangles at 9.03507s; 143/201
+wave_bending_with_tubing_waves surface 140: 4,304,872 triangles at 9.10015s; 144/201
+wave_bending_with_tubing_waves surface 141: 4,308,262 triangles at 9.16514s; 145/201
+wave_bending_with_tubing_waves surface 142: 4,352,496 triangles at 9.23007s; 146/201
+wave_bending_with_tubing_waves surface 143: 4,347,272 triangles at 9.29501s; 147/201
+wave_bending_with_tubing_waves surface 144: 4,321,040 triangles at 9.36012s; 148/201
+wave_bending_with_tubing_waves surface 145: 4,419,838 triangles at 9.42504s; 149/201
+wave_bending_with_tubing_waves surface 146: 4,375,580 triangles at 9.49009s; 150/201
+wave_bending_with_tubing_waves surface 147: 4,362,504 triangles at 9.55514s; 151/201
+wave_bending_with_tubing_waves surface 148: 4,356,040 triangles at 9.62012s; 152/201
+wave_bending_with_tubing_waves surface 149: 4,360,564 triangles at 9.68512s; 153/201
+wave_bending_with_tubing_waves surface 150: 4,349,672 triangles at 9.75012s; 154/201
+wave_bending_with_tubing_waves surface 151: 4,374,082 triangles at 9.81501s; 155/201
+wave_bending_with_tubing_waves surface 152: 4,370,350 triangles at 9.88003s; 156/201
+wave_bending_with_tubing_waves surface 153: 4,411,054 triangles at 9.94511s; 157/201
+wave_bending_with_tubing_waves surface 155: 4,381,660 triangles at 10.075s; 158/201
+wave_bending_with_tubing_waves surface 156: 4,393,096 triangles at 10.1401s; 159/201
+wave_bending_with_tubing_waves surface 157: 4,370,280 triangles at 10.2051s; 160/201
+wave_bending_with_tubing_waves surface 158: 4,401,852 triangles at 10.2701s; 161/201
+wave_bending_with_tubing_waves surface 159: 4,423,958 triangles at 10.335s; 162/201
+wave_bending_with_tubing_waves surface 160: 4,403,718 triangles at 10.4001s; 163/201
+wave_bending_with_tubing_waves surface 161: 4,411,290 triangles at 10.4651s; 164/201
+wave_bending_with_tubing_waves surface 162: 4,395,900 triangles at 10.53s; 165/201
+wave_bending_with_tubing_waves surface 163: 4,448,248 triangles at 10.5951s; 166/201
+wave_bending_with_tubing_waves surface 164: 4,414,476 triangles at 10.6601s; 167/201
+wave_bending_with_tubing_waves surface 165: 4,418,642 triangles at 10.7251s; 168/201
+wave_bending_with_tubing_waves surface 166: 4,425,269 triangles at 10.79s; 169/201
+wave_bending_with_tubing_waves surface 167: 4,425,912 triangles at 10.8551s; 170/201
+wave_bending_with_tubing_waves surface 168: 4,451,030 triangles at 10.9201s; 171/201
+wave_bending_with_tubing_waves surface 169: 4,441,608 triangles at 10.9851s; 172/201
+wave_bending_with_tubing_waves surface 170: 4,437,896 triangles at 11.0501s; 173/201
+wave_bending_with_tubing_waves surface 171: 4,455,268 triangles at 11.115s; 174/201
+wave_bending_with_tubing_waves surface 172: 4,452,558 triangles at 11.1801s; 175/201
+wave_bending_with_tubing_waves surface 173: 4,485,178 triangles at 11.2451s; 176/201
+wave_bending_with_tubing_waves surface 174: 4,467,610 triangles at 11.3101s; 177/201
+wave_bending_with_tubing_waves surface 175: 4,475,086 triangles at 11.3751s; 178/201
+wave_bending_with_tubing_waves surface 176: 4,462,726 triangles at 11.4401s; 179/201
+wave_bending_with_tubing_waves surface 177: 4,491,168 triangles at 11.5051s; 180/201
+wave_bending_with_tubing_waves surface 178: 4,476,224 triangles at 11.5701s; 181/201
+wave_bending_with_tubing_waves surface 179: 4,516,820 triangles at 11.635s; 182/201
+wave_bending_with_tubing_waves surface 180: 4,495,974 triangles at 11.7s; 183/201
+wave_bending_with_tubing_waves surface 181: 4,517,594 triangles at 11.7651s; 184/201
+wave_bending_with_tubing_waves surface 182: 4,490,608 triangles at 11.83s; 185/201
+wave_bending_with_tubing_waves surface 183: 4,505,834 triangles at 11.8951s; 186/201
+wave_bending_with_tubing_waves surface 184: 4,532,470 triangles at 11.9601s; 187/201
+wave_bending_with_tubing_waves surface 186: 4,505,750 triangles at 12.0901s; 188/201
+wave_bending_with_tubing_waves surface 187: 4,507,640 triangles at 12.1551s; 189/201
+wave_bending_with_tubing_waves surface 188: 4,540,688 triangles at 12.22s; 190/201
+wave_bending_with_tubing_waves surface 189: 4,511,336 triangles at 12.2851s; 191/201
+wave_bending_with_tubing_waves surface 190: 4,506,080 triangles at 12.3501s; 192/201
+wave_bending_with_tubing_waves surface 191: 4,511,866 triangles at 12.415s; 193/201
+wave_bending_with_tubing_waves surface 192: 4,551,190 triangles at 12.48s; 194/201
+wave_bending_with_tubing_waves surface 193: 4,551,848 triangles at 12.545s; 195/201
+wave_bending_with_tubing_waves surface 194: 4,540,894 triangles at 12.6101s; 196/201
+wave_bending_with_tubing_waves surface 195: 4,560,682 triangles at 12.6751s; 197/201
+wave_bending_with_tubing_waves surface 196: 4,548,726 triangles at 12.74s; 198/201
+wave_bending_with_tubing_waves surface 197: 4,539,510 triangles at 12.8051s; 199/201
+wave_bending_with_tubing_waves surface 198: 4,538,844 triangles at 12.87s; 200/201
+wave_bending_with_tubing_waves surface 199: 4,529,890 triangles at 12.9351s; 201/201

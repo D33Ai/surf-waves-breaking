@@ -1,0 +1,15 @@
+WB01 direction convention - user correction, October 12, 2026
+
+Always name the surf branches from the rider's perspective facing shore.
+For production_dp100_reef2aim, shoreward travel is decreasing native y:
+
+Surf left  = east = positive native x.
+Surf right = west = negative native x.
+
+These branch names remain fixed when the camera looks upstream or orbits.
+Screen left and screen right describe the image only; they do not rename the
+surf branches. The display coordinate rotation is native (x, y, z) -> (x, z, -y).
+Never infer a surf branch from the camera's screen direction alone.
+
+This mapping is implemented in the 3D presets and both 4K films, and recorded
+in media/manifest.json. Preserve this file with future WB01 viewer revisions.

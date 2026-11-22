@@ -1,0 +1,160 @@
+
+
+ <GENCASE>  Copyright (c) 2025 by Dr Jose M. Dominguez
+ All rights reserved.
+
+ GenCase is a free tool for DualSPHysics simulations.
+ DualSPHysics project is an international collaboration between
+ University of Vigo (Spain) and University of Manchester (UK).
+
+ Redistribution and use in binary form, without modification, are
+ permitted provided that the following conditions are met:
+ * Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+ * Redistributions or modifications of source code are not permitted 
+   unless expressly authorised, and must retain the above copyright 
+   notice, this list of conditions and the following disclaimer.
+ * Neither the name of the GenCase nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY
+ DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+ (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+GenCase v5.4.354.01 (07-04-2025)
+=================================
+OmpThreads: 4
+
+[LoadXMLInit]
+List: MAIN
+
+Total operations: 82
+[LoadXMLInit-End  time:0.001s]
+
+[Draw]
+List of available variables: Gravity_x=[0]  Gravity_y=[0]  Gravity_z=[-9.81]  Rhop0=[1000]  VResId=[0]  Dp=[0.1]  PosMin_x=[-111]  PosMin_y=[-54.9]  PosMin_z=[-4.25]  PosMax_x=[111.1]  PosMax_y=[77.8]  PosMax_z=[8]  CaseName=["wave_bending_with_tubing_waves"]  Data2D=[0]  Data2DPosy=[0]  H=[0.13]  MassBound=[1]  MassFluid=[1]
+
+Mk size: 1 bytes
+Case limits: (-111,-54.9,-4.25) - (111.1,77.8,8)
+Distance between points (Dp): 0.1
+Reference position: (0,0,0.05)
+Case domain: (0,0,0)-(2220,1325,121)
+Domain points: 2221 x 1326 x 122 = 359,295,612
+Case parts: 1 x 122z
+Memory: 0.33 GiB  342.65 MiB  (359,295,612)
+
+> MAIN
+<MAIN (Operations= 42+40+0 = 82)
+
+Triangles: 0 (0 ignored)
+[Draw-End  time:5.029s]
+
+[LoadsXMLConfig]
+Execution parameters.
+Initials configuration.
+Floating bodies configuration.
+Properties configuration.
+Predefined motion configuration.
+[LoadsXMLConfig-End  time:0.000s]
+
+[PreparePoints]
+Computing Vtk-Cells data...  (time:0.741s)
+BitSizeTot: 35 (6 + 11+11+7)
+Points loaded: 35,143,586
+Sorting points by Z...
+Sorting points by Mk...
+Computing Grid-points...  (time:1.321s)
+
+List of Points:
+Points -> Fixed-Boundary particles:
+  block[  0] (mk: 10): 6005583  -->  6005583
+  block[  1] (mk: 11): 2013433  -->  2013433
+Points -> Moving-Boundary particles:
+  block[  2] (mk: 20):  11360  -->   11360
+  block[  3] (mk: 21):  11840  -->   11840
+  block[  4] (mk: 22):  11840  -->   11840
+  block[  5] (mk: 23):  11680  -->   11680
+  block[  6] (mk: 24):  11680  -->   11680
+  block[  7] (mk: 25):  11760  -->   11760
+  block[  8] (mk: 26):  11520  -->   11520
+  block[  9] (mk: 27):  11520  -->   11520
+  block[ 10] (mk: 28):  11680  -->   11680
+  block[ 11] (mk: 29):  11600  -->   11600
+  block[ 12] (mk: 30):  11600  -->   11600
+  block[ 13] (mk: 31):  11680  -->   11680
+  block[ 14] (mk: 32):  11680  -->   11680
+  block[ 15] (mk: 33):  11600  -->   11600
+  block[ 16] (mk: 34):  11600  -->   11600
+  block[ 17] (mk: 35):  11520  -->   11520
+  block[ 18] (mk: 36):  11520  -->   11520
+  block[ 19] (mk: 37):  11520  -->   11520
+  block[ 20] (mk: 38):  11520  -->   11520
+  block[ 21] (mk: 39):  11520  -->   11520
+  block[ 22] (mk: 40):  11520  -->   11520
+  block[ 23] (mk: 41):  11680  -->   11680
+  block[ 24] (mk: 42):  11600  -->   11600
+  block[ 25] (mk: 43):  11600  -->   11600
+  block[ 26] (mk: 44):  11840  -->   11840
+  block[ 27] (mk: 45):  11680  -->   11680
+  block[ 28] (mk: 46):  11440  -->   11440
+  block[ 29] (mk: 47):  11760  -->   11760
+  block[ 30] (mk: 48):  11840  -->   11840
+  block[ 31] (mk: 49):  11760  -->   11760
+  block[ 32] (mk: 50):  11760  -->   11760
+  block[ 33] (mk: 51):  11680  -->   11680
+  block[ 34] (mk: 52):  11680  -->   11680
+  block[ 35] (mk: 53):   7840  -->    7840
+  block[ 36] (mk: 54):   7920  -->    7920
+  block[ 37] (mk: 55):   7840  -->    7840
+  block[ 38] (mk: 56):  11600  -->   11600
+Points -> Fluid particles:
+  block[ 39] (mk:  1): 26705290  -->  26705290
+
+Particle summary:
+  Fixed....: 8,019,016  id:(0-8019015)   MKs:2 (10-11)
+  Moving...: 419,280  id:(8019016-8438295)   MKs:37 (20-56)
+  Floating.: 0
+  Fluid....: 26,705,290  id:(8438296-35143585)   MKs:1 (1)
+
+Total particles: 35,143,586 (bound=8438296 (fx=8019016 mv=419280 ft=0) fluid=26705290)
+Total MK blocks: 40 (bound=39 (fx=2 mv=37 ft=0) fluid=1)
+
+Maximum depth: 3.5 (fixed)
+Speed of system: 12 (fixed)
+Speed of sound: max(coefsound*speedsystem,10*sqrt(g*depth))
+Speed of sound: 240 max(240,58.5961)
+Speed of sound: 160 (fixed)
+
+Coefh:0.750555 (hdp:1.300000)
+
+[PreparePoints-End  time:2.259s]
+
+[SaveCase3D]
+wave_bending_with_tubing_waves_MkCells.vtk  (time:0.027s, shapes:738,442, points:2,953,768)
+wave_bending_with_tubing_waves.bi4<double>  (time:3.086s)
+wave_bending_with_tubing_waves.xml  (time:0.001s)
+
+Save files time: 3.114s
+
+Particle limits:
+  X range: -99.2 to 99.3 [m]
+  Y range: -49.4 to 73 [m]
+  Z range: -3.85 to 4.45 [m]
+
+[SaveCase3D-End  time:7.913s]
+
+
+Time of execution: 15.203 sec. (4 threads)
+
+Finished execution (code=0).
+

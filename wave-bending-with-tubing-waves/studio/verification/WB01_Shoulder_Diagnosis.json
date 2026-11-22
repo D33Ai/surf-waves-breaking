@@ -1,0 +1,54 @@
+{
+  "part": 158,
+  "time_s": 10.27011061442507,
+  "native_records": 35143586,
+  "water_records": 26705290,
+  "particle_spacing_m": 0.1,
+  "smoothing_length_m": 0.13,
+  "support_radius_m": 0.26,
+  "current_grid_m": 0.12,
+  "diagnostic_grid_m": 0.06,
+  "isovalue_Kcorr": 0.5,
+  "same_native_input_and_kernel": true,
+  "source_CFD_changed": false,
+  "baseline_mesh_replaced": false,
+  "sections": [
+    {
+      "x_m": -44.0,
+      "native_particles_in_slab": 2485,
+      "slab_thickness_m": 0.12,
+      "coarse_cut_points": 495,
+      "fine_cut_points": 991,
+      "coarse_to_fine_nearest_distance_median_m": 0.004525667921719865,
+      "coarse_to_fine_nearest_distance_p95_m": 0.011504511535167692
+    },
+    {
+      "x_m": -40.0,
+      "native_particles_in_slab": 2765,
+      "slab_thickness_m": 0.12,
+      "coarse_cut_points": 542,
+      "fine_cut_points": 1087,
+      "coarse_to_fine_nearest_distance_median_m": 0.0038507250137627125,
+      "coarse_to_fine_nearest_distance_p95_m": 0.010840099176272716
+    },
+    {
+      "x_m": -36.0,
+      "native_particles_in_slab": 3077,
+      "slab_thickness_m": 0.12,
+      "coarse_cut_points": 659,
+      "fine_cut_points": 1300,
+      "coarse_to_fine_nearest_distance_median_m": 0.0034303665161132812,
+      "coarse_to_fine_nearest_distance_p95_m": 0.008306157588958741
+    },
+    {
+      "x_m": -32.0,
+      "native_particles_in_slab": 3190,
+      "slab_thickness_m": 0.12,
+      "coarse_cut_points": 664,
+      "fine_cut_points": 1340,
+      "coarse_to_fine_nearest_distance_median_m": 0.0048079653790348426,
+      "coarse_to_fine_nearest_distance_p95_m": 0.02209413140067882
+    }
+  ],
+  "limitation": "Nearest contour distances and four local cuts are diagnostic comparisons, not physical convergence or experimental validation. Particle plots use every fluid record in each declared slab and plot window."
+}

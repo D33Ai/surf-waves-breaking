@@ -1,0 +1,340 @@
+{
+  "schema": "slablab-deathpeak-3c-v1",
+  "name": "DeathPeak 3C",
+  "params": {
+    "power": 3.55,
+    "left": 1,
+    "center": 0.82,
+    "right": 1,
+    "leftDelay": 0,
+    "centerDelay": 0,
+    "rightDelay": 0,
+    "focusZ": 44,
+    "reefDepth": 1.1,
+    "ledge": 2.7,
+    "Tp": 1.65,
+    "Tr": 6.8,
+    "meet": 12,
+    "duration": 19,
+    "nx": 160,
+    "nz": 144
+  },
+  "bathy": {
+    "uReef": 1.1,
+    "uMellow": 1.85,
+    "uChan": 2.55,
+    "uLedge": 2.7,
+    "uXReef": 22.5,
+    "uTanA": 0.48,
+    "uPadRamp": 0.07,
+    "uBomOn": 0,
+    "uBomX": -13.2,
+    "uBomZ": 34.8,
+    "uBomH": 0.372,
+    "uBomR": 6.6,
+    "uBomE": 2.1,
+    "uRmpOn": 0,
+    "uRmpX": 10.799999999999999,
+    "uRmpZ": 42,
+    "uRmpH": 0.288,
+    "uRmpR": 5.3999999999999995,
+    "uRmpD": 0.51,
+    "uSMOn": 0,
+    "uSMChipDepth": 0.72,
+    "uSMChipX": -16.2,
+    "uSMChipZ": 24,
+    "uSMChipRun": 7.8,
+    "uSMChipWidth": 5.7,
+    "uRcW": 4.8,
+    "uRcH": 2.64
+  },
+  "caissons": [
+    {
+      "x0": -37.74,
+      "x1": -35.7,
+      "amp": 0,
+      "t0": 2.466859776382276
+    },
+    {
+      "x0": -35.7,
+      "x1": -33.660000000000004,
+      "amp": 0,
+      "t0": 2.6621454704037726
+    },
+    {
+      "x0": -33.660000000000004,
+      "x1": -31.620000000000005,
+      "amp": 0.7107768621834256,
+      "t0": 2.8504669468194868
+    },
+    {
+      "x0": -31.62,
+      "x1": -29.580000000000002,
+      "amp": 0.825,
+      "t0": 3.0313410503341567
+    },
+    {
+      "x0": -29.580000000000002,
+      "x1": -27.540000000000003,
+      "amp": 0.9181155550916423,
+      "t0": 3.2042607716096905
+    },
+    {
+      "x0": -27.540000000000003,
+      "x1": -25.500000000000004,
+      "amp": 0.9788924172750679,
+      "t0": 3.3686974931099734
+    },
+    {
+      "x0": -25.5,
+      "x1": -23.46,
+      "amp": 1,
+      "t0": 3.524104233182582
+    },
+    {
+      "x0": -23.46,
+      "x1": -21.42,
+      "amp": 0.9788924172750679,
+      "t0": 3.669920022819098
+    },
+    {
+      "x0": -21.42,
+      "x1": -19.380000000000003,
+      "amp": 0.9181155550916423,
+      "t0": 3.805575523379825
+    },
+    {
+      "x0": -19.380000000000003,
+      "x1": -17.340000000000003,
+      "amp": 0.8250000000000002,
+      "t0": 3.9304999487276415
+    },
+    {
+      "x0": -17.340000000000003,
+      "x1": -15.300000000000004,
+      "amp": 0.7107768621834256,
+      "t0": 4.04412928930052
+    },
+    {
+      "x0": -15.3,
+      "x1": -13.260000000000002,
+      "amp": 0,
+      "t0": 4.145915748400221
+    },
+    {
+      "x0": -13.260000000000002,
+      "x1": -11.220000000000002,
+      "amp": 0,
+      "t0": 4.235338195343079
+    },
+    {
+      "x0": -11.220000000000002,
+      "x1": -9.180000000000003,
+      "amp": 0,
+      "t0": 4.3119133231839415
+    },
+    {
+      "x0": -9.18,
+      "x1": -7.14,
+      "amp": 0,
+      "t0": 4.375207082012285
+    },
+    {
+      "x0": -7.140000000000001,
+      "x1": -5.1000000000000005,
+      "amp": 0.6797427764857191,
+      "t0": 4.424845857679138
+    },
+    {
+      "x0": -5.100000000000001,
+      "x1": -3.0600000000000014,
+      "amp": 0.7520775602553155,
+      "t0": 4.460526797565058
+    },
+    {
+      "x0": -3.0600000000000023,
+      "x1": -1.0200000000000022,
+      "amp": 0.8021347837695963,
+      "t0": 4.482026665906086
+    },
+    {
+      "x0": -1.0200000000000031,
+      "x1": 1.019999999999997,
+      "amp": 0.82,
+      "t0": 4.489208652738459
+    },
+    {
+      "x0": 1.019999999999996,
+      "x1": 3.059999999999996,
+      "amp": 0.8021347837695963,
+      "t0": 4.482026665906086
+    },
+    {
+      "x0": 3.059999999999995,
+      "x1": 5.099999999999995,
+      "amp": 0.7520775602553156,
+      "t0": 4.460526797565058
+    },
+    {
+      "x0": 5.100000000000001,
+      "x1": 7.1400000000000015,
+      "amp": 0.679742776485719,
+      "t0": 4.424845857679138
+    },
+    {
+      "x0": 7.140000000000001,
+      "x1": 9.18,
+      "amp": 0,
+      "t0": 4.375207082012285
+    },
+    {
+      "x0": 9.18,
+      "x1": 11.219999999999999,
+      "amp": 0,
+      "t0": 4.3119133231839415
+    },
+    {
+      "x0": 11.219999999999999,
+      "x1": 13.259999999999998,
+      "amp": 0,
+      "t0": 4.235338195343079
+    },
+    {
+      "x0": 13.259999999999998,
+      "x1": 15.299999999999997,
+      "amp": 0,
+      "t0": 4.145915748400224
+    },
+    {
+      "x0": 15.299999999999997,
+      "x1": 17.339999999999996,
+      "amp": 0.7107768621834256,
+      "t0": 4.044129289300522
+    },
+    {
+      "x0": 17.339999999999996,
+      "x1": 19.379999999999995,
+      "amp": 0.825,
+      "t0": 3.9304999487276433
+    },
+    {
+      "x0": 19.380000000000003,
+      "x1": 21.42,
+      "amp": 0.9181155550916423,
+      "t0": 3.805575523379825
+    },
+    {
+      "x0": 21.42,
+      "x1": 23.46,
+      "amp": 0.9788924172750679,
+      "t0": 3.669920022819098
+    },
+    {
+      "x0": 23.46,
+      "x1": 25.5,
+      "amp": 1,
+      "t0": 3.524104233182582
+    },
+    {
+      "x0": 25.5,
+      "x1": 27.54,
+      "amp": 0.9788924172750679,
+      "t0": 3.368697493109976
+    },
+    {
+      "x0": 27.54,
+      "x1": 29.58,
+      "amp": 0.9181155550916423,
+      "t0": 3.2042607716096905
+    },
+    {
+      "x0": 29.580000000000005,
+      "x1": 31.620000000000005,
+      "amp": 0.8250000000000002,
+      "t0": 3.031341050334155
+    },
+    {
+      "x0": 31.619999999999997,
+      "x1": 33.66,
+      "amp": 0.7107768621834256,
+      "t0": 2.8504669468194868
+    },
+    {
+      "x0": 33.660000000000004,
+      "x1": 35.7,
+      "amp": 0,
+      "t0": 2.6621454704037726
+    },
+    {
+      "x0": 35.699999999999996,
+      "x1": 37.739999999999995,
+      "amp": 0,
+      "t0": 2.466859776382276
+    }
+  ],
+  "bankMap": [
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    -1,
+    -1
+  ],
+  "provenance": {
+    "sourceFile": "SlabLab_RD_Master.html",
+    "sourceFileVersion": 3,
+    "sourceTimestamp": "2026-10-02T05:13:03Z",
+    "component": "main",
+    "core": "NLSW / longitudinal weak-dispersion correction / SSP-RK2 / MUSCL hydrostatic HLL-contact flux",
+    "sourceSha256": "06ef018b3298d608d158004e53a3ac5af0241396d27cd4cfd8b6af6895a79beb",
+    "kernelSha256": "bcbe5b1b8d56ac18c6506825fd540b04ef3b203b0550cd6582f4288df38a7711",
+    "kernelChanged": false,
+    "visualBase": "R&D Master v7 folded ballistic lip",
+    "visualChange": "Body-fitted mesh with C1 crest-descriptor regularization; Catmull-Rom display interpolation; thickened ballistic sheet normalized to measured launch height. Numerical fields are unchanged.",
+    "run": "DeathPeak 3C / 2026-10-05",
+    "limits": "Depth-integrated field. Only longitudinal weak dispersion is included; lateral dispersion is neglected. Lip, barrel air cavity and impact foam are kinematic reconstructions, not resolved SPH/VOF. Neither hardware nor safety validated. Side shoulders and upstream pulses are not constrained to six feet."
+  },
+  "modelBoundary": {
+    "computed": "Nonlinear depth-integrated surface, two horizontal momenta, caisson boundary forcing, bed response, sponges and diagnostic foam; longitudinal weak dispersion only.",
+    "reconstructed": "Overturning lip, thick ballistic sheet, barrel air cavity, impact appearance and fine rendered surface.",
+    "sixFootDefinition": "Maximum crest-to-trough estimate in |x|<3.2m, 31<z<37.5m, across saved numerical states. Not a global wave-height cap.",
+    "notPerformed": [
+      "SPH/VOF validation of this recipe",
+      "Physical basin validation",
+      "Hardware specification",
+      "Grid-convergence study"
+    ],
+    "knownLimit": "The kernel neglects lateral dispersion, so oblique-wave focusing is an exploratory approximation."
+  }
+}

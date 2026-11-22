@@ -1,0 +1,63 @@
+WB01 SHOULDER AND LIP REVIEW — OCTOBER 12, 2026
+
+Result
+The larger contour irregularities and overturning lip in the tested west-branch
+region persist when the reconstruction grid is halved. The native particles
+also show the curling water and a local cavity. This is evidence against the
+12 cm extraction grid being the main cause of the tested wave shape. It does
+not establish that every visible bump is a physical feature rather than SPH
+numerical noise or reconstruction behavior.
+
+What was checked
+Native state 158 at 10.270110614 s; all 35,143,586 records were read, including
+26,705,290 water records. Particle spacing is 0.10 m; h is 0.13 m; kernel support
+radius is 0.26 m. A diagnostic reconstruction used a 0.06 m sampling grid, with
+the same native input, interpolation support and Kcorr isovalue 0.5 as the
+existing 0.12 m reconstruction. The baseline animation was not replaced.
+
+Four cuts at native x = -44, -40, -36 and -32 m compared both meshes with every
+native water particle in each declared 0.12 m thick slab and plot window.
+Median nearest sampled-contour distances were 3.4–4.8 mm; the 95th percentile
+was 8.3–22.1 mm. These are nearest-point diagnostics on four local sections,
+not a signed surface error, a whole-field convergence study or experimental
+validation. See WB01_Shoulder_Reconstruction_Comparison.png and the JSON data.
+
+The cuts show different breaking stages at one instant: an unbroken shoulder,
+an overturning lip, a local cavity and broken water. A cavity in a 2D cut does
+not alone prove a continuous, fully enclosed three-dimensional barrel.
+
+What can be improved without changing the water
+The default fine reflection texture is now off and surface roughness is 0.30.
+This reduces artificial normal perturbation and sharp glints. Users can restore
+the texture or adjust roughness. No source water vertex, triangle, timing or
+physical field has been moved, smoothed or invented. Genuine contour bumps
+remain visible. Making the mesh itself smoother would change its displayed
+contour, even if the underlying CFD files were preserved.
+
+What constrains the barrel
+The current motion follows the saved CFD states; the viewer does not synchronize
+the lip or interpolate invented water shapes between states. Checkpoints are
+about 0.065 s apart (roughly 15.4 distinct saved states per simulated second),
+which also limits the motion cadence available without interpolation or a new
+run with more frequent output. A finer extraction
+grid can describe the existing particle-supported contour more finely but does
+not create a new peeling sequence. The 10 cm particle resolution, forcing,
+bathymetry and single-phase model remain the constraints of this run. This is
+not a claim that it is the best possible SPH model. A physically different,
+smoother or better-resolved barrel would require a separate, validated study;
+changing air/water treatment, resolution or forcing is not a cosmetic fix.
+
+Desert setting
+Arabian sand dunes are independent cosmetic scenery outside the native water
+footprint, with sand, sky and dunes only. They do not modify the simulated reef
+or water. Both 3D orbit and the new 4K film variants use this setting. The coastal
+backdrop remains selectable. Surf left = east/+x; surf right = west/-x, as seen
+by a rider facing shore/native -y, regardless of camera orientation.
+
+Primary technical references
+DualSPHysics post-processing: IsoSurface applies marching cubes to an SPH-
+interpolated scalar grid; DistNode controls that grid spacing.
+https://github.com/DualSPHysics/DualSPHysics/wiki/5.-Running-DualSPHysics
+DualSPHysics formulation: particle disorder and free-surface kernel support
+can affect numerical noise; two-phase treatment addresses air/water phenomena.
+https://github.com/DualSPHysics/DualSPHysics/wiki/3.-SPH-formulation

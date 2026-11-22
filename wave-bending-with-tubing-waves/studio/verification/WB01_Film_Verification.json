@@ -1,0 +1,44 @@
+{
+  "source_states": 201,
+  "geometry_thinning": false,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "movies": {
+    "left": {
+      "webm": {
+        "decoded_frames": 201,
+        "bytes": 426068969,
+        "sha256": "c191f3e382fb2a5b833d79ffe0325987f0fd66b1882af174acf2f9060440589b",
+        "pixel_identical_frames": 201,
+        "mismatch_indices": []
+      },
+      "mp4": {
+        "decoded_frames": 201,
+        "bytes": 42489406,
+        "sha256": "be2705c14635f313fa37e634cc7c56003929e657cde410d55f414928bf3c52f5",
+        "pixel_identical_frames": 0,
+        "mismatch_indices": null
+      }
+    },
+    "right": {
+      "webm": {
+        "decoded_frames": 201,
+        "bytes": 369077041,
+        "sha256": "74faa8b11b24b38ba7e845bfe50c8244969e4b479ce8f9918ba5270ea30975fb",
+        "pixel_identical_frames": 201,
+        "mismatch_indices": []
+      },
+      "mp4": {
+        "decoded_frames": 201,
+        "bytes": 40503949,
+        "sha256": "2ef3c3537243dac094c942008f010df0f5b5a61e70875db1489e5ebf21b892a0",
+        "pixel_identical_frames": 0,
+        "mismatch_indices": null
+      }
+    }
+  },
+  "lossless_rgb_all_frames_verified": true,
+  "elapsed_s": 53.1
+}

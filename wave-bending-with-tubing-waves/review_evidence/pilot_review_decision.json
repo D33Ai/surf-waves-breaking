@@ -1,0 +1,97 @@
+{
+  "approved_for_production": true,
+  "decision_type": "Exploratory resolution refinement of the best screened candidate; not a two-barrel design certification",
+  "created_utc": "2026-10-02T20:58:57.199273+00:00",
+  "pilot_case": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/pilot_dp250_reef2aim/wave_bending_with_tubing_waves",
+  "pilot_run": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/runs/pilot_dp250_reef2aim",
+  "production_case": "/home/user/SlabLabRuns/wave_bending_with_tubing_waves_SPH_BeachR1_20261002/cases/production_dp100_reef2aim/wave_bending_with_tubing_waves",
+  "production_manifest_sha256": "ac9abab6fa1e81532927da03b0382766bcacc3c103f7b3bea6c2898322680a59",
+  "pilot_manifest_sha256": "9160b644b1d9a64d31843b95379ef0c09bb78aac73f205e5c741900f4251754b",
+  "pilot_native_audit_sha256": "e04e11f0b621650605b54dbff5ed06f6ec260254025d1cd0b5de4b5ce4cf756a",
+  "pilot_numerical_screening_pass": true,
+  "physical_validation": false,
+  "target_two_long_barrels_demonstrated": false,
+  "native_review": [
+    "Actual nose sections5/6/8/10/12s; matched east/west20/30m sections;8/10s native plan views; full gauge histories.",
+    "Sloping beach shows run-up/spreading without the old vertical peninsula-face jet in reviewed sections.",
+    "Shallower outward reef produces a sharper nose front and west steepening/curl before beach absorption.",
+    "East middle/far arm remains weaker and rounded; full two-sided long barrels are not demonstrated."
+  ],
+  "candidate_comparison": {
+    "east30_crest_elevation_m": {
+      "reef2": 0.645494,
+      "phase": 0.74355,
+      "aim": 0.755255
+    },
+    "east45_crest_elevation_m": {
+      "reef2": 0.453433,
+      "phase": 0.541254,
+      "aim": 0.5576
+    },
+    "west30_crest_elevation_m": {
+      "phase": 1.37869,
+      "aim": 1.37728
+    },
+    "interpretation": "Native elevations, not crest-to-trough heights. Direction-only gain is modest; no large-gain claim."
+  },
+  "reason_for_refinement": [
+    "User requested a high-particle-count13s SPH experiment with native particle and overhang-capable surface views.",
+    "Further blind coarse geometry/forcing changes are not justified by these data; refine the best stable screened candidate and measure the actual result.",
+    "10cm reduces the DBC gap and increases wave-face resolution. Kernel support2h reduces from0.65m to0.26m, below the0.388m minimum chamber separation; improved source isolation is a hypothesis to test, not an established explanation.",
+    "The actual coarse lattice audit found cross-separator fluid-neighbor pairs only at bays1\u20132 and18\u201319, not specifically the narrow east bays; this is not a demonstrated cause of the eastern deficit."
+  ],
+  "remaining_limits": [
+    "Unequal branch response remains a material design limitation.",
+    "Water-only SPH omits resolved trapped air; no demonstrated grid convergence.",
+    "13s may not cover full far-wing peeling or reflected return.",
+    "Final physical morphology must be reviewed after native fine output exists."
+  ],
+  "output": {
+    "native_saved_states": 201,
+    "save_interval_s": 0.065,
+    "surface_grid_m": 0.12,
+    "particle_review_frames": 20
+  },
+  "case_file_sha256": {
+    "wave_bending_with_tubing_waves.xml": "ca410b6b26d3e8e68871971df10959d13b03bbc835e8cdab49ea34870a1e8bb6",
+    "wave_bending_with_tubing_waves_Def.xml": "b74f242c7bbe65135126f0141a481d6b1b5e8f05246fe38b1c3cc35b4245ff50",
+    "wave_bending_with_tubing_waves.bi4": "567a968dbf3270decd0dba692df9c9edcb502d275a3c746221ce998ebd984287",
+    "Motion_00.dat": "e7f5b70ce6ce5baf6c45889333d7f53d860a8b0ec5ca15afe0c42743a1793156",
+    "Motion_01.dat": "b4386db5a995872b0693f72f3442e03b3a3388b1aeb5930a965aca269e2ef71e",
+    "Motion_02.dat": "0d41c67ed270954aac201690892d4aa22f996d2b78963c1f7a025474f2176638",
+    "Motion_03.dat": "9b75d3ed4f2f32fd2c480cc7d650dae1d818bce443f489ea110ec0fbde2c70fd",
+    "Motion_04.dat": "0cca3b80ecee1b19a057399dd25bf4baba12629a9922126ddc1e701addc2c0c6",
+    "Motion_05.dat": "a7b555fa5c472d9941ff96185648d1ef221feb6f47ce9500fbc7a40c21627bb2",
+    "Motion_06.dat": "df837a127a788eb16d7ef38335d3352f816cf98289bc74594a37ee7dacc77d19",
+    "Motion_07.dat": "dafee7881d27c8a69ec16d9a9d89960b1d2a339d9f6e8fbf0057502a7526b302",
+    "Motion_08.dat": "17db1d5ba92d7b1758a4ae4fd5ddeb4b49738fc386899f01a7e85428b1d1ddc0",
+    "Motion_09.dat": "acffcfbc5a9e68ab272b1fb722786836f64c50670922432b3541641d25c4591c",
+    "Motion_10.dat": "39f2cb967698b764db3beabb2688afdd7357f01bb9afaf4ffcbfb61f68576bb0",
+    "Motion_11.dat": "1ba81d81793ca303e45c1d6a3b3cba3443fd0b1143a0bd1a54ff62f248a6f406",
+    "Motion_12.dat": "5fac1eb773ff7c19798cf1a95e91c279a5aeed8ad97fb3e2e8dc0ad1bd95c0ae",
+    "Motion_13.dat": "40f555d4af830a41c0a20d1afb0620694050c4eb4d462d798b2c69ef9c9b35dc",
+    "Motion_14.dat": "50da9b50d14da1904e1ab498c31f3c9c84f7e4cf87e2fa7d3ea3479a27991180",
+    "Motion_15.dat": "6e8d854108dd87f1e8b602779a02b149022cd41c3f5f3fc93babe4cb9ad6a614",
+    "Motion_16.dat": "4fa974623243d637c8fc5db9b95b06ff8e81e86b122d56ba24eedebe6eb5eccb",
+    "Motion_17.dat": "19aefa4f93314a50dae9682c4ad32954b97bcaa059444da6948f888ee684ac4f",
+    "Motion_18.dat": "32568f9bcf27cbf5ee5f602af2d11bb3a1654c1233482da0ea7f31f676b01e50",
+    "Motion_19.dat": "49887287c9f0b00922c72bd15ad3262aea9dd17eac6b8f5a2ec1fe684e67becd",
+    "Motion_20.dat": "4c0b0112562a68022eb6a7e0603cf4067fe1143354c7d47dbe0a4548a0102d1c",
+    "Motion_21.dat": "02c538e539caf7a0afe35f9e4ea5f37a64ff4a005c305197d94b84866bf81252",
+    "Motion_22.dat": "4a5954316bde8c35844e84a3c8b1c24f6fa5d494acdd8d8822836a8779096c93",
+    "Motion_23.dat": "641fbac19401bfd2de7af4ef70f6f5d40628b4e279c13992607e2647012b451e",
+    "Motion_24.dat": "f3b85523633355996195a644a86c5f26380033d1fb0df5c39be7191e8a37edfa",
+    "Motion_25.dat": "dac48de4aac4917bc5c708198914ae4b430cc4cba8ce6277f318aecb5c794695",
+    "Motion_26.dat": "f5dfbd1009908c1d14c4c75ee7bd069e8d490b2401e4a62e6b9e7f422b7ae46c",
+    "Motion_27.dat": "a12a2d8070c2a663a46311379a4bb58a000fdf4de1316da12ec4a10683b992d3",
+    "Motion_28.dat": "febcd2257524e504fce065327149c88f55d215e6944315e510d4b231abc0a8b1",
+    "Motion_29.dat": "acc429d5445927c147eda162bc36a49870866b8b8dfcc3cecdbcfb645b88e88d",
+    "Motion_30.dat": "11f969c3eb56d59e3643340da2a6bea24f8baff631b7115c9066b60ebb502edc",
+    "Motion_31.dat": "fc158ee2b0b370fdc92e6b808e96b1d21cfa80724a14227eeda9286f15ae8e0a",
+    "Motion_32.dat": "b669fb550adca6ca7545c4f437f362dc283a6560bc937268d174668784005ae7",
+    "Motion_33.dat": "b446051aa53fde677c83b3ecc514fe4ff3d1b6830aedf6ea02174119678daf8c",
+    "Motion_34.dat": "493556232e8c068a02a448a8c3f09da4b1fbe90e29213f14a25a16b0b221d93d",
+    "Motion_35.dat": "6d144e2f1e8453c446ffd0217128682be5d8f7f1a68a0672f3291db6f9c8302b",
+    "Motion_36.dat": "92aaa8374ff21725df14e3ae328ef307c558b4a6df4875ad01f420841886c271"
+  }
+}

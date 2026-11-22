@@ -1,0 +1,25 @@
+{
+  "kind": "cosmetic_scenery",
+  "name": "Arabian sand dunes",
+  "vertex_count": 161122,
+  "index_count": 956988,
+  "vertex_bytes": 3866928,
+  "index_bytes": 3827952,
+  "native_axes": "x east, y north, z up",
+  "excluded_water_footprint": [
+    -101.04,
+    101.04,
+    -43.44,
+    73.44
+  ],
+  "source_water_geometry_modified": false,
+  "objects": "sand dunes only; no buildings, plants or people",
+  "files": {
+    "desert.vertices.bin": {
+      "sha256": "724ac5cc07b87259be8824d877091b21bee367b74fcd40af18cac2681d5047f0"
+    },
+    "desert.indices.bin": {
+      "sha256": "b376f0689b83c8167f41a757072635b72d2c62a2aab9544c42a0f040652041a9"
+    }
+  }
+}

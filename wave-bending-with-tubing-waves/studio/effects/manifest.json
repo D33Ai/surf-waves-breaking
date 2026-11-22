@@ -1,0 +1,1960 @@
+{
+  "status": "ready",
+  "width": 504,
+  "height": 291,
+  "cell_m": 0.4,
+  "bounds": [
+    -100.8,
+    -43.2,
+    100.8,
+    73.2
+  ],
+  "texture_bytes": 146664,
+  "frames": [
+    {
+      "part": 0,
+      "time_s": 0.0,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0000.bin"
+    },
+    {
+      "part": 1,
+      "time_s": 0.06503233898881654,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0001.bin"
+    },
+    {
+      "part": 2,
+      "time_s": 0.1300344288932667,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0002.bin"
+    },
+    {
+      "part": 3,
+      "time_s": 0.1950426065135308,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0003.bin"
+    },
+    {
+      "part": 4,
+      "time_s": 0.2601273655572307,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0004.bin"
+    },
+    {
+      "part": 5,
+      "time_s": 0.3250631391890704,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0005.bin"
+    },
+    {
+      "part": 6,
+      "time_s": 0.3901078906671929,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0006.bin"
+    },
+    {
+      "part": 7,
+      "time_s": 0.4551259518276641,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0007.bin"
+    },
+    {
+      "part": 8,
+      "time_s": 0.5200706250389998,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0008.bin"
+    },
+    {
+      "part": 9,
+      "time_s": 0.5850720596819279,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0009.bin"
+    },
+    {
+      "part": 10,
+      "time_s": 0.650118879423264,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0010.bin"
+    },
+    {
+      "part": 11,
+      "time_s": 0.7151238729801971,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0011.bin"
+    },
+    {
+      "part": 12,
+      "time_s": 0.7800707629195,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0012.bin"
+    },
+    {
+      "part": 13,
+      "time_s": 0.8451277380509526,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0013.bin"
+    },
+    {
+      "part": 14,
+      "time_s": 0.9101132342121713,
+      "underside_vertices": 4,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0014.bin"
+    },
+    {
+      "part": 15,
+      "time_s": 0.975082741907718,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0015.bin"
+    },
+    {
+      "part": 16,
+      "time_s": 1.040101765114269,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0016.bin"
+    },
+    {
+      "part": 17,
+      "time_s": 1.105115209187188,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0017.bin"
+    },
+    {
+      "part": 18,
+      "time_s": 1.17010447727236,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0018.bin"
+    },
+    {
+      "part": 19,
+      "time_s": 1.235032676324292,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0019.bin"
+    },
+    {
+      "part": 20,
+      "time_s": 1.300022863809966,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0020.bin"
+    },
+    {
+      "part": 21,
+      "time_s": 1.365082935509161,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0021.bin"
+    },
+    {
+      "part": 22,
+      "time_s": 1.430033679948186,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0022.bin"
+    },
+    {
+      "part": 23,
+      "time_s": 1.495033164519178,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0023.bin"
+    },
+    {
+      "part": 24,
+      "time_s": 1.560076819327128,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0024.bin"
+    },
+    {
+      "part": 25,
+      "time_s": 1.625035112913049,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0025.bin"
+    },
+    {
+      "part": 26,
+      "time_s": 1.690144013893617,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0026.bin"
+    },
+    {
+      "part": 27,
+      "time_s": 1.755145793615479,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0027.bin"
+    },
+    {
+      "part": 28,
+      "time_s": 1.820071768133478,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0028.bin"
+    },
+    {
+      "part": 29,
+      "time_s": 1.885103043737248,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0029.bin"
+    },
+    {
+      "part": 30,
+      "time_s": 1.950116923813169,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0030.bin"
+    },
+    {
+      "part": 31,
+      "time_s": 2.015136343752676,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0031.bin"
+    },
+    {
+      "part": 32,
+      "time_s": 2.080136903771322,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0032.bin"
+    },
+    {
+      "part": 33,
+      "time_s": 2.145090808655407,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0033.bin"
+    },
+    {
+      "part": 34,
+      "time_s": 2.21012967350429,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0034.bin"
+    },
+    {
+      "part": 35,
+      "time_s": 2.275042275626135,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0035.bin"
+    },
+    {
+      "part": 36,
+      "time_s": 2.340102479094035,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0036.bin"
+    },
+    {
+      "part": 37,
+      "time_s": 2.405098131511854,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0037.bin"
+    },
+    {
+      "part": 38,
+      "time_s": 2.470064226616677,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0038.bin"
+    },
+    {
+      "part": 39,
+      "time_s": 2.535065809732017,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0039.bin"
+    },
+    {
+      "part": 40,
+      "time_s": 2.600013280476477,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0040.bin"
+    },
+    {
+      "part": 41,
+      "time_s": 2.665135312847251,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0041.bin"
+    },
+    {
+      "part": 42,
+      "time_s": 2.730134005368903,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0042.bin"
+    },
+    {
+      "part": 43,
+      "time_s": 2.795073781647522,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0043.bin"
+    },
+    {
+      "part": 44,
+      "time_s": 2.860005574338566,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0044.bin"
+    },
+    {
+      "part": 45,
+      "time_s": 2.925097396309753,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0045.bin"
+    },
+    {
+      "part": 46,
+      "time_s": 2.990084179303753,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0046.bin"
+    },
+    {
+      "part": 47,
+      "time_s": 3.055082018883029,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0047.bin"
+    },
+    {
+      "part": 48,
+      "time_s": 3.120009065632943,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0048.bin"
+    },
+    {
+      "part": 49,
+      "time_s": 3.18511653398596,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0049.bin"
+    },
+    {
+      "part": 50,
+      "time_s": 3.250062556252835,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0050.bin"
+    },
+    {
+      "part": 51,
+      "time_s": 3.315002217902979,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0051.bin"
+    },
+    {
+      "part": 52,
+      "time_s": 3.380081623239575,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0052.bin"
+    },
+    {
+      "part": 53,
+      "time_s": 3.445087707392564,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0053.bin"
+    },
+    {
+      "part": 54,
+      "time_s": 3.510065888443006,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0054.bin"
+    },
+    {
+      "part": 55,
+      "time_s": 3.575111800019488,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0055.bin"
+    },
+    {
+      "part": 56,
+      "time_s": 3.640082227704867,
+      "underside_vertices": 1,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0056.bin"
+    },
+    {
+      "part": 57,
+      "time_s": 3.705050808664617,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0057.bin"
+    },
+    {
+      "part": 58,
+      "time_s": 3.770060860788194,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0058.bin"
+    },
+    {
+      "part": 59,
+      "time_s": 3.835038292240015,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0059.bin"
+    },
+    {
+      "part": 60,
+      "time_s": 3.900142711369385,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0060.bin"
+    },
+    {
+      "part": 61,
+      "time_s": 3.965065572988451,
+      "underside_vertices": 1,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0061.bin"
+    },
+    {
+      "part": 62,
+      "time_s": 4.030025113891706,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0062.bin"
+    },
+    {
+      "part": 63,
+      "time_s": 4.095132838637173,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0063.bin"
+    },
+    {
+      "part": 64,
+      "time_s": 4.160044020447178,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0064.bin"
+    },
+    {
+      "part": 65,
+      "time_s": 4.225067717236808,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0065.bin"
+    },
+    {
+      "part": 66,
+      "time_s": 4.290031800099144,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0066.bin"
+    },
+    {
+      "part": 67,
+      "time_s": 4.355040727581359,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0067.bin"
+    },
+    {
+      "part": 68,
+      "time_s": 4.420044749055909,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0068.bin"
+    },
+    {
+      "part": 69,
+      "time_s": 4.485131006873916,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0069.bin"
+    },
+    {
+      "part": 70,
+      "time_s": 4.550116808992301,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0070.bin"
+    },
+    {
+      "part": 71,
+      "time_s": 4.615108341705723,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0071.bin"
+    },
+    {
+      "part": 72,
+      "time_s": 4.680008946771809,
+      "underside_vertices": 11,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0072.bin"
+    },
+    {
+      "part": 73,
+      "time_s": 4.745116282853479,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0073.bin"
+    },
+    {
+      "part": 74,
+      "time_s": 4.810090246349787,
+      "underside_vertices": 9,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0074.bin"
+    },
+    {
+      "part": 75,
+      "time_s": 4.875058150318019,
+      "underside_vertices": 9,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0075.bin"
+    },
+    {
+      "part": 76,
+      "time_s": 4.940059874048271,
+      "underside_vertices": 9,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0076.bin"
+    },
+    {
+      "part": 77,
+      "time_s": 5.00504523839071,
+      "underside_vertices": 10,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0077.bin"
+    },
+    {
+      "part": 78,
+      "time_s": 5.070019896363602,
+      "underside_vertices": 38,
+      "contact_vertices": 32,
+      "seed_cells": 19,
+      "whitewash_cells": 19,
+      "sha256": "4bee24740986b7cf369ba839eaa36310d19a39196bc4fb2e62aedbec01806be3",
+      "file": "whitewash_0078.bin"
+    },
+    {
+      "part": 79,
+      "time_s": 5.135038667787684,
+      "underside_vertices": 20,
+      "contact_vertices": 0,
+      "whitewash_cells": 18,
+      "sha256": "b9af4812147c6fec957d9e4662e9a55386e3b4ce2bbdcb57d9502ae223474003",
+      "file": "whitewash_0079.bin"
+    },
+    {
+      "part": 80,
+      "time_s": 5.200129374389337,
+      "underside_vertices": 19,
+      "contact_vertices": 0,
+      "whitewash_cells": 16,
+      "sha256": "5d9c34e0776531aca431ccaa4329fcf23671d07261ca00be6d2d5ac189d538a7",
+      "file": "whitewash_0080.bin"
+    },
+    {
+      "part": 81,
+      "time_s": 5.265033638699379,
+      "underside_vertices": 9,
+      "contact_vertices": 0,
+      "whitewash_cells": 16,
+      "sha256": "6345e5ab84a7db8baa3dfad3b2fe404da3bf7d7fbbf69fd94bfd4553593d65ce",
+      "file": "whitewash_0081.bin"
+    },
+    {
+      "part": 82,
+      "time_s": 5.33005325900153,
+      "underside_vertices": 12,
+      "contact_vertices": 0,
+      "whitewash_cells": 16,
+      "sha256": "2314ff7ff8abf0c765c60b717543d74e13780833a108964b39e54b1d91de57e2",
+      "file": "whitewash_0082.bin"
+    },
+    {
+      "part": 83,
+      "time_s": 5.395093591333926,
+      "underside_vertices": 37,
+      "contact_vertices": 22,
+      "seed_cells": 11,
+      "whitewash_cells": 27,
+      "sha256": "e07bb18f766d2aa910f126fadf0ba72ddf2749af28666a7509a46b7d91df5777",
+      "file": "whitewash_0083.bin"
+    },
+    {
+      "part": 84,
+      "time_s": 5.460111134824992,
+      "underside_vertices": 86,
+      "contact_vertices": 33,
+      "seed_cells": 15,
+      "whitewash_cells": 30,
+      "sha256": "b85d7f3ca65f1f4b17c6879d83477f6772c39916a4c3905edd3bb384dbd4ed9e",
+      "file": "whitewash_0084.bin"
+    },
+    {
+      "part": 85,
+      "time_s": 5.525127432525862,
+      "underside_vertices": 133,
+      "contact_vertices": 80,
+      "seed_cells": 38,
+      "whitewash_cells": 51,
+      "sha256": "b88cd0afe59968a4a4237088b9883e18a56b23e2097521a1cc25734a53b16bbe",
+      "file": "whitewash_0085.bin"
+    },
+    {
+      "part": 86,
+      "time_s": 5.590147434983454,
+      "underside_vertices": 222,
+      "contact_vertices": 117,
+      "seed_cells": 56,
+      "whitewash_cells": 69,
+      "sha256": "2360a9014cc0908a6ac397a84de23bd17b9e01f176a45ee96ac0a1df5ee17755",
+      "file": "whitewash_0086.bin"
+    },
+    {
+      "part": 87,
+      "time_s": 5.655013212675716,
+      "underside_vertices": 287,
+      "contact_vertices": 133,
+      "seed_cells": 60,
+      "whitewash_cells": 83,
+      "sha256": "5ea266d299a1b156e935b16d6eac89b1091825dfca74d801b4b8e2378f513cc0",
+      "file": "whitewash_0087.bin"
+    },
+    {
+      "part": 88,
+      "time_s": 5.720111014650321,
+      "underside_vertices": 261,
+      "contact_vertices": 131,
+      "seed_cells": 60,
+      "whitewash_cells": 87,
+      "sha256": "c44d387f89cb4c818d7e043a14d049f21a1b6b14ef9b586c6ef4c6acdbc2779b",
+      "file": "whitewash_0088.bin"
+    },
+    {
+      "part": 89,
+      "time_s": 5.785010376083945,
+      "underside_vertices": 228,
+      "contact_vertices": 108,
+      "seed_cells": 63,
+      "whitewash_cells": 115,
+      "sha256": "14a2c7536b8c126f8ffa601ad3a4e83892174b076876ee60a1a7e37cb86aa83a",
+      "file": "whitewash_0089.bin"
+    },
+    {
+      "part": 90,
+      "time_s": 5.850075488186526,
+      "underside_vertices": 172,
+      "contact_vertices": 55,
+      "seed_cells": 41,
+      "whitewash_cells": 118,
+      "sha256": "92b4845003c36b55f5cc92d73b6bd3a130e21597a28ecfda6b616e19867fc5a0",
+      "file": "whitewash_0090.bin"
+    },
+    {
+      "part": 91,
+      "time_s": 5.915061834429626,
+      "underside_vertices": 133,
+      "contact_vertices": 59,
+      "seed_cells": 39,
+      "whitewash_cells": 131,
+      "sha256": "808bb74e1fd1fbbfb61ebc5c3ebd73ea4391c52eaa5e5f6462b3671e20526f66",
+      "file": "whitewash_0091.bin"
+    },
+    {
+      "part": 92,
+      "time_s": 5.980015638699968,
+      "underside_vertices": 119,
+      "contact_vertices": 39,
+      "seed_cells": 14,
+      "whitewash_cells": 131,
+      "sha256": "d3a463b208c9ad2bbd282fb2a208a94bc0344dcdd2c67a532d73d496b722cbb0",
+      "file": "whitewash_0092.bin"
+    },
+    {
+      "part": 93,
+      "time_s": 6.045106780665402,
+      "underside_vertices": 173,
+      "contact_vertices": 74,
+      "seed_cells": 42,
+      "whitewash_cells": 159,
+      "sha256": "a146526f8f96dfbf56620da34d48c79d7866342cdaf86e8f32c8bd98c27df433",
+      "file": "whitewash_0093.bin"
+    },
+    {
+      "part": 94,
+      "time_s": 6.110011798754255,
+      "underside_vertices": 196,
+      "contact_vertices": 84,
+      "seed_cells": 51,
+      "whitewash_cells": 180,
+      "sha256": "402c7d081bbf99b0a7bc2fafd4e0b6366642a63f27e9d1ca72a614dad71fa8be",
+      "file": "whitewash_0094.bin"
+    },
+    {
+      "part": 95,
+      "time_s": 6.175093169928155,
+      "underside_vertices": 348,
+      "contact_vertices": 145,
+      "seed_cells": 114,
+      "whitewash_cells": 247,
+      "sha256": "7dfc4badb9c7a4342d66205de77a7403847ab04de69fe930144fed14b629d1fb",
+      "file": "whitewash_0095.bin"
+    },
+    {
+      "part": 96,
+      "time_s": 6.24007317464189,
+      "underside_vertices": 650,
+      "contact_vertices": 259,
+      "seed_cells": 180,
+      "whitewash_cells": 343,
+      "sha256": "a88876301431fdb4d6178002d5e45e271cf5f3d464b1c64b458cf642a898aba8",
+      "file": "whitewash_0096.bin"
+    },
+    {
+      "part": 97,
+      "time_s": 6.305050604310768,
+      "underside_vertices": 941,
+      "contact_vertices": 568,
+      "seed_cells": 218,
+      "whitewash_cells": 396,
+      "sha256": "1814cdc7fafe0c25315e8d785652c5c6f9b2e1f74546051d1197f82840cd74f9",
+      "file": "whitewash_0097.bin"
+    },
+    {
+      "part": 98,
+      "time_s": 6.370096710285711,
+      "underside_vertices": 990,
+      "contact_vertices": 649,
+      "seed_cells": 286,
+      "whitewash_cells": 486,
+      "sha256": "e984e3810e676b1c9ca6b66f4caf0c6ef0d5216eaf8e830e8fe5534d20c66170",
+      "file": "whitewash_0098.bin"
+    },
+    {
+      "part": 99,
+      "time_s": 6.435025090297295,
+      "underside_vertices": 1010,
+      "contact_vertices": 669,
+      "seed_cells": 320,
+      "whitewash_cells": 564,
+      "sha256": "84609727cd16b35787a5660202aff45dfafaff79e6a6dd3b6118d362f186b266",
+      "file": "whitewash_0099.bin"
+    },
+    {
+      "part": 100,
+      "time_s": 6.500049057896291,
+      "underside_vertices": 1061,
+      "contact_vertices": 728,
+      "seed_cells": 346,
+      "whitewash_cells": 617,
+      "sha256": "298792329b8994c67dd36c8ae5f2e5871664a28bf078c2ad891f71696a2883ce",
+      "file": "whitewash_0100.bin"
+    },
+    {
+      "part": 101,
+      "time_s": 6.56509874994969,
+      "underside_vertices": 1055,
+      "contact_vertices": 669,
+      "seed_cells": 383,
+      "whitewash_cells": 712,
+      "sha256": "f5def255ab4db5568009a8ddbbda7cc4f2eaf632b795d6db3ee2024657683f05",
+      "file": "whitewash_0101.bin"
+    },
+    {
+      "part": 102,
+      "time_s": 6.630036629637792,
+      "underside_vertices": 1263,
+      "contact_vertices": 790,
+      "seed_cells": 422,
+      "whitewash_cells": 793,
+      "sha256": "5ef6a8918f01c5c1fff46223ee634b3a78b2fe29066b449419a94d53268420fb",
+      "file": "whitewash_0102.bin"
+    },
+    {
+      "part": 103,
+      "time_s": 6.695019866935787,
+      "underside_vertices": 1577,
+      "contact_vertices": 1061,
+      "seed_cells": 514,
+      "whitewash_cells": 913,
+      "sha256": "03cbeae41b390513b057d231ae2a85c674a9a5b43d07d4169e96f0cc7b1f96db",
+      "file": "whitewash_0103.bin"
+    },
+    {
+      "part": 104,
+      "time_s": 6.760136646423712,
+      "underside_vertices": 1747,
+      "contact_vertices": 1087,
+      "seed_cells": 527,
+      "whitewash_cells": 997,
+      "sha256": "9eac2f25378583fc2ab9fc41cd26465090cabb856d3dc765d62161e18f70fa85",
+      "file": "whitewash_0104.bin"
+    },
+    {
+      "part": 105,
+      "time_s": 6.825006508312763,
+      "underside_vertices": 1985,
+      "contact_vertices": 1141,
+      "seed_cells": 590,
+      "whitewash_cells": 1075,
+      "sha256": "b1805339f2a2822884dc69f8feb6a64edc9865d25301e8b4c22c1aba0a68fbcd",
+      "file": "whitewash_0105.bin"
+    },
+    {
+      "part": 106,
+      "time_s": 6.890101022977378,
+      "underside_vertices": 2245,
+      "contact_vertices": 1277,
+      "seed_cells": 637,
+      "whitewash_cells": 1181,
+      "sha256": "99f0fd4e7a4f839a0c846b8eaa92a01a733a0b0372b407485540348396c4d64d",
+      "file": "whitewash_0106.bin"
+    },
+    {
+      "part": 107,
+      "time_s": 6.955024748110938,
+      "underside_vertices": 2222,
+      "contact_vertices": 1297,
+      "seed_cells": 699,
+      "whitewash_cells": 1276,
+      "sha256": "3766fd2a6cffcfdedd607eeec22c6ab85ef042b041ddffdd7fb15f45eb5ca32a",
+      "file": "whitewash_0107.bin"
+    },
+    {
+      "part": 108,
+      "time_s": 7.020021738489048,
+      "underside_vertices": 2235,
+      "contact_vertices": 1338,
+      "seed_cells": 758,
+      "whitewash_cells": 1369,
+      "sha256": "a07cd0c0b166782b9c2f870484b21158820cdb6d302a16862a43db0a89b50c20",
+      "file": "whitewash_0108.bin"
+    },
+    {
+      "part": 109,
+      "time_s": 7.085136699107838,
+      "underside_vertices": 2254,
+      "contact_vertices": 1311,
+      "seed_cells": 740,
+      "whitewash_cells": 1465,
+      "sha256": "72b17c1959f82aa16de5f30900dab71ede3ffb7a7042e8fc85a988de08fb441b",
+      "file": "whitewash_0109.bin"
+    },
+    {
+      "part": 110,
+      "time_s": 7.150049003270074,
+      "underside_vertices": 1988,
+      "contact_vertices": 1257,
+      "seed_cells": 752,
+      "whitewash_cells": 1559,
+      "sha256": "c143142268632b040ec6ab320962c913ce5e5f62efbc610a147dd3ed852b2066",
+      "file": "whitewash_0110.bin"
+    },
+    {
+      "part": 111,
+      "time_s": 7.215036645296983,
+      "underside_vertices": 1953,
+      "contact_vertices": 1239,
+      "seed_cells": 748,
+      "whitewash_cells": 1658,
+      "sha256": "71033b6b3b6415429df9c86286e53bab4fde2ab82cd6f3f5bb0096204a8f48f3",
+      "file": "whitewash_0111.bin"
+    },
+    {
+      "part": 112,
+      "time_s": 7.28010121209965,
+      "underside_vertices": 1812,
+      "contact_vertices": 1074,
+      "seed_cells": 694,
+      "whitewash_cells": 1726,
+      "sha256": "b376041d3742fb1cc7da62a56f24ab8f980e9059fc5584f3526a2968beebc574",
+      "file": "whitewash_0112.bin"
+    },
+    {
+      "part": 113,
+      "time_s": 7.345025322815795,
+      "underside_vertices": 1884,
+      "contact_vertices": 1183,
+      "seed_cells": 706,
+      "whitewash_cells": 1820,
+      "sha256": "7cccb541ba910ff8e2f9f9127570575225c4abe876a952339aa6c9b693672bb5",
+      "file": "whitewash_0113.bin"
+    },
+    {
+      "part": 114,
+      "time_s": 7.410061334947446,
+      "underside_vertices": 1736,
+      "contact_vertices": 1073,
+      "seed_cells": 663,
+      "whitewash_cells": 1891,
+      "sha256": "a55a36819e4175d3068ff9b88e231e080e9cf5115b2735cd9c37df170f9a637b",
+      "file": "whitewash_0114.bin"
+    },
+    {
+      "part": 115,
+      "time_s": 7.475016175935052,
+      "underside_vertices": 1524,
+      "contact_vertices": 864,
+      "seed_cells": 566,
+      "whitewash_cells": 1971,
+      "sha256": "a9e6cdc649f15423b758b11aa6db48f87945d78f77f12c395e18c88d6c8c9b88",
+      "file": "whitewash_0115.bin"
+    },
+    {
+      "part": 116,
+      "time_s": 7.540073777698325,
+      "underside_vertices": 1584,
+      "contact_vertices": 869,
+      "seed_cells": 526,
+      "whitewash_cells": 2052,
+      "sha256": "0897a34316d499059d848d29a1ce2c675e46702478f5a3c5426d17446b0f3e42",
+      "file": "whitewash_0116.bin"
+    },
+    {
+      "part": 117,
+      "time_s": 7.605094893709402,
+      "underside_vertices": 1431,
+      "contact_vertices": 787,
+      "seed_cells": 511,
+      "whitewash_cells": 2107,
+      "sha256": "1143537c6c340a46af147ffe0e1c14d7f571959bba9d7e7b607571f57aeafa7e",
+      "file": "whitewash_0117.bin"
+    },
+    {
+      "part": 118,
+      "time_s": 7.670107279053492,
+      "underside_vertices": 1424,
+      "contact_vertices": 835,
+      "seed_cells": 549,
+      "whitewash_cells": 2219,
+      "sha256": "4ac0ce127a946cbd25342e5e1aad169a869b79efb4eab349276262d5f872e9be",
+      "file": "whitewash_0118.bin"
+    },
+    {
+      "part": 119,
+      "time_s": 7.73505232856365,
+      "underside_vertices": 1497,
+      "contact_vertices": 814,
+      "seed_cells": 580,
+      "whitewash_cells": 2340,
+      "sha256": "5885dea9b455998fb4ce6f4c3b18f445ec32c920c2ee2b2977903b6feb7ebf38",
+      "file": "whitewash_0119.bin"
+    },
+    {
+      "part": 120,
+      "time_s": 7.800081803094412,
+      "underside_vertices": 1597,
+      "contact_vertices": 897,
+      "seed_cells": 565,
+      "whitewash_cells": 2456,
+      "sha256": "c197e1351e7e78b2b7e61e1fe71178eb7aaf166de43eadfc328c196cd9858a6b",
+      "file": "whitewash_0120.bin"
+    },
+    {
+      "part": 121,
+      "time_s": 7.865137715478445,
+      "underside_vertices": 1749,
+      "contact_vertices": 932,
+      "seed_cells": 626,
+      "whitewash_cells": 2566,
+      "sha256": "b1cd32491c07f6cb110353c59cfd34dcb2cbbb7c4567e6e5aee911ea0b7dc9ae",
+      "file": "whitewash_0121.bin"
+    },
+    {
+      "part": 122,
+      "time_s": 7.930104139504708,
+      "underside_vertices": 1989,
+      "contact_vertices": 1136,
+      "seed_cells": 650,
+      "whitewash_cells": 2686,
+      "sha256": "0de796c2388654f63ad5c4796d50669d1c0979b220fbb2347ebef8d8a07a233a",
+      "file": "whitewash_0122.bin"
+    },
+    {
+      "part": 123,
+      "time_s": 7.995124997179788,
+      "underside_vertices": 2188,
+      "contact_vertices": 1238,
+      "seed_cells": 732,
+      "whitewash_cells": 2814,
+      "sha256": "5ac5acb0a453c43be3ef4791c2ae6e898bea7dd66abd86181144a8f48b895b60",
+      "file": "whitewash_0123.bin"
+    },
+    {
+      "part": 124,
+      "time_s": 8.06013429931154,
+      "underside_vertices": 2309,
+      "contact_vertices": 1310,
+      "seed_cells": 762,
+      "whitewash_cells": 2925,
+      "sha256": "b77b0999f37042a17b6ff0a4d7af8943450017243cd3518c4986d0ca5706b083",
+      "file": "whitewash_0124.bin"
+    },
+    {
+      "part": 125,
+      "time_s": 8.12506234440349,
+      "underside_vertices": 2388,
+      "contact_vertices": 1397,
+      "seed_cells": 804,
+      "whitewash_cells": 3010,
+      "sha256": "9a4780848c0bfc98859cab0de7f81aa0c3530af9e88fbcf2b5271eede7bb719f",
+      "file": "whitewash_0125.bin"
+    },
+    {
+      "part": 126,
+      "time_s": 8.190093832377935,
+      "underside_vertices": 2462,
+      "contact_vertices": 1455,
+      "seed_cells": 823,
+      "whitewash_cells": 3129,
+      "sha256": "50780b156d31d08718b9d7d274e3d6cbd9149e19f0489105ffc4f9ca4ffcd488",
+      "file": "whitewash_0126.bin"
+    },
+    {
+      "part": 127,
+      "time_s": 8.255036387694819,
+      "underside_vertices": 2556,
+      "contact_vertices": 1545,
+      "seed_cells": 835,
+      "whitewash_cells": 3230,
+      "sha256": "b1498f8a3860a8d18faf8d18023d7b45eeb47d2a010076d203b70dc43ac52026",
+      "file": "whitewash_0127.bin"
+    },
+    {
+      "part": 128,
+      "time_s": 8.320070517195088,
+      "underside_vertices": 2407,
+      "contact_vertices": 1547,
+      "seed_cells": 794,
+      "whitewash_cells": 3315,
+      "sha256": "12de5780acde62658b8b429690ae5a733595901b5ebb86ad6b589335d99c4f7e",
+      "file": "whitewash_0128.bin"
+    },
+    {
+      "part": 129,
+      "time_s": 8.385132104900755,
+      "underside_vertices": 2132,
+      "contact_vertices": 1388,
+      "seed_cells": 762,
+      "whitewash_cells": 3382,
+      "sha256": "7e8fabd7a5e22ed1f4ce67af86a4ddc0d6e87e8f325f126c372ce60ecd02fde7",
+      "file": "whitewash_0129.bin"
+    },
+    {
+      "part": 130,
+      "time_s": 8.450145523694024,
+      "underside_vertices": 2107,
+      "contact_vertices": 1387,
+      "seed_cells": 750,
+      "whitewash_cells": 3478,
+      "sha256": "1668ab3c642434cec00d662b98a400e3ffa8c7d3f6aa788b3c98223489c3defe",
+      "file": "whitewash_0130.bin"
+    },
+    {
+      "part": 131,
+      "time_s": 8.51508422577055,
+      "underside_vertices": 2086,
+      "contact_vertices": 1328,
+      "seed_cells": 720,
+      "whitewash_cells": 3561,
+      "sha256": "6b8a69bd2651170a5dde7c45ac1ef8de648e13c6492d9d0cbf6526ef2b2c0442",
+      "file": "whitewash_0131.bin"
+    },
+    {
+      "part": 132,
+      "time_s": 8.580132390449169,
+      "underside_vertices": 1969,
+      "contact_vertices": 1337,
+      "seed_cells": 720,
+      "whitewash_cells": 3654,
+      "sha256": "e1c163cd26b774a98d22ac32008529c95c71405d9eb6b0f023c9555834b0cea8",
+      "file": "whitewash_0132.bin"
+    },
+    {
+      "part": 133,
+      "time_s": 8.645141033044753,
+      "underside_vertices": 1875,
+      "contact_vertices": 1286,
+      "seed_cells": 724,
+      "whitewash_cells": 3741,
+      "sha256": "56c8ad68c2fba0af3f4ff3db4d404552472fb844bba9a631f165e158394a2de7",
+      "file": "whitewash_0133.bin"
+    },
+    {
+      "part": 134,
+      "time_s": 8.710119015429111,
+      "underside_vertices": 1661,
+      "contact_vertices": 1072,
+      "seed_cells": 720,
+      "whitewash_cells": 3835,
+      "sha256": "eb0517f0f3d619a68ea27c1575311d53ab6e449b71520412bff4e5c0f1a91828",
+      "file": "whitewash_0134.bin"
+    },
+    {
+      "part": 135,
+      "time_s": 8.775075080768833,
+      "underside_vertices": 1569,
+      "contact_vertices": 1021,
+      "seed_cells": 664,
+      "whitewash_cells": 3913,
+      "sha256": "365684e3097d087a07fe33e6574dc3f7c35ff6f159c5a086b309f23cdf5eef1e",
+      "file": "whitewash_0135.bin"
+    },
+    {
+      "part": 136,
+      "time_s": 8.84007614469354,
+      "underside_vertices": 1606,
+      "contact_vertices": 977,
+      "seed_cells": 629,
+      "whitewash_cells": 3977,
+      "sha256": "d0495808375385fddcefc18ea3d6b0d4412312fcf31d6cbf9f474897bc7465f2",
+      "file": "whitewash_0136.bin"
+    },
+    {
+      "part": 137,
+      "time_s": 8.905117911482709,
+      "underside_vertices": 1572,
+      "contact_vertices": 1020,
+      "seed_cells": 595,
+      "whitewash_cells": 4074,
+      "sha256": "f5716de993b2e850960971469238faa97f6423176d3ddb7843c45dd9cde00df5",
+      "file": "whitewash_0137.bin"
+    },
+    {
+      "part": 138,
+      "time_s": 8.970092464987426,
+      "underside_vertices": 1506,
+      "contact_vertices": 894,
+      "seed_cells": 549,
+      "whitewash_cells": 4144,
+      "sha256": "b35e633b9625f51a67d2e51d662567dbc2890b9df26ddee97b1ac7e6c10d0c86",
+      "file": "whitewash_0138.bin"
+    },
+    {
+      "part": 139,
+      "time_s": 9.035065122419457,
+      "underside_vertices": 1722,
+      "contact_vertices": 1056,
+      "seed_cells": 605,
+      "whitewash_cells": 4240,
+      "sha256": "7425c4f1651eb0b13f2efc90ac18c0c2b5bce11f6d0b87b555cb81cd5d3f6314",
+      "file": "whitewash_0139.bin"
+    },
+    {
+      "part": 140,
+      "time_s": 9.100145562562231,
+      "underside_vertices": 1795,
+      "contact_vertices": 1047,
+      "seed_cells": 578,
+      "whitewash_cells": 4319,
+      "sha256": "409f4bc192367da658214d5720a1d31c8b56acda57b39c132a9170db44946c59",
+      "file": "whitewash_0140.bin"
+    },
+    {
+      "part": 141,
+      "time_s": 9.165142251232368,
+      "underside_vertices": 1947,
+      "contact_vertices": 1076,
+      "seed_cells": 547,
+      "whitewash_cells": 4385,
+      "sha256": "2243ccfb7ab2d49cd67ca8d41d4d82997713b1257817115708d2f399c6c3a06d",
+      "file": "whitewash_0141.bin"
+    },
+    {
+      "part": 142,
+      "time_s": 9.230067818026896,
+      "underside_vertices": 2123,
+      "contact_vertices": 1100,
+      "seed_cells": 529,
+      "whitewash_cells": 4429,
+      "sha256": "6476bee1b730ed109a11a958244635df9bf7f4c03f2a790d5c7f86ef22ff8252",
+      "file": "whitewash_0142.bin"
+    },
+    {
+      "part": 143,
+      "time_s": 9.295009281817157,
+      "underside_vertices": 2256,
+      "contact_vertices": 1021,
+      "seed_cells": 528,
+      "whitewash_cells": 4500,
+      "sha256": "c8fa116c47900d24ab67915dab2b9f408a9a3c195ed80e54755244c345db1515",
+      "file": "whitewash_0143.bin"
+    },
+    {
+      "part": 144,
+      "time_s": 9.360117929088164,
+      "underside_vertices": 2471,
+      "contact_vertices": 1011,
+      "seed_cells": 555,
+      "whitewash_cells": 4575,
+      "sha256": "72feb7a8d228107379d11bc34b038c899c842d90d022afa9069ae535eaa16504",
+      "file": "whitewash_0144.bin"
+    },
+    {
+      "part": 145,
+      "time_s": 9.42503861092653,
+      "underside_vertices": 2672,
+      "contact_vertices": 994,
+      "seed_cells": 536,
+      "whitewash_cells": 4632,
+      "sha256": "3bba4c0536ee0c5a420a5700d2306f159ccb2385fc8bfa1e249f8ab89523798f",
+      "file": "whitewash_0145.bin"
+    },
+    {
+      "part": 146,
+      "time_s": 9.490088429063709,
+      "underside_vertices": 3026,
+      "contact_vertices": 1114,
+      "seed_cells": 568,
+      "whitewash_cells": 4708,
+      "sha256": "22236b7d4953bcec2101815f3a01d59caaad14f57ea430e0044c0b3340ac5811",
+      "file": "whitewash_0146.bin"
+    },
+    {
+      "part": 147,
+      "time_s": 9.555140554352885,
+      "underside_vertices": 3152,
+      "contact_vertices": 1206,
+      "seed_cells": 590,
+      "whitewash_cells": 4779,
+      "sha256": "ca983fc32c01107cd704c4e2fad8bc31c3dfb1b414192adfe7419afe14bffe92",
+      "file": "whitewash_0147.bin"
+    },
+    {
+      "part": 148,
+      "time_s": 9.620115657963638,
+      "underside_vertices": 3030,
+      "contact_vertices": 1066,
+      "seed_cells": 548,
+      "whitewash_cells": 4829,
+      "sha256": "96c4da41f1c929bb24974fd2b2e18b43e7d660fb02c61ba4214487b53b887f24",
+      "file": "whitewash_0148.bin"
+    },
+    {
+      "part": 149,
+      "time_s": 9.685119627082617,
+      "underside_vertices": 2846,
+      "contact_vertices": 984,
+      "seed_cells": 547,
+      "whitewash_cells": 4903,
+      "sha256": "8dbb86063eda3ab6df1cb7a64a49f90328c0241b5c709f2d8b5918639019a79b",
+      "file": "whitewash_0149.bin"
+    },
+    {
+      "part": 150,
+      "time_s": 9.75011631746961,
+      "underside_vertices": 2917,
+      "contact_vertices": 1009,
+      "seed_cells": 528,
+      "whitewash_cells": 4977,
+      "sha256": "e0b4c333d2e4fefb27d6eacc775d973dc241142eeaef25a3859f82fe9b9d9dd6",
+      "file": "whitewash_0150.bin"
+    },
+    {
+      "part": 151,
+      "time_s": 9.81500747977254,
+      "underside_vertices": 2923,
+      "contact_vertices": 916,
+      "seed_cells": 524,
+      "whitewash_cells": 5005,
+      "sha256": "ef7dbdfd2c10aa43f8f6cfa50a3c6953ff148be5468527ab6472fd3952cdbd7e",
+      "file": "whitewash_0151.bin"
+    },
+    {
+      "part": 152,
+      "time_s": 9.880027735149985,
+      "underside_vertices": 2806,
+      "contact_vertices": 848,
+      "seed_cells": 461,
+      "whitewash_cells": 5049,
+      "sha256": "724910e74fff2ccc3558a381f69ed1f9f9158356ae1f305dfe3148331c45b941",
+      "file": "whitewash_0152.bin"
+    },
+    {
+      "part": 153,
+      "time_s": 9.945106043899393,
+      "underside_vertices": 2751,
+      "contact_vertices": 840,
+      "seed_cells": 489,
+      "whitewash_cells": 5138,
+      "sha256": "e54448d7410f3a46402aea5f480c5ffc059ce157f7aefb8560b7de087235a863",
+      "file": "whitewash_0153.bin"
+    },
+    {
+      "part": 154,
+      "time_s": 10.01009790895985,
+      "underside_vertices": 2884,
+      "contact_vertices": 883,
+      "seed_cells": 497,
+      "whitewash_cells": 5173,
+      "sha256": "42eb3758c6a79426b2dda6b5528f9f410055af4bc262572c4797c7d3270090fe",
+      "file": "whitewash_0154.bin"
+    },
+    {
+      "part": 155,
+      "time_s": 10.07504643166876,
+      "underside_vertices": 2801,
+      "contact_vertices": 856,
+      "seed_cells": 497,
+      "whitewash_cells": 5229,
+      "sha256": "ff21ee7f6592320816521b5e4176812cbbd21c5ca7ad7e2f56a357e320a4ac89",
+      "file": "whitewash_0155.bin"
+    },
+    {
+      "part": 156,
+      "time_s": 10.14007493953311,
+      "underside_vertices": 2778,
+      "contact_vertices": 1004,
+      "seed_cells": 530,
+      "whitewash_cells": 5293,
+      "sha256": "278797760e64a3e85c92adbae977db3632ca9f0b2a693d39447784e7226c5f65",
+      "file": "whitewash_0156.bin"
+    },
+    {
+      "part": 157,
+      "time_s": 10.20508784055826,
+      "underside_vertices": 2738,
+      "contact_vertices": 928,
+      "seed_cells": 526,
+      "whitewash_cells": 5312,
+      "sha256": "86feb87815d593a6234cdde54ed197c110dbc0b0565d8fb2ef4685096aa5b7c0",
+      "file": "whitewash_0157.bin"
+    },
+    {
+      "part": 158,
+      "time_s": 10.27011061442507,
+      "underside_vertices": 2696,
+      "contact_vertices": 985,
+      "seed_cells": 545,
+      "whitewash_cells": 5374,
+      "sha256": "5e92af0988d9742f4b5063e123c15c1f94156faeb7703a5b0eaff14f1c6d96c7",
+      "file": "whitewash_0158.bin"
+    },
+    {
+      "part": 159,
+      "time_s": 10.33500219692452,
+      "underside_vertices": 2584,
+      "contact_vertices": 889,
+      "seed_cells": 533,
+      "whitewash_cells": 5413,
+      "sha256": "4d63a749db83af1b82be52115842e30fb46a1f968446b4e5601d5a831450ea30",
+      "file": "whitewash_0159.bin"
+    },
+    {
+      "part": 160,
+      "time_s": 10.40005938039873,
+      "underside_vertices": 2692,
+      "contact_vertices": 997,
+      "seed_cells": 578,
+      "whitewash_cells": 5457,
+      "sha256": "e3a221e5141c9da41783c273713688159111cbe05a7120ab7bd72855fe0d8698",
+      "file": "whitewash_0160.bin"
+    },
+    {
+      "part": 161,
+      "time_s": 10.46510818293199,
+      "underside_vertices": 2584,
+      "contact_vertices": 939,
+      "seed_cells": 540,
+      "whitewash_cells": 5490,
+      "sha256": "d56628b043ceff10fab51866f0aba9f01187398164b216f5da8bc989b1640724",
+      "file": "whitewash_0161.bin"
+    },
+    {
+      "part": 162,
+      "time_s": 10.53002702829852,
+      "underside_vertices": 2512,
+      "contact_vertices": 968,
+      "seed_cells": 542,
+      "whitewash_cells": 5513,
+      "sha256": "cee80535b7fa7db793d2c24922352cdab6a8041f21392ea2b8dee227f9139fe5",
+      "file": "whitewash_0162.bin"
+    },
+    {
+      "part": 163,
+      "time_s": 10.59505120937265,
+      "underside_vertices": 2304,
+      "contact_vertices": 807,
+      "seed_cells": 514,
+      "whitewash_cells": 5563,
+      "sha256": "2760a1b0422dccd42f0c8044e87b7f989ef23550a52b79c29ba17c209dfe4428",
+      "file": "whitewash_0163.bin"
+    },
+    {
+      "part": 164,
+      "time_s": 10.66010055289665,
+      "underside_vertices": 2311,
+      "contact_vertices": 839,
+      "seed_cells": 499,
+      "whitewash_cells": 5568,
+      "sha256": "f15f185fde4e1513c41f06610b1d746f251c6b4443ff099275ea3baa23aeded6",
+      "file": "whitewash_0164.bin"
+    },
+    {
+      "part": 165,
+      "time_s": 10.72510500685057,
+      "underside_vertices": 2299,
+      "contact_vertices": 803,
+      "seed_cells": 476,
+      "whitewash_cells": 5570,
+      "sha256": "a5729bb17793d6db9a85201cc52e87d2dcaf3ba36c27176a8e13840938ee8d47",
+      "file": "whitewash_0165.bin"
+    },
+    {
+      "part": 166,
+      "time_s": 10.79003028715403,
+      "underside_vertices": 2358,
+      "contact_vertices": 814,
+      "seed_cells": 470,
+      "whitewash_cells": 5597,
+      "sha256": "6f8a64f36085a33ee35d08d45f8848e61ab0797551d3d96a13a04ecc2146293c",
+      "file": "whitewash_0166.bin"
+    },
+    {
+      "part": 167,
+      "time_s": 10.85505553207162,
+      "underside_vertices": 2504,
+      "contact_vertices": 889,
+      "seed_cells": 499,
+      "whitewash_cells": 5598,
+      "sha256": "928880489b33877fa12d4a426a168dc3be29b970acade63df7bf0fc2030d16e6",
+      "file": "whitewash_0167.bin"
+    },
+    {
+      "part": 168,
+      "time_s": 10.92012797855493,
+      "underside_vertices": 2495,
+      "contact_vertices": 893,
+      "seed_cells": 483,
+      "whitewash_cells": 5608,
+      "sha256": "6f2c7a3831708692c9fff245fad608972df350fb90eba7765672331a772cecdc",
+      "file": "whitewash_0168.bin"
+    },
+    {
+      "part": 169,
+      "time_s": 10.98514503260035,
+      "underside_vertices": 2575,
+      "contact_vertices": 975,
+      "seed_cells": 481,
+      "whitewash_cells": 5601,
+      "sha256": "5cc420c6da565e76833740c852bb5319f4aa1cc7c07c4e9d6ecf21ca702a1086",
+      "file": "whitewash_0169.bin"
+    },
+    {
+      "part": 170,
+      "time_s": 11.0500739254589,
+      "underside_vertices": 2784,
+      "contact_vertices": 1083,
+      "seed_cells": 503,
+      "whitewash_cells": 5608,
+      "sha256": "0465774d5c3ecc590a6d15e134c7d4b6e1c920cfd2cd376ca53830a268e2f12a",
+      "file": "whitewash_0170.bin"
+    },
+    {
+      "part": 171,
+      "time_s": 11.11504311743021,
+      "underside_vertices": 2678,
+      "contact_vertices": 977,
+      "seed_cells": 497,
+      "whitewash_cells": 5595,
+      "sha256": "a76a1dd760b0a81a375eb016ba5881a6b42cafc61cd806072d89065cb48fffe3",
+      "file": "whitewash_0171.bin"
+    },
+    {
+      "part": 172,
+      "time_s": 11.18013924127302,
+      "underside_vertices": 2653,
+      "contact_vertices": 960,
+      "seed_cells": 478,
+      "whitewash_cells": 5572,
+      "sha256": "e5bde5bf1b3f71a951e5504958236ed4005f1081d286319e86adeb1479ec9fdd",
+      "file": "whitewash_0172.bin"
+    },
+    {
+      "part": 173,
+      "time_s": 11.24513419474214,
+      "underside_vertices": 2647,
+      "contact_vertices": 822,
+      "seed_cells": 446,
+      "whitewash_cells": 5526,
+      "sha256": "6e4847f4a2561e15caa7a670a6084b2a41aa03bc83c3e32996a5d2d5834eae03",
+      "file": "whitewash_0173.bin"
+    },
+    {
+      "part": 174,
+      "time_s": 11.31005736285444,
+      "underside_vertices": 2618,
+      "contact_vertices": 793,
+      "seed_cells": 467,
+      "whitewash_cells": 5495,
+      "sha256": "1bbf0dcc2458f6880233229fa949e1709c39dccdb2100d5a57ba1362db96afc8",
+      "file": "whitewash_0174.bin"
+    },
+    {
+      "part": 175,
+      "time_s": 11.37506239184347,
+      "underside_vertices": 2794,
+      "contact_vertices": 833,
+      "seed_cells": 450,
+      "whitewash_cells": 5448,
+      "sha256": "8c96d53e974c728f530ee23264e54a19a849c7ef9320e96fce134c34dbd42cf1",
+      "file": "whitewash_0175.bin"
+    },
+    {
+      "part": 176,
+      "time_s": 11.44012031324647,
+      "underside_vertices": 2693,
+      "contact_vertices": 722,
+      "seed_cells": 448,
+      "whitewash_cells": 5369,
+      "sha256": "db06f3e39407f949d1850d9cf4805d868b3067ee07ab973b040081590413843b",
+      "file": "whitewash_0176.bin"
+    },
+    {
+      "part": 177,
+      "time_s": 11.50511847446233,
+      "underside_vertices": 2661,
+      "contact_vertices": 754,
+      "seed_cells": 437,
+      "whitewash_cells": 5286,
+      "sha256": "acec229d7c56df2f289b85e759d738a0c8a94f3229c397bb6a31193d267e7293",
+      "file": "whitewash_0177.bin"
+    },
+    {
+      "part": 178,
+      "time_s": 11.57007208304493,
+      "underside_vertices": 2719,
+      "contact_vertices": 741,
+      "seed_cells": 425,
+      "whitewash_cells": 5195,
+      "sha256": "4367b6fda686d74458e722a2c9516693fb7a01bbc655097b01572430ac5d4d08",
+      "file": "whitewash_0178.bin"
+    },
+    {
+      "part": 179,
+      "time_s": 11.63502060062313,
+      "underside_vertices": 2703,
+      "contact_vertices": 841,
+      "seed_cells": 465,
+      "whitewash_cells": 5130,
+      "sha256": "fa6a354f47dc2ac56ccf03ecc5b499116b639ae49732816e14c86749ccca0a9c",
+      "file": "whitewash_0179.bin"
+    },
+    {
+      "part": 180,
+      "time_s": 11.7000388239009,
+      "underside_vertices": 2792,
+      "contact_vertices": 938,
+      "seed_cells": 460,
+      "whitewash_cells": 5034,
+      "sha256": "2aee197d2c95c951347bc86c8b2da3162de6273ab3c9ccc849876e130fdc7220",
+      "file": "whitewash_0180.bin"
+    },
+    {
+      "part": 181,
+      "time_s": 11.76510743838532,
+      "underside_vertices": 2701,
+      "contact_vertices": 938,
+      "seed_cells": 478,
+      "whitewash_cells": 4956,
+      "sha256": "f524bda9d767525160b6db50dd938774029640a63cb9f4b162410f9eed45ed5d",
+      "file": "whitewash_0181.bin"
+    },
+    {
+      "part": 182,
+      "time_s": 11.83001691612255,
+      "underside_vertices": 2786,
+      "contact_vertices": 1031,
+      "seed_cells": 474,
+      "whitewash_cells": 4889,
+      "sha256": "6b7a46bfb2b6848efacef836d63148f25b5cc68aae7b1f1032cab1302690d796",
+      "file": "whitewash_0182.bin"
+    },
+    {
+      "part": 183,
+      "time_s": 11.89514673875856,
+      "underside_vertices": 2658,
+      "contact_vertices": 937,
+      "seed_cells": 444,
+      "whitewash_cells": 4814,
+      "sha256": "c62625415dfe8ecc8ecd040a1feda8a3617f17ab8269c24c1dc5384336e6a25e",
+      "file": "whitewash_0183.bin"
+    },
+    {
+      "part": 184,
+      "time_s": 11.96009591888474,
+      "underside_vertices": 2559,
+      "contact_vertices": 889,
+      "seed_cells": 447,
+      "whitewash_cells": 4749,
+      "sha256": "028d9d66d918d14507fedcf0145a3c7e04926f35564d4f9c1675128d080e9c13",
+      "file": "whitewash_0184.bin"
+    },
+    {
+      "part": 185,
+      "time_s": 12.02503640087673,
+      "underside_vertices": 2281,
+      "contact_vertices": 724,
+      "seed_cells": 391,
+      "whitewash_cells": 4677,
+      "sha256": "681ef424ab3b85408a569c98047ac316e438944e8bf51ceed858930f528b7cf4",
+      "file": "whitewash_0185.bin"
+    },
+    {
+      "part": 186,
+      "time_s": 12.09005635063673,
+      "underside_vertices": 2102,
+      "contact_vertices": 575,
+      "seed_cells": 337,
+      "whitewash_cells": 4628,
+      "sha256": "624870efb58a00785eec811b0a2b73141c79e5b60c920341a069b108683d7637",
+      "file": "whitewash_0186.bin"
+    },
+    {
+      "part": 187,
+      "time_s": 12.15508362898778,
+      "underside_vertices": 1979,
+      "contact_vertices": 539,
+      "seed_cells": 286,
+      "whitewash_cells": 4531,
+      "sha256": "1c35a670bc6d3acea2d3810ee8819d395915bd1104465f6c19b82b6868920835",
+      "file": "whitewash_0187.bin"
+    },
+    {
+      "part": 188,
+      "time_s": 12.22002457475658,
+      "underside_vertices": 1838,
+      "contact_vertices": 466,
+      "seed_cells": 279,
+      "whitewash_cells": 4486,
+      "sha256": "69c3506dc707e245df999b7523f0523e5c17514a9845b82fb03c723f85ad2f8c",
+      "file": "whitewash_0188.bin"
+    },
+    {
+      "part": 189,
+      "time_s": 12.28505556638527,
+      "underside_vertices": 1881,
+      "contact_vertices": 560,
+      "seed_cells": 305,
+      "whitewash_cells": 4422,
+      "sha256": "dc3729464e5122b1e4d62e226e7feada18339b2127a93e6ac6243747bd69b4ee",
+      "file": "whitewash_0189.bin"
+    },
+    {
+      "part": 190,
+      "time_s": 12.35006434012979,
+      "underside_vertices": 1723,
+      "contact_vertices": 474,
+      "seed_cells": 280,
+      "whitewash_cells": 4364,
+      "sha256": "271aa899264eaed683551f11af5d4de67880b8b0a5e3a3c9d8e9e654dc5c112c",
+      "file": "whitewash_0190.bin"
+    },
+    {
+      "part": 191,
+      "time_s": 12.41504540702466,
+      "underside_vertices": 1629,
+      "contact_vertices": 523,
+      "seed_cells": 308,
+      "whitewash_cells": 4319,
+      "sha256": "afd5817672e57050e48baa345f0eef07db28740c8ab3dfa1f227ef4a7923690a",
+      "file": "whitewash_0191.bin"
+    },
+    {
+      "part": 192,
+      "time_s": 12.48000214205685,
+      "underside_vertices": 1628,
+      "contact_vertices": 585,
+      "seed_cells": 323,
+      "whitewash_cells": 4274,
+      "sha256": "adf720e82f5d8d25ec618c2cbef66df5701e5878c2dc9b12bcfd0a78fc298b16",
+      "file": "whitewash_0192.bin"
+    },
+    {
+      "part": 193,
+      "time_s": 12.54502608831769,
+      "underside_vertices": 1538,
+      "contact_vertices": 513,
+      "seed_cells": 285,
+      "whitewash_cells": 4187,
+      "sha256": "56e1bb68ba08cdfc69baa6a1f7b7de5b4968234f1453b8c2bb20ebfa5d587cf5",
+      "file": "whitewash_0193.bin"
+    },
+    {
+      "part": 194,
+      "time_s": 12.61005207432058,
+      "underside_vertices": 1426,
+      "contact_vertices": 515,
+      "seed_cells": 283,
+      "whitewash_cells": 4128,
+      "sha256": "f2706e9d874de37a0a094a5c62d033d5b562faec8d9813f791af63c1562d757a",
+      "file": "whitewash_0194.bin"
+    },
+    {
+      "part": 195,
+      "time_s": 12.67511525515765,
+      "underside_vertices": 1341,
+      "contact_vertices": 426,
+      "seed_cells": 274,
+      "whitewash_cells": 4094,
+      "sha256": "29955635246ce63129d22ef9ca4ec47dd80cf41cd2682d525e70ad8c9359f51d",
+      "file": "whitewash_0195.bin"
+    },
+    {
+      "part": 196,
+      "time_s": 12.74000056527247,
+      "underside_vertices": 1285,
+      "contact_vertices": 435,
+      "seed_cells": 254,
+      "whitewash_cells": 4027,
+      "sha256": "f1193244657e124895d22a7bdb2be099d333d2735e4b34087a7081ffd4d809b1",
+      "file": "whitewash_0196.bin"
+    },
+    {
+      "part": 197,
+      "time_s": 12.80514963760351,
+      "underside_vertices": 1276,
+      "contact_vertices": 426,
+      "seed_cells": 242,
+      "whitewash_cells": 3971,
+      "sha256": "6a5adbdc192811e8ed1d7931b4de58c909cb700bd8b4aa0f1a7050ca24a1a5f9",
+      "file": "whitewash_0197.bin"
+    },
+    {
+      "part": 198,
+      "time_s": 12.8700165715568,
+      "underside_vertices": 1174,
+      "contact_vertices": 379,
+      "seed_cells": 200,
+      "whitewash_cells": 3907,
+      "sha256": "c25625126a061ee97cbc0bf7b3540df36f14885ec673c6315c90c0be9bb9ae7a",
+      "file": "whitewash_0198.bin"
+    },
+    {
+      "part": 199,
+      "time_s": 12.93510145683233,
+      "underside_vertices": 1131,
+      "contact_vertices": 348,
+      "seed_cells": 195,
+      "whitewash_cells": 3865,
+      "sha256": "3a24fc8a52a20b606a0fa651c1e20e3300fb69bd2659ddb1b98381da1f62407e",
+      "file": "whitewash_0199.bin"
+    },
+    {
+      "part": 200,
+      "time_s": 13.00006421579038,
+      "underside_vertices": 1114,
+      "contact_vertices": 283,
+      "seed_cells": 192,
+      "whitewash_cells": 3793,
+      "sha256": "e775d97df64272c1e83b0704049f9902629e4237f12ee1cc0648bd8cd9418b94",
+      "file": "whitewash_0200.bin"
+    }
+  ],
+  "description": "Cosmetic whitewash seeded by proximity of fast overturned underside surface to a lower upward-facing surface. Saved positions, normals and speed are read without modification. Seeds persist with a 2.4-second visual decay and 1.5 m/s shoreward visual drift. This is an appearance mask, not a simulated air/foam field.",
+  "criteria": {
+    "underside_normal_z_below": -0.3,
+    "underside_height_m": [
+      -0.05,
+      0.85
+    ],
+    "minimum_speed_m_s": 1.2,
+    "lower_surface_gap_m": [
+      0.065,
+      0.2
+    ],
+    "horizontal_proximity_m": 0.24,
+    "native_spacing_m": 0.1
+  },
+  "native_geometry_changed": false,
+  "elapsed_s": 27.2
+}

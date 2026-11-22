@@ -1,0 +1,74 @@
+<!doctype html>
+
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Wave Bending with Tubing Waves</title><link rel="stylesheet" href="studio.css"></head>
+
+<body>
+
+<main id="studio">
+
+  <header class="masthead"><a class="brand" href="./" aria-label="WB01 Cinematic Studio home"><span class="brand-mark">W<span>∿</span></span><span>Wave Bending with Tubing Waves<small>WB01 / CINEMATIC STUDIO</small></span></a><div class="mast-status"><span class="live-dot"></span><span>3 NATIVE SURFACE STATES</span><span class="divider"></span><span id="header-count">35.14M PARTICLES</span></div><nav class="playback-mode" aria-label="Playback mode"><button id="film-mode" aria-pressed="false" disabled title="Full films are outside this public sample">4K stills in repo</button><button id="explore-mode" aria-pressed="true">Explore 3D</button></nav><button class="ghost" id="about-open">Data &amp; provenance <span>↗</span></button></header>
+
+  <section class="viewport" id="viewport" aria-label="Interactive native SPH visualization">
+
+    <video id="film" preload="auto" playsinline tabindex="0" hidden aria-label="Lossless 4K native wave film"></video><canvas id="scene" tabindex="0" aria-label="Native SPH surface. Drag to orbit, shift drag to pan, scroll to zoom. Space plays; arrow keys change saved states."></canvas>
+
+    <div class="vignette"></div>
+
+    <div id="film-note" hidden>Lossless 4K · every saved frame <a id="film-download" href="#" download>Download compatible MP4 ↓</a></div><div class="scene-title"><div class="eyebrow">THE COMPUTED WAVE</div><h1>Form. In motion.</h1><p>Native geometry. A new way to see it.</p></div>
+
+    <div class="view-label"><span id="camera-label">WAVE FOCUS</span><span class="hairline"></span><span id="frame-time">—</span><small>SIMULATED SECONDS</small></div>
+
+    <aside class="camera-panel"><div class="eyebrow">01 / PERSPECTIVE</div><div class="camera-list"><button data-camera="focus" aria-pressed="true"><span>01</span>Barrel focus<i>↗</i></button><button data-camera="left" aria-pressed="false"><span>02</span>Surf left<i>↙</i></button><button data-camera="right" aria-pressed="false"><span>03</span>Surf right<i>↘</i></button><button data-camera="overview" aria-pressed="false"><span>04</span>Whole basin<i>◉</i></button><button data-camera="top" aria-pressed="false"><span>05</span>Plan view<i>⌖</i></button></div><select id="camera-side" aria-label="Follow camera viewing side"><option value="downstream">Downstream face view</option><option value="upstream">Upstream reverse view</option></select><div id="film-angle-wrap" hidden><label for="film-angle">Film angle</label><select id="film-angle"><option value="face">Barrel face</option><option value="elevated">Close oblique</option></select></div><button id="film-orbit" class="quiet" hidden>Orbit this state in 3D ↗</button><p id="camera-note">Orbit freely. Scale is preserved in metres.</p><button class="quiet" id="cinema">Hide panels <span>↗</span></button></aside>
+
+    <aside class="look-panel"><div class="eyebrow">02 / LIGHT &amp; MATERIAL</div><label for="environment">Surroundings</label><select id="environment"><option value="desert">Arabian sand dunes</option><option value="coast">Coastal backdrop</option></select><label for="lighting">Atmosphere</label><select id="lighting"><option value="coast">Daylight</option><option value="golden">Late afternoon</option><option value="studio">Midnight studio</option></select><label for="display">Water appearance</label><select id="display"><option value="cinematic">Cinematic water</option><option value="speed">Native speed field</option><option value="neutral">Neutral surface</option><option value="particles" disabled>Particle data not in sample</option></select><label for="water-style">Blue palette</label><select id="water-style"><option value="metallic">Metallic ocean blue</option><option value="hawaii">Hawaii tropical blue</option></select><label for="surface-finish">Surface finish</label><select id="surface-finish"><option value="cinematic">Cinematic sheen</option><option value="ultra">Ultra shiny metallic</option></select><p class="film-look-note">Choose surroundings, blue palette, surface finish and film angle. Explore 3D enables free orbit.</p><div class="control"><label for="roughness">Surface roughness</label><output id="roughness-value">0.26</output><input type="range" id="roughness" min="0.08" max="0.55" step="0.01" value="0.26"></div><div class="control"><label for="exposure">Exposure</label><output id="exposure-value">0.95</output><input type="range" id="exposure" min="0.6" max="1.8" step="0.05" value="0.95"></div><label class="check"><input id="clean-reflections" type="checkbox" disabled title="This public sample uses native mesh normals"><span>Native mesh normals</span></label><label class="check"><input id="shadows" type="checkbox" checked><span>Barrel shadows</span></label><label class="check"><input id="ripples" type="checkbox"><span>Fine reflection texture</span></label><p class="microcopy">Appearance only. No vertex displacement.</p><label class="check"><input id="whitewash" type="checkbox" checked><span>Impact whitewash</span></label><p class="microcopy">Blended impact foam; blue splash detail retained.</p><label class="check"><input id="bed" type="checkbox" checked><span>Show prescribed reef</span></label><label class="check"><input id="boundaries" type="checkbox"><span>Particle boundaries</span></label><button class="export" id="snapshot">Save 4K still <span>↓</span></button><p class="microcopy">3840 × 2160 PNG · current saved state</p></aside>
+
+    <div class="scene-footer"><span><b class="tiny-dot"></b> <span id="geometry-label">REPAIRED NATIVE ISOSURFACE</span></span><span id="resolution-label">ALL VERTICES · ALL TRIANGLES</span><span>1 UNIT = 1 METRE</span></div>
+
+    <div id="legend" hidden><div id="speed-title">Interpolated surface speed · m/s</div><div class="ramp"></div><span>0</span><span id="speed-max">8</span></div>
+
+    <div id="message" class="message" role="status">Opening the completed 35M SPH sequence…</div>
+
+    <button id="cinema-exit" hidden>Show controls</button>
+
+  </section>
+
+  <section class="transport" aria-label="Saved state timeline"><div class="transport-buttons"><button id="previous" aria-label="Previous saved state">‹</button><button id="play" aria-label="Play saved states" aria-pressed="false">▶</button><button id="next" aria-label="Next saved state">›</button></div><div class="timeline-wrap"><div class="timeline-top"><span id="frame-label">3 SELECTED NATIVE STATES</span><span id="play-status">Paused</span></div><input id="timeline" type="range" min="0" max="200" value="120" step="1" aria-label="Saved simulation state"><div class="timeline-ticks"><span>9.750 s</span><span>10.270 s</span><span>10.790 s</span></div></div><select id="playback-speed" aria-label="Requested playback speed"><option value="0.25">¼× speed</option><option value="0.5" selected>½× speed</option><option value="1">1× speed</option></select></section>
+
+  <footer class="data-strip"><span><b id="surface-count">3</b> surfaces</span><span><b>0.10 m</b> particle spacing</span><span><b>0.12 m</b> reconstruction grid</span><span id="triangle-count">Loading native mesh</span><span class="data-note">Saved states only · geometry unchanged</span></footer>
+
+</main>
+
+<dialog id="about">
+
+  <div class="dialog-head"><div><div class="eyebrow">WB01 / EVIDENCE</div><h2>What you are seeing.</h2></div><button id="about-close" aria-label="Close provenance">×</button></div>
+
+  <p>This studio reads the completed <strong>production_dp100_reef2aim</strong> result from the published full-resolution sample: <strong>35,143,586 total particles</strong>, including <strong>26,705,290 fluid particles</strong>, across 13 simulated seconds.</p>
+
+  <dl>
+
+    <dt>Native shape</dt><dd>All vertices and triangles of each repaired 0.12 m native 3D isosurface are uploaded unchanged. No vertex smoothing, decimation, heightfield replacement, wave-height rescaling or interpolation between saved surfaces is applied.</dd>
+
+    <dt>Display precision</dt><dd>The browser reads the existing float32 coordinate exports; it is not a native BI4 solver-data reader. Native normals and interpolated speed come from the recorded reconstruction. Clean reflections use separately filtered shading normals; source coordinates and triangles stay unchanged. Original BI4 checkpoints remain the authoritative full-precision source.</dd>
+
+    <dt>Appearance</dt><dd>Sky reflections, lighting, tone mapping and optional fine normal texture are cosmetic. The cinematic blue spectrum follows surface orientation, illumination and geometry-based sun shadows. Ultra shiny metallic uses the same selected blue spectrum with a polished conductor finish, very low reflection roughness and stronger sky and sun reflections. Its whitewash keeps the existing soft blend. Surface finish affects appearance only. The native speed view retains the recorded speed field. Whitewash is a cosmetic mask seeded by close, fast overturned underside surfaces meeting lower upward-facing water, with a short visual persistence. Height, upward-facing orientation and soft patch variation reduce coverage on elevated rebound splashes and steep lip surfaces, retaining blue detail. The single-phase run has no simulated foam or air field.</dd>
+
+    <dt>Original full-run films (not included in this sample)</dt><dd>The 4K films render every vertex and triangle in all 201 saved surfaces once, at the recorded average cadence. Lossless RGB video preserves the rendered pixels; the MP4 download is a high-quality compatible copy. Two close recorded camera angles are available for each palette and branch. Playback waits for every saved frame; it can slow down to avoid skipping. Orbit this state in 3D enables free movement at the same source time. Camera tracks are gently eased for the films.</dd><dt>Left and right</dt><dd>Surf left and right are the rider’s directions while facing shore (native decreasing y): surf left is the east / positive-x branch; surf right is the west / negative-x branch. Reverse viewing never swaps these names.</dd><dt>Follow cameras</dt><dd>Camera targets use a connected, elevated underside patch near each native crest-gauge band when one passes the size and connectivity checks. Otherwise they use a deterministic sample of elevated vertices in that band. This is a viewpoint cue, not a validated breaking lip, crest or surfer trajectory. In particle mode the last surface-derived camera target is retained.</dd>
+
+    <dt>Public sample</dt><dd>This distribution contains three complete surface meshes at native saved parts 150, 158 and 166. Full particle buffers, full films and the remaining 198 surface states are outside this sample. The source run contains 201 states; the sample is not continuous coverage.</dd>
+
+    <dt>Physical limits</dt><dd>Numerical screening passed at sampled frames; this does not establish convergence, validated barrel behavior, trapped air, or a particular surfable wave height. The single-phase, 0.10 m result cannot resolve fine spray or air physics.</dd>
+
+    <dt>Repaired surfaces</dt><dd>The native two-tile export uses every fluid record on a common grid with exact coincident-vertex merging. Six frames retain microscopic native nonmanifold features away from the tile join; no artificial hole filling was used.</dd>
+
+  </dl>
+
+  <p class="dialog-links"><a href="/data/Surface_Repair_Report.md" target="_blank">Surface repair report ↗</a><a href="/data/review/manifest.json" target="_blank">Frame catalog ↗</a><a href="/data/native_audit.json" target="_blank">Numerical audit ↗</a></p>
+
+  <p class="smallprint">WB01 Cinematic Studio · Source geometry remains in its existing WSL project. One incoming frame is streamed at a time; the last complete frame is retained until its replacement is checked. Native data downloads bypass the browser's persistent cache. Playback is limited by local data transfer and graphics throughput; requested speed is not a guaranteed real-time rate.</p>
+
+</dialog>
+
+<script src="viewer_core.js"></script><script src="studio.js"></script><script src="film.js"></script>
+
+</body></html>
+

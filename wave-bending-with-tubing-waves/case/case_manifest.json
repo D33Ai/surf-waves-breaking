@@ -1,0 +1,3536 @@
+{
+  "name": "wave_bending_with_tubing_waves Beach R1",
+  "stage": "production",
+  "variant": "Extended reef with sloping damped peninsula; 37 recessed piston drivers",
+  "dimensions": 3,
+  "dp_m": 0.1,
+  "end_time_s": 13.0,
+  "output_dt_s": 0.065,
+  "expected_native_frames": 201,
+  "generated_particles": 35143586,
+  "generated_boundary": 8438296,
+  "particle_counts": {
+    "Floor": 6005583,
+    "Walls": 2013433,
+    "Piston00": 11360,
+    "Piston01": 11840,
+    "Piston02": 11840,
+    "Piston03": 11680,
+    "Piston04": 11680,
+    "Piston05": 11760,
+    "Piston06": 11520,
+    "Piston07": 11520,
+    "Piston08": 11680,
+    "Piston09": 11600,
+    "Piston10": 11600,
+    "Piston11": 11680,
+    "Piston12": 11680,
+    "Piston13": 11600,
+    "Piston14": 11600,
+    "Piston15": 11520,
+    "Piston16": 11520,
+    "Piston17": 11520,
+    "Piston18": 11520,
+    "Piston19": 11520,
+    "Piston20": 11520,
+    "Piston21": 11680,
+    "Piston22": 11600,
+    "Piston23": 11600,
+    "Piston24": 11840,
+    "Piston25": 11680,
+    "Piston26": 11440,
+    "Piston27": 11760,
+    "Piston28": 11840,
+    "Piston29": 11760,
+    "Piston30": 11760,
+    "Piston31": 11680,
+    "Piston32": 11680,
+    "Piston33": 7840,
+    "Piston34": 7920,
+    "Piston35": 7840,
+    "Piston36": 11600,
+    "Fluid": 26705290
+  },
+  "sound_speed_m_s": 160.0,
+  "offshore_depth_m": 3.5,
+  "still_water_z_m": 0.0,
+  "gauges": [
+    {
+      "name": "west_00_offshore",
+      "x_m": 3.096198602019412,
+      "y_m": 54.41093087426627,
+      "alongshore_m": 0,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.15,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_00_crest",
+      "x_m": 2.958262882953879,
+      "y_m": 49.41283386266216,
+      "alongshore_m": 0,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.9,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_00_inshore",
+      "x_m": 2.820327163888346,
+      "y_m": 44.41473685105806,
+      "alongshore_m": 0,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -0.9,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_10_offshore",
+      "x_m": -16.20354604000664,
+      "y_m": 52.38949062913427,
+      "alongshore_m": 10,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.1533542466541014,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_10_crest",
+      "x_m": -14.875072577753404,
+      "y_m": 47.5692045110611,
+      "alongshore_m": 10,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.9011209360359264,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_10_inshore",
+      "x_m": -13.546599115500168,
+      "y_m": 42.74891839298793,
+      "alongshore_m": 10,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -0.8991203976180296,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_20_offshore",
+      "x_m": -33.56881530392175,
+      "y_m": 43.072759873556194,
+      "alongshore_m": 20,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.122461740147438,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_20_crest",
+      "x_m": -30.824820839435226,
+      "y_m": 38.89298782488329,
+      "alongshore_m": 20,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.8849565819467357,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_20_inshore",
+      "x_m": -28.0808263749487,
+      "y_m": 34.71321577621039,
+      "alongshore_m": 20,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -0.8848771811644284,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_30_offshore",
+      "x_m": -48.09871279485862,
+      "y_m": 23.999195549468183,
+      "alongshore_m": 30,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.1068862558371664,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_30_crest",
+      "x_m": -43.73275522590525,
+      "y_m": 21.562309317799013,
+      "alongshore_m": 30,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.8560666254716992,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_30_inshore",
+      "x_m": -39.36679765695188,
+      "y_m": 19.125423086129835,
+      "alongshore_m": 30,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -0.8550085431277338,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_45_offshore",
+      "x_m": -49.81680613990957,
+      "y_m": 2.8641994576809964,
+      "alongshore_m": 45,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.004665431458928,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_45_crest",
+      "x_m": -45.03871532553537,
+      "y_m": 1.391159006915002,
+      "alongshore_m": 45,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.7992049533590438,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_45_inshore",
+      "x_m": -40.26062451116117,
+      "y_m": -0.08188144385099161,
+      "alongshore_m": 45,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -0.7982222892271748,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_60_offshore",
+      "x_m": -51.491685127716735,
+      "y_m": -5.62934474025595,
+      "alongshore_m": 60,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -1.9902842103658873,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_60_crest",
+      "x_m": -47.33464902515667,
+      "y_m": -8.40766272817818,
+      "alongshore_m": 60,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.739961779687286,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_60_inshore",
+      "x_m": -43.17761292259661,
+      "y_m": -11.18598071610041,
+      "alongshore_m": 60,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -1.2747848321996027,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_75_offshore",
+      "x_m": -57.307427406409886,
+      "y_m": -12.754694865946234,
+      "alongshore_m": 75,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -1.9521598615917193,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_75_crest",
+      "x_m": -54.04426522103304,
+      "y_m": -16.543068204455338,
+      "alongshore_m": 75,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -0.7042771360271055,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_75_inshore",
+      "x_m": -50.78110303565619,
+      "y_m": -20.331441542964438,
+      "alongshore_m": 75,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -1.3038808089751748,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_90_offshore",
+      "x_m": -65.81414538882336,
+      "y_m": -18.54334584612351,
+      "alongshore_m": 90,
+      "side": -1,
+      "location": "offshore",
+      "bottom_z_m": -2.5500000000000003,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_90_crest",
+      "x_m": -63.4602548105385,
+      "y_m": -22.954604073144665,
+      "alongshore_m": 90,
+      "side": -1,
+      "location": "crest",
+      "bottom_z_m": -1.9249999999999998,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "west_90_inshore",
+      "x_m": -61.10636423225365,
+      "y_m": -27.365862300165816,
+      "alongshore_m": 90,
+      "side": -1,
+      "location": "inshore",
+      "bottom_z_m": -1.2999999999999998,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_10_offshore",
+      "x_m": 23.06515617051597,
+      "y_m": 50.63787173221709,
+      "alongshore_m": 10,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -2.1524229440360636,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_10_crest",
+      "x_m": 21.335171694355896,
+      "y_m": 45.94669344608842,
+      "alongshore_m": 10,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.9006408656529225,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_10_inshore",
+      "x_m": 19.60518721819582,
+      "y_m": 41.25551515995974,
+      "alongshore_m": 10,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -0.8991233241507507,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_20_offshore",
+      "x_m": 41.74873000957003,
+      "y_m": 37.936780152038935,
+      "alongshore_m": 20,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -2.1458174657585336,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_20_crest",
+      "x_m": 38.30046405707133,
+      "y_m": 34.31608105920642,
+      "alongshore_m": 20,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.889821820712685,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_20_inshore",
+      "x_m": 34.85219810457263,
+      "y_m": 30.6953819663739,
+      "alongshore_m": 20,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -0.8837413225886125,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_30_offshore",
+      "x_m": 50.445680471458076,
+      "y_m": 22.14031681409977,
+      "alongshore_m": 30,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -2.081826937393137,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_30_crest",
+      "x_m": 46.16119844901097,
+      "y_m": 19.562873546183376,
+      "alongshore_m": 30,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.8555321698970905,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_30_inshore",
+      "x_m": 41.87671642656386,
+      "y_m": 16.985430278266982,
+      "alongshore_m": 30,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -0.8553556747948249,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_45_offshore",
+      "x_m": 49.94572453754567,
+      "y_m": 13.354927429176026,
+      "alongshore_m": 45,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -1.5992421124804732,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_45_crest",
+      "x_m": 46.711228104045055,
+      "y_m": 9.542050192538083,
+      "alongshore_m": 45,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.8083544995627144,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_45_inshore",
+      "x_m": 43.47673167054444,
+      "y_m": 5.729172955900143,
+      "alongshore_m": 45,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -0.8014956113654886,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_60_offshore",
+      "x_m": 56.15241201037357,
+      "y_m": 7.1314354269282845,
+      "alongshore_m": 60,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -1.9926255938088748,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_60_crest",
+      "x_m": 54.109175430543786,
+      "y_m": 2.567973552556431,
+      "alongshore_m": 60,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.7390508902742253,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_60_inshore",
+      "x_m": 52.065938850714,
+      "y_m": -1.9954883218154222,
+      "alongshore_m": 60,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -1.2766841885965055,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_75_offshore",
+      "x_m": 63.98323537838378,
+      "y_m": 5.171533564081457,
+      "alongshore_m": 75,
+      "side": 1,
+      "location": "offshore",
+      "bottom_z_m": -1.9535089066280782,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_75_crest",
+      "x_m": 63.48844854231538,
+      "y_m": 0.19607519455876243,
+      "alongshore_m": 75,
+      "side": 1,
+      "location": "crest",
+      "bottom_z_m": -0.703369288077497,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "east_75_inshore",
+      "x_m": 62.99366170624698,
+      "y_m": -4.779383174963931,
+      "alongshore_m": 75,
+      "side": 1,
+      "location": "inshore",
+      "bottom_z_m": -1.3034342391652645,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_01",
+      "x_m": -63.73565869763078,
+      "y_m": 41.16504799483075,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_07",
+      "x_m": -45.81401336523567,
+      "y_m": 55.38495540271092,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_13",
+      "x_m": -24.411423032423553,
+      "y_m": 61.81357642461257,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_19",
+      "x_m": -1.1901393511330824,
+      "y_m": 62.38110802201419,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_25",
+      "x_m": 22.056811128248096,
+      "y_m": 61.130934131727244,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_31",
+      "x_m": 42.79516361014231,
+      "y_m": 53.034522883263634,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "driver_37",
+      "x_m": 59.125851562230956,
+      "y_m": 36.183601523103924,
+      "location": "source",
+      "bottom_z_m": -3.4,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "nose_beach_02",
+      "x_m": 2.28837968438118,
+      "y_m": 24.421704392672957,
+      "location": "beach",
+      "bottom_z_m": -0.14999999999999988,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "nose_beach_04",
+      "x_m": 2.3633493687623606,
+      "y_m": 26.420298785345913,
+      "location": "beach",
+      "bottom_z_m": -0.3999999999999998,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "nose_beach_08",
+      "x_m": 2.513288737524721,
+      "y_m": 30.41748757069183,
+      "location": "beach",
+      "bottom_z_m": -0.9,
+      "top_z_m": 5.0
+    },
+    {
+      "name": "nose_beach_12",
+      "x_m": 2.6632281062870815,
+      "y_m": 34.414676356037745,
+      "location": "beach",
+      "bottom_z_m": -1.4000000000000001,
+      "top_z_m": 5.0
+    }
+  ],
+  "gauge_count": 53,
+  "gauge_dt_s": 0.02,
+  "region": {
+    "xmin": -111.0,
+    "xmax": 111.1,
+    "ymin": -54.900000000000006,
+    "ymax": 77.8,
+    "zmin": -4.2,
+    "zmax": 8.0
+  },
+  "focus_native": [
+    0,
+    44,
+    0.7
+  ],
+  "focus_distance_m": 42.0,
+  "reference_geometry": {
+    "meshes": [
+      {
+        "label": "Revised reef and sloping peninsula beach",
+        "vertex_file": "bed_vertices.f32",
+        "vertex_count": 118104,
+        "index_file": "bed_indices.u32",
+        "index_count": 347202,
+        "color": [
+          0.63,
+          0.53,
+          0.36
+        ],
+        "reference_only": true,
+        "sampling_m": 0.5
+      }
+    ]
+  },
+  "geometry": {
+    "units": "m",
+    "axes": "x east, y north, z up",
+    "still_water_z_m": 0.0,
+    "source_bounds_xy_m": [
+      -98.83143,
+      98.91926,
+      -42.70964,
+      65.63764
+    ],
+    "sampling_bounds_xy_m": [
+      -110.83143,
+      110.91926,
+      -54.70964,
+      77.63764
+    ],
+    "baseline_cfg": {
+      "reefPeak": true,
+      "peakExtension": 9,
+      "reefLedge": 6,
+      "leeDrop": 4,
+      "pocketDepth": 2.8,
+      "pocketBlend": 1,
+      "sideOutlet": 1,
+      "phaseBow": 0,
+      "phaseBend": 0.5,
+      "westLaunchLag": 0,
+      "midDepthLift": 0,
+      "westBendOffset": 0,
+      "westFireStep": 0.13,
+      "westReefTrim": 0,
+      "tailDepth": 1.1,
+      "pointTaper": 0.18,
+      "fireStep": 0.15,
+      "timingMix": 1,
+      "noseDepthLift": 0.25,
+      "shoulderBlend": 1.8,
+      "focusBay": 18,
+      "centerBoost": 1,
+      "reefDepth": 1.4,
+      "offset": 14,
+      "faceSlope": 0.16666666666666666,
+      "deep": 3.5,
+      "returnDepth": 3.4,
+      "peelSpeed": 6.5,
+      "height": 1.8,
+      "push": 3.1,
+      "refill": 11,
+      "gain": 1.45,
+      "damping": 0.48,
+      "hand": "both",
+      "timingStretch": 1,
+      "noseBoost": 2,
+      "wingBoost": 1.05,
+      "dispersion": true,
+      "gammaB": 0.78,
+      "throwScale": 1.65,
+      "absorption": 0.85,
+      "transitionRelief": 0.15,
+      "reefPower": 1.3,
+      "characterMix": 0,
+      "westShift": 0,
+      "westBoost": 1.1,
+      "targetFt": 5,
+      "prePull": 0,
+      "preFraction": 0,
+      "endTargetFt": 4.6,
+      "pointProfile": true,
+      "peninsulaDrag": true,
+      "shoreDampingWidth": 11,
+      "shoreNormalDrag": 7,
+      "shoreQuadraticDrag": 1.5,
+      "shoreTangentialDrag": 0.08,
+      "shoreCrest": 1.35
+    },
+    "revised_cfg": {
+      "reefPeak": true,
+      "peakExtension": 9,
+      "reefLedge": 6,
+      "leeDrop": 4,
+      "pocketDepth": 2.8,
+      "pocketBlend": 1,
+      "sideOutlet": 1,
+      "phaseBow": 0,
+      "phaseBend": 0.5,
+      "westLaunchLag": 0,
+      "midDepthLift": 0,
+      "westBendOffset": 0,
+      "westFireStep": 0.13,
+      "westReefTrim": 0,
+      "tailDepth": 0.8,
+      "pointTaper": 0.1,
+      "fireStep": 0.15,
+      "timingMix": 1,
+      "noseDepthLift": 0.25,
+      "shoulderBlend": 1.8,
+      "focusBay": 18,
+      "centerBoost": 1,
+      "reefDepth": 1.0,
+      "offset": 18.0,
+      "faceSlope": 0.25,
+      "deep": 3.5,
+      "returnDepth": 3.4,
+      "peelSpeed": 6.5,
+      "height": 1.8,
+      "push": 3.1,
+      "refill": 11,
+      "gain": 1.45,
+      "damping": 0.48,
+      "hand": "both",
+      "timingStretch": 1,
+      "noseBoost": 2,
+      "wingBoost": 1.05,
+      "dispersion": true,
+      "gammaB": 0.78,
+      "throwScale": 1.65,
+      "absorption": 0.85,
+      "transitionRelief": 0.15,
+      "reefPower": 1.3,
+      "characterMix": 0,
+      "westShift": 0,
+      "westBoost": 1.1,
+      "targetFt": 5,
+      "prePull": 0,
+      "preFraction": 0,
+      "endTargetFt": 4.6,
+      "pointProfile": true,
+      "peninsulaDrag": true,
+      "shoreDampingWidth": 11,
+      "shoreNormalDrag": 7,
+      "shoreQuadraticDrag": 1.5,
+      "shoreTangentialDrag": 0.08,
+      "shoreCrest": 1.35
+    },
+    "beach_slope": 0.125,
+    "beach_crest_z_m": 1.35,
+    "beach_landward_extent_m": 12.0,
+    "min_undamped_distance_behind_nominal_crest_m": 14.0,
+    "source_note": "Original CFD sidewalls rigid/no-slip; its carrier-model shore damping was omitted.",
+    "limitation": "Geometry candidate and numerical absorber, not validated event or calibrated porous beach."
+  },
+  "chambers": {
+    "model": "37 independent recessed translating hydraulic pistons",
+    "forcing_revision": "east_linear_phase_and_gentle_aim",
+    "timing_change": "West and centre unchanged; east bays20\u201337 use0.18*(bay-19)s, removing inherited phaseBend delay bump.",
+    "direction_change": "Bays29\u201337 rotate eastward by2,4,6,8,10,12,12,10,8degrees; centres, apertures, amplitudes and strokes retained.",
+    "count": 37,
+    "depth_m": 3.5,
+    "rear_plane_u_m": -7.0,
+    "mouth_u_m": 0.7,
+    "piston_thickness_dp": 4,
+    "piston_lateral_solid_overlap_m": 0.1,
+    "push_duration_s": 3.1,
+    "refill_duration_s": 11.0,
+    "pulse": "source amp*sin\u00b2 push; negative amp*push/refill*sin\u00b2 refill",
+    "area_normalization": "source pitch*depth / actual clear width*depth",
+    "old_mesh_static_speed_multiplier_used": false,
+    "chambers": [
+      {
+        "id": 1,
+        "index": 0,
+        "center_xy_m": [
+          -65.75343322753906,
+          43.38508987426758
+        ],
+        "center": [
+          -65.75343322753906,
+          43.38508987426758
+        ],
+        "normal": [
+          0.6725915099694273,
+          -0.7400139598122766
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.6725915099694273,
+          -0.7400139598122766
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.6725915099694273,
+          -0.7400139598122766
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.3491577631767795,
+        "source_amp_m_s": 2.1028107209169455,
+        "retained_reference_delay_s": 2.3491577631767795,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 3.7325716327960072,
+        "minimum_front_to_mouth_m": 3.967428367203993,
+        "reference_push_volume_m3": 44.99036991251688,
+        "piston_push_volume_m3": 44.99036991251688,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 2,
+        "index": 1,
+        "center_xy_m": [
+          -62.84614181518555,
+          46.049957275390625
+        ],
+        "center": [
+          -62.84614181518555,
+          46.049957275390625
+        ],
+        "normal": [
+          0.6748282379204997,
+          -0.7379748297232862
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.6748282379204997,
+          -0.7379748297232862
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.6748282379204997,
+          -0.7379748297232862
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.2486951746644817,
+        "source_amp_m_s": 2.152038990790877,
+        "retained_reference_delay_s": 2.2486951746644817,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 3.819953745620189,
+        "minimum_front_to_mouth_m": 3.880046254379811,
+        "reference_push_volume_m3": 46.04362594252971,
+        "piston_push_volume_m3": 46.043625942529715,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 3,
+        "index": 2,
+        "center_xy_m": [
+          -59.92009353637695,
+          48.69416046142578
+        ],
+        "center": [
+          -59.92009353637695,
+          48.69416046142578
+        ],
+        "normal": [
+          0.6647260106934961,
+          -0.7470872309894675
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.6647260106934961,
+          -0.7470872309894675
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.6647260106934961,
+          -0.7470872309894675
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.1756458311939118,
+        "source_amp_m_s": 2.208493868821918,
+        "retained_reference_delay_s": 2.1756458311939118,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 3.920163371800778,
+        "minimum_front_to_mouth_m": 3.7798366281992224,
+        "reference_push_volume_m3": 47.25149777840993,
+        "piston_push_volume_m3": 47.25149777840993,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 4,
+        "index": 3,
+        "center_xy_m": [
+          -56.942195892333984,
+          51.27968215942383
+        ],
+        "center": [
+          -56.942195892333984,
+          51.27968215942383
+        ],
+        "normal": [
+          0.6446851391817842,
+          -0.7644482136274267
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.6446851391817842,
+          -0.7644482136274267
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.6446851391817842,
+          -0.7644482136274267
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.142646498821347,
+        "source_amp_m_s": 2.2776032268573525,
+        "retained_reference_delay_s": 2.142646498821347,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.042835197085806,
+        "minimum_front_to_mouth_m": 3.6571648029141945,
+        "reference_push_volume_m3": 48.73011663435478,
+        "piston_push_volume_m3": 48.73011663435478,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 5,
+        "index": 4,
+        "center_xy_m": [
+          -53.87322998046875,
+          53.75590515136719
+        ],
+        "center": [
+          -53.87322998046875,
+          53.75590515136719
+        ],
+        "normal": [
+          0.6082212914297601,
+          -0.7937675104534796
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.6082212914297601,
+          -0.7937675104534796
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.6082212914297601,
+          -0.7937675104534796
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.1378631716353356,
+        "source_amp_m_s": 2.3629360611428667,
+        "retained_reference_delay_s": 2.1378631716353356,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.19430433000962,
+        "minimum_front_to_mouth_m": 3.50569566999038,
+        "reference_push_volume_m3": 50.55584243173643,
+        "piston_push_volume_m3": 50.55584243173643,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 6,
+        "index": 5,
+        "center_xy_m": [
+          -50.63764953613281,
+          56.008209228515625
+        ],
+        "center": [
+          -50.63764953613281,
+          56.008209228515625
+        ],
+        "normal": [
+          0.5331935367842604,
+          -0.8459932933135413
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.5331935367842604,
+          -0.8459932933135413
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.5331935367842604,
+          -0.8459932933135413
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.119381017623751,
+        "source_amp_m_s": 2.458624575830744,
+        "retained_reference_delay_s": 2.119381017623751,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.364155202442213,
+        "minimum_front_to_mouth_m": 3.3358447975577867,
+        "reference_push_volume_m3": 52.60313162869736,
+        "piston_push_volume_m3": 52.60313162869736,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 7,
+        "index": 6,
+        "center_xy_m": [
+          -47.24676513671875,
+          58.020713806152344
+        ],
+        "center": [
+          -47.24676513671875,
+          58.020713806152344
+        ],
+        "normal": [
+          0.4775839238276948,
+          -0.8785861344804745
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.4775839238276948,
+          -0.8785861344804745
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.4775839238276948,
+          -0.8785861344804745
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.034675759204325,
+        "source_amp_m_s": 2.5462088970557057,
+        "retained_reference_delay_s": 2.034675759204325,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.519620813127056,
+        "minimum_front_to_mouth_m": 3.180379186872944,
+        "reference_push_volume_m3": 54.4770287756215,
+        "piston_push_volume_m3": 54.4770287756215,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 8,
+        "index": 7,
+        "center_xy_m": [
+          -43.72658920288086,
+          59.796974182128906
+        ],
+        "center": [
+          -43.72658920288086,
+          59.796974182128906
+        ],
+        "normal": [
+          0.41615449178753194,
+          -0.9092939233081133
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.41615449178753194,
+          -0.9092939233081133
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.41615449178753194,
+          -0.9092939233081133
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.8593810176237513,
+        "source_amp_m_s": 2.589356435160419,
+        "retained_reference_delay_s": 1.8593810176237513,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.596209388195957,
+        "minimum_front_to_mouth_m": 3.103790611804043,
+        "reference_push_volume_m3": 55.40018542535504,
+        "piston_push_volume_m3": 55.40018542535504,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 9,
+        "index": 8,
+        "center_xy_m": [
+          -40.08769226074219,
+          61.31519317626953
+        ],
+        "center": [
+          -40.08769226074219,
+          61.31519317626953
+        ],
+        "normal": [
+          0.353636361803778,
+          -0.9353829823180382
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.353636361803778,
+          -0.9353829823180382
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.353636361803778,
+          -0.9353829823180382
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.617863171635335,
+        "source_amp_m_s": 2.5457905098662104,
+        "retained_reference_delay_s": 1.617863171635335,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.518878159430505,
+        "minimum_front_to_mouth_m": 3.181121840569495,
+        "reference_push_volume_m3": 54.46807723555428,
+        "piston_push_volume_m3": 54.46807723555428,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 10,
+        "index": 9,
+        "center_xy_m": [
+          -36.3537712097168,
+          62.58247375488281
+        ],
+        "center": [
+          -36.3537712097168,
+          62.58247375488281
+        ],
+        "normal": [
+          0.2953240172983044,
+          -0.9553971555362675
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.2953240172983044,
+          -0.9553971555362675
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.2953240172983044,
+          -0.9553971555362675
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.3626464988213467,
+        "source_amp_m_s": 2.450873615975783,
+        "retained_reference_delay_s": 1.3626464988213467,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.350396944224398,
+        "minimum_front_to_mouth_m": 3.349603055775602,
+        "reference_push_volume_m3": 52.43729713509173,
+        "piston_push_volume_m3": 52.43729713509174,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 11,
+        "index": 10,
+        "center_xy_m": [
+          -32.536399841308594,
+          63.56819152832031
+        ],
+        "center": [
+          -32.536399841308594,
+          63.56819152832031
+        ],
+        "normal": [
+          0.2153724998255485,
+          -0.9765319689180144
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.2153724998255485,
+          -0.9765319689180144
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.2153724998255485,
+          -0.9765319689180144
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.1356458311939122,
+        "source_amp_m_s": 2.3564667192872655,
+        "retained_reference_delay_s": 1.1356458311939122,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.182820994085525,
+        "minimum_front_to_mouth_m": 3.5171790059144747,
+        "reference_push_volume_m3": 50.41742860291254,
+        "piston_push_volume_m3": 50.417428602912544,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 12,
+        "index": 11,
+        "center_xy_m": [
+          -28.657527923583984,
+          64.27755737304688
+        ],
+        "center": [
+          -28.657527923583984,
+          64.27755737304688
+        ],
+        "normal": [
+          0.1540654238280304,
+          -0.9880606485336259
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.1540654238280304,
+          -0.9880606485336259
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.1540654238280304,
+          -0.9880606485336259
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.9489284987716595,
+        "source_amp_m_s": 2.3025121651300973,
+        "retained_reference_delay_s": 0.9489284987716595,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.0870495409994465,
+        "minimum_front_to_mouth_m": 3.6129504590005537,
+        "reference_push_volume_m3": 49.26305206970873,
+        "piston_push_volume_m3": 49.26305206970873,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 13,
+        "index": 12,
+        "center_xy_m": [
+          -24.748035430908203,
+          64.79463195800781
+        ],
+        "center": [
+          -24.748035430908203,
+          64.79463195800781
+        ],
+        "normal": [
+          0.11220413282821697,
+          -0.9936851777984151
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.11220413282821697,
+          -0.9936851777984151
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.11220413282821697,
+          -0.9936851777984151
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.792998262036847,
+        "source_amp_m_s": 2.3053060398499756,
+        "retained_reference_delay_s": 0.792998262036847,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.092008778376958,
+        "minimum_front_to_mouth_m": 3.607991221623042,
+        "reference_push_volume_m3": 49.322827995276455,
+        "piston_push_volume_m3": 49.32282799527646,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 14,
+        "index": 13,
+        "center_xy_m": [
+          -20.82363510131836,
+          65.18457794189453
+        ],
+        "center": [
+          -20.82363510131836,
+          65.18457794189453
+        ],
+        "normal": [
+          0.08719380810729828,
+          -0.9961913670714818
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.08719380810729828,
+          -0.9961913670714818
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.08719380810729828,
+          -0.9961913670714818
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.6535628230646584,
+        "source_amp_m_s": 2.3614171119364653,
+        "retained_reference_delay_s": 0.6535628230646584,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.191608135500493,
+        "minimum_front_to_mouth_m": 3.508391864499507,
+        "reference_push_volume_m3": 50.523343982877215,
+        "piston_push_volume_m3": 50.52334398287723,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 15,
+        "index": 14,
+        "center_xy_m": [
+          -16.89202880859375,
+          65.49349975585938
+        ],
+        "center": [
+          -16.89202880859375,
+          65.49349975585938
+        ],
+        "normal": [
+          0.06089015830182983,
+          -0.998144472820432
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.06089015830182983,
+          -0.998144472820432
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.06089015830182983,
+          -0.998144472820432
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.5208019899300546,
+        "source_amp_m_s": 2.4584665391051024,
+        "retained_reference_delay_s": 0.5208019899300546,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.36387468104616,
+        "minimum_front_to_mouth_m": 3.3361253189538402,
+        "reference_push_volume_m3": 52.59975037774804,
+        "piston_push_volume_m3": 52.59975037774803,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 16,
+        "index": 15,
+        "center_xy_m": [
+          -12.951078414916992,
+          65.63239288330078
+        ],
+        "center": [
+          -12.951078414916992,
+          65.63239288330078
+        ],
+        "normal": [
+          0.014762547576220156,
+          -0.9998910276570443
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          0.014762547576220156,
+          -0.9998910276570443
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          0.014762547576220156,
+          -0.9998910276570443
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.39014824419640826,
+        "source_amp_m_s": 2.5860403244921457,
+        "retained_reference_delay_s": 0.39014824419640826,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.590323161495434,
+        "minimum_front_to_mouth_m": 3.1096768385045666,
+        "reference_push_volume_m3": 55.32923607924775,
+        "piston_push_volume_m3": 55.32923607924776,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 17,
+        "index": 16,
+        "center_xy_m": [
+          -9.00755500793457,
+          65.60015869140625
+        ],
+        "center": [
+          -9.00755500793457,
+          65.60015869140625
+        ],
+        "normal": [
+          -0.02271291421388984,
+          -0.9997420284893062
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.02271291421388984,
+          -0.9997420284893062
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.02271291421388984,
+          -0.9997420284893062
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.2600224619529586,
+        "source_amp_m_s": 2.714255864624688,
+        "retained_reference_delay_s": 0.2600224619529586,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.817910781827548,
+        "minimum_front_to_mouth_m": 2.8820892181724522,
+        "reference_push_volume_m3": 58.072452347700505,
+        "piston_push_volume_m3": 58.07245234770051,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 18,
+        "index": 17,
+        "center_xy_m": [
+          -5.065333366394043,
+          65.48757934570312
+        ],
+        "center": [
+          -5.065333366394043,
+          65.48757934570312
+        ],
+        "normal": [
+          -0.030987469732107996,
+          -0.9995197730508395
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.030987469732107996,
+          -0.9995197730508395
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.030987469732107996,
+          -0.9995197730508395
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.1300027402377068,
+        "source_amp_m_s": 2.752796486613208,
+        "retained_reference_delay_s": 0.1300027402377068,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.886321899820105,
+        "minimum_front_to_mouth_m": 2.813678100179895,
+        "reference_push_volume_m3": 58.89704241787376,
+        "piston_push_volume_m3": 58.89704241787377,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 19,
+        "index": 18,
+        "center_xy_m": [
+          -1.122963786125183,
+          65.38035583496094
+        ],
+        "center": [
+          -1.122963786125183,
+          65.38035583496094
+        ],
+        "normal": [
+          -0.022391855002633094,
+          -0.9997492709822503
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.022391855002633094,
+          -0.9997492709822503
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.022391855002633094,
+          -0.9997492709822503
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.0,
+        "source_amp_m_s": 2.686294550364106,
+        "retained_reference_delay_s": 0.0,
+        "delay_change_s": 0.0,
+        "peak_displacement_m": 4.7682783506312525,
+        "minimum_front_to_mouth_m": 2.9317216493687477,
+        "reference_push_volume_m3": 57.47421026185307,
+        "piston_push_volume_m3": 57.47421026185307,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 20,
+        "index": 19,
+        "center_xy_m": [
+          2.820161819458008,
+          65.30531311035156
+        ],
+        "center": [
+          2.820161819458008,
+          65.30531311035156
+        ],
+        "normal": [
+          -0.018262191943716862,
+          -0.999833232266967
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.018262191943716862,
+          -0.999833232266967
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.018262191943716862,
+          -0.999833232266967
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.18,
+        "source_amp_m_s": 2.6753653358912857,
+        "retained_reference_delay_s": 0.1800027402377068,
+        "delay_change_s": -2.740237706799764e-06,
+        "peak_displacement_m": 4.748878565617695,
+        "minimum_front_to_mouth_m": 2.951121434382305,
+        "reference_push_volume_m3": 57.24037590049362,
+        "piston_push_volume_m3": 57.24037590049362,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 21,
+        "index": 20,
+        "center_xy_m": [
+          6.763197898864746,
+          65.22582244873047
+        ],
+        "center": [
+          6.763197898864746,
+          65.22582244873047
+        ],
+        "normal": [
+          -0.024294537129854174,
+          -0.9997048441743424
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.024294537129854174,
+          -0.9997048441743424
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.024294537129854174,
+          -0.9997048441743424
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.36,
+        "source_amp_m_s": 2.571827218209746,
+        "retained_reference_delay_s": 0.36002246195295856,
+        "delay_change_s": -2.246195295857456e-05,
+        "peak_displacement_m": 4.565094339521163,
+        "minimum_front_to_mouth_m": 3.134905660478837,
+        "reference_push_volume_m3": 55.02514170551723,
+        "piston_push_volume_m3": 55.02514170551722,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 22,
+        "index": 21,
+        "center_xy_m": [
+          10.70527458190918,
+          65.10897827148438
+        ],
+        "center": [
+          10.70527458190918,
+          65.10897827148438
+        ],
+        "normal": [
+          -0.03778102570831784,
+          -0.9992860421803296
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.03778102570831784,
+          -0.9992860421803296
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.03778102570831784,
+          -0.9992860421803296
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.54,
+        "source_amp_m_s": 2.4014846256058053,
+        "retained_reference_delay_s": 0.5401482441964083,
+        "delay_change_s": -0.0001482441964082426,
+        "peak_displacement_m": 4.26272954620627,
+        "minimum_front_to_mouth_m": 3.4372704537937304,
+        "reference_push_volume_m3": 51.38060243392429,
+        "piston_push_volume_m3": 51.380602433924295,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 23,
+        "index": 22,
+        "center_xy_m": [
+          14.644471168518066,
+          64.91990661621094
+        ],
+        "center": [
+          14.644471168518066,
+          64.91990661621094
+        ],
+        "normal": [
+          -0.06045447180583196,
+          -0.9981709557178459
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.06045447180583196,
+          -0.9981709557178459
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.06045447180583196,
+          -0.9981709557178459
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.72,
+        "source_amp_m_s": 2.2372837814857576,
+        "retained_reference_delay_s": 0.7208019899300546,
+        "delay_change_s": -0.0008019899300546474,
+        "peak_displacement_m": 3.9712665977120776,
+        "minimum_front_to_mouth_m": 3.7287334022879226,
+        "reference_push_volume_m3": 47.867468016535014,
+        "piston_push_volume_m3": 47.867468016535014,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 24,
+        "index": 23,
+        "center_xy_m": [
+          18.575416564941406,
+          64.60505676269531
+        ],
+        "center": [
+          18.575416564941406,
+          64.60505676269531
+        ],
+        "normal": [
+          -0.09673659591051956,
+          -0.9953100175380758
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.09673659591051956,
+          -0.9953100175380758
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.09673659591051956,
+          -0.9953100175380758
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 0.8999999999999999,
+        "source_amp_m_s": 2.102248240747448,
+        "retained_reference_delay_s": 0.9035628230646584,
+        "delay_change_s": -0.0035628230646584935,
+        "peak_displacement_m": 3.731573208399654,
+        "minimum_front_to_mouth_m": 3.968426791600346,
+        "reference_push_volume_m3": 44.97833545280902,
+        "piston_push_volume_m3": 44.97833545280902,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 25,
+        "index": 24,
+        "center_xy_m": [
+          22.486528396606445,
+          64.0999984741211
+        ],
+        "center": [
+          22.486528396606445,
+          64.0999984741211
+        ],
+        "normal": [
+          -0.1432390894527826,
+          -0.9896881141312842
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.1432390894527826,
+          -0.9896881141312842
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.1432390894527826,
+          -0.9896881141312842
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.08,
+        "source_amp_m_s": 2.000111459516252,
+        "retained_reference_delay_s": 1.0929982620368468,
+        "delay_change_s": -0.01299826203684673,
+        "peak_displacement_m": 3.550276409550153,
+        "minimum_front_to_mouth_m": 4.149723590449847,
+        "reference_push_volume_m3": 42.793083340692355,
+        "piston_push_volume_m3": 42.793083340692355,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 26,
+        "index": 25,
+        "center_xy_m": [
+          26.372844696044922,
+          63.43136215209961
+        ],
+        "center": [
+          26.372844696044922,
+          63.43136215209961
+        ],
+        "normal": [
+          -0.20170864311853715,
+          -0.979445569335672
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.20170864311853715,
+          -0.979445569335672
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.20170864311853715,
+          -0.979445569335672
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.26,
+        "source_amp_m_s": 1.9327611803645834,
+        "retained_reference_delay_s": 1.2989284987716594,
+        "delay_change_s": -0.03892849877165938,
+        "peak_displacement_m": 3.430727018384413,
+        "minimum_front_to_mouth_m": 4.269272981615587,
+        "reference_push_volume_m3": 41.35210059193428,
+        "piston_push_volume_m3": 41.352100591934274,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 27,
+        "index": 26,
+        "center_xy_m": [
+          30.21017837524414,
+          62.524864196777344
+        ],
+        "center": [
+          30.21017837524414,
+          62.524864196777344
+        ],
+        "normal": [
+          -0.2636075895349928,
+          -0.9646300009535007
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.2636075895349928,
+          -0.9646300009535007
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.2636075895349928,
+          -0.9646300009535007
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.44,
+        "source_amp_m_s": 1.898969684768334,
+        "retained_reference_delay_s": 1.535645831193912,
+        "delay_change_s": -0.09564583119391212,
+        "peak_displacement_m": 3.3707457862945787,
+        "minimum_front_to_mouth_m": 4.329254213705422,
+        "reference_push_volume_m3": 40.62911973985383,
+        "piston_push_volume_m3": 40.62911973985383,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 28,
+        "index": 27,
+        "center_xy_m": [
+          33.961246490478516,
+          61.311439514160156
+        ],
+        "center": [
+          33.961246490478516,
+          61.311439514160156
+        ],
+        "normal": [
+          -0.3521718974114898,
+          -0.9359353368014219
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.3521718974114898,
+          -0.9359353368014219
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.3521718974114898,
+          -0.9359353368014219
+        ],
+        "eastward_rotation_deg": 0.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.6199999999999999,
+        "source_amp_m_s": 1.89481849060548,
+        "retained_reference_delay_s": 1.8126464988213467,
+        "delay_change_s": -0.19264649882134677,
+        "peak_displacement_m": 3.3633772535872026,
+        "minimum_front_to_mouth_m": 4.3366227464127975,
+        "reference_push_volume_m3": 40.54030349067471,
+        "piston_push_volume_m3": 40.5403034906747,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 29,
+        "index": 28,
+        "center_xy_m": [
+          37.57997131347656,
+          59.748191833496094
+        ],
+        "center": [
+          37.57997131347656,
+          59.748191833496094
+        ],
+        "normal": [
+          -0.42131430929334596,
+          -0.9069146888129395
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.42131430929334596,
+          -0.9069146888129395
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.45270852219133295,
+          -0.8916585635406298
+        ],
+        "eastward_rotation_deg": 2.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.7999999999999998,
+        "source_amp_m_s": 1.913406586755593,
+        "retained_reference_delay_s": 2.117863171635335,
+        "delay_change_s": -0.3178631716353353,
+        "peak_displacement_m": 3.3963718544361763,
+        "minimum_front_to_mouth_m": 4.303628145563824,
+        "reference_push_volume_m3": 40.938002300864504,
+        "piston_push_volume_m3": 40.938002300864504,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 30,
+        "index": 29,
+        "center_xy_m": [
+          41.02445983886719,
+          57.83023452758789
+        ],
+        "center": [
+          41.02445983886719,
+          57.83023452758789
+        ],
+        "normal": [
+          -0.4594692861979299,
+          -0.888193658523165
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.4594692861979299,
+          -0.888193658523165
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.5203072997300672,
+          -0.8539791062125619
+        ],
+        "eastward_rotation_deg": 4.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 1.98,
+        "source_amp_m_s": 1.9421900601962125,
+        "retained_reference_delay_s": 2.409381017623751,
+        "delay_change_s": -0.42938101762375114,
+        "peak_displacement_m": 3.4474636504733134,
+        "minimum_front_to_mouth_m": 4.252536349526687,
+        "reference_push_volume_m3": 41.553834769559494,
+        "piston_push_volume_m3": 41.553834769559494,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 31,
+        "index": 30,
+        "center_xy_m": [
+          44.297183990478516,
+          55.631431579589844
+        ],
+        "center": [
+          44.297183990478516,
+          55.631431579589844
+        ],
+        "normal": [
+          -0.5006734601120685,
+          -0.8656362321087356
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.5006734601120685,
+          -0.8656362321087356
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.588414343602374,
+          -0.8085595588718171
+        ],
+        "eastward_rotation_deg": 6.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.16,
+        "source_amp_m_s": 1.9626066630737302,
+        "retained_reference_delay_s": 2.634675759204325,
+        "delay_change_s": -0.4746757592043247,
+        "peak_displacement_m": 3.483703922591316,
+        "minimum_front_to_mouth_m": 4.216296077408684,
+        "reference_push_volume_m3": 41.99065511990274,
+        "piston_push_volume_m3": 41.99065511990274,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 32,
+        "index": 31,
+        "center_xy_m": [
+          47.39356231689453,
+          53.19045639038086
+        ],
+        "center": [
+          47.39356231689453,
+          53.19045639038086
+        ],
+        "normal": [
+          -0.5341954696567994,
+          -0.8453609880980737
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.5341954696567994,
+          -0.8453609880980737
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.6466482262118087,
+          -0.7627883530423897
+        ],
+        "eastward_rotation_deg": 8.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.34,
+        "source_amp_m_s": 1.9817604734253262,
+        "retained_reference_delay_s": 2.769381017623751,
+        "delay_change_s": -0.42938101762375114,
+        "peak_displacement_m": 3.517702688370457,
+        "minimum_front_to_mouth_m": 4.182297311629544,
+        "reference_push_volume_m3": 42.40045758304442,
+        "piston_push_volume_m3": 42.40045758304442,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 33,
+        "index": 32,
+        "center_xy_m": [
+          50.10765075683594,
+          50.339027404785156
+        ],
+        "center": [
+          50.10765075683594,
+          50.339027404785156
+        ],
+        "normal": [
+          -0.6693159107260732,
+          -0.7429779348331464
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.6693159107260732,
+          -0.7429779348331464
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.788164262527979,
+          -0.6154649423596172
+        ],
+        "eastward_rotation_deg": 10.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 2.52,
+        "source_amp_m_s": 1.99493671562277,
+        "retained_reference_delay_s": 2.837863171635335,
+        "delay_change_s": -0.31786317163533484,
+        "peak_displacement_m": 3.5410910358635608,
+        "minimum_front_to_mouth_m": 4.158908964136439,
+        "reference_push_volume_m3": 42.68236788748752,
+        "piston_push_volume_m3": 42.68236788748753,
+        "narrowed_for_nonintersection": false
+      },
+      {
+        "id": 34,
+        "index": 33,
+        "center_xy_m": [
+          52.39802932739258,
+          47.12944793701172
+        ],
+        "center": [
+          52.39802932739258,
+          47.12944793701172
+        ],
+        "normal": [
+          -0.6886393254739547,
+          -0.7251040472999561
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.6886393254739547,
+          -0.7251040472999561
+        ],
+        "width_m": 2.3,
+        "retained_reference_normal_xy": [
+          -0.8243485124762294,
+          -0.5660826176259328
+        ],
+        "eastward_rotation_deg": 12.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 8.049999999999999,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.7147144309921025,
+        "source_delay_s": 2.6999999999999997,
+        "source_amp_m_s": 1.9940782462545315,
+        "retained_reference_delay_s": 2.892646498821346,
+        "delay_change_s": -0.19264649882134632,
+        "peak_displacement_m": 5.299875855339106,
+        "minimum_front_to_mouth_m": 2.400124144660894,
+        "reference_push_volume_m3": 42.6640006354798,
+        "piston_push_volume_m3": 42.6640006354798,
+        "narrowed_for_nonintersection": true
+      },
+      {
+        "id": 35,
+        "index": 34,
+        "center_xy_m": [
+          54.79071044921875,
+          43.9989013671875
+        ],
+        "center": [
+          54.79071044921875,
+          43.9989013671875
+        ],
+        "normal": [
+          -0.5867079394211976,
+          -0.8097986131255921
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.5867079394211976,
+          -0.8097986131255921
+        ],
+        "width_m": 2.3,
+        "retained_reference_normal_xy": [
+          -0.7422535621531378,
+          -0.6701191308050964
+        ],
+        "eastward_rotation_deg": 12.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 8.049999999999999,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.7147144309921025,
+        "source_delay_s": 2.88,
+        "source_amp_m_s": 1.9779621298676748,
+        "retained_reference_delay_s": 2.975645831193911,
+        "delay_change_s": -0.09564583119391123,
+        "peak_displacement_m": 5.257042322461965,
+        "minimum_front_to_mouth_m": 2.4429576775380353,
+        "reference_push_volume_m3": 42.31919069581882,
+        "piston_push_volume_m3": 42.31919069581881,
+        "narrowed_for_nonintersection": true
+      },
+      {
+        "id": 36,
+        "index": 35,
+        "center_xy_m": [
+          57.644142150878906,
+          41.27908706665039
+        ],
+        "center": [
+          57.644142150878906,
+          41.27908706665039
+        ],
+        "normal": [
+          -0.5136976889987731,
+          -0.8579712607758606
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.5136976889987731,
+          -0.8579712607758606
+        ],
+        "width_m": 2.3,
+        "retained_reference_normal_xy": [
+          -0.6548786127547727,
+          -0.755734081907376
+        ],
+        "eastward_rotation_deg": 10.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 8.049999999999999,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.7147144309921025,
+        "source_delay_s": 3.06,
+        "source_amp_m_s": 1.949914192414666,
+        "retained_reference_delay_s": 3.0986951746644817,
+        "delay_change_s": -0.03869517466448169,
+        "peak_displacement_m": 5.182496307641095,
+        "minimum_front_to_mouth_m": 2.517503692358905,
+        "reference_push_volume_m3": 41.719095276510814,
+        "piston_push_volume_m3": 41.719095276510814,
+        "narrowed_for_nonintersection": true
+      },
+      {
+        "id": 37,
+        "index": 36,
+        "center_xy_m": [
+          60.673152923583984,
+          38.753787994384766
+        ],
+        "center": [
+          60.673152923583984,
+          38.753787994384766
+        ],
+        "normal": [
+          -0.5157671204510086,
+          -0.8567288237602811
+        ],
+        "rear_distance_m": 7.0,
+        "inward_normal_xy": [
+          -0.5157671204510086,
+          -0.8567288237602811
+        ],
+        "width_m": 3.4438431912818355,
+        "retained_reference_normal_xy": [
+          -0.6299813173740089,
+          -0.7766102882139203
+        ],
+        "eastward_rotation_deg": 8.0,
+        "reference_pitch_m": 3.9438431912818355,
+        "area_m2": 12.053451169486424,
+        "reference_area_m2": 13.803451169486424,
+        "velocity_multiplier": 1.1451866337194914,
+        "source_delay_s": 3.2399999999999998,
+        "source_amp_m_s": 1.9148409242104631,
+        "retained_reference_delay_s": 3.24915776317678,
+        "delay_change_s": -0.009157763176780076,
+        "peak_displacement_m": 3.3989178597625953,
+        "minimum_front_to_mouth_m": 4.301082140237405,
+        "reference_push_volume_m3": 40.96869045174375,
+        "piston_push_volume_m3": 40.96869045174375,
+        "narrowed_for_nonintersection": false
+      }
+    ],
+    "limitations": [
+      "Effective hydraulic forcing, not resolved pneumatic machinery.",
+      "Ports34\u201336 narrowed to2.30m to keep recessed channels separate.",
+      "Reference volume is a continuum target; discrete forcing and emitted wave require pilot measurement.",
+      "Travel through the new7m chambers changes the emitted-wave response.",
+      "Eastern firing delays are a phase-screen design candidate; emitted-wave improvement must be measured."
+    ]
+  },
+  "motion": {
+    "format": "ASCII whitespace columns time_s, dx_m, dy_m, dz_m; relative absolute positions",
+    "motion_interpretation": "Native mvfile positions; no velocities in these files.",
+    "regular_interval_s": 0.002,
+    "end_s": 13.0,
+    "exact_pulse_knots_added": true,
+    "initial_displacement_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum_push_volume_relative_error_before_text_roundtrip": 6.661338147750939e-16,
+    "files": [
+      {
+        "index": 0,
+        "file": "Motion_00.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.6230730533194039
+      },
+      {
+        "index": 1,
+        "file": "Motion_01.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5901363543931406
+      },
+      {
+        "index": 2,
+        "file": "Motion_02.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5713682738990756
+      },
+      {
+        "index": 3,
+        "file": "Motion_03.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5736419496730685
+      },
+      {
+        "index": 4,
+        "file": "Motion_04.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5928060743314253
+      },
+      {
+        "index": 5,
+        "file": "Motion_05.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.6074997080061791
+      },
+      {
+        "index": 6,
+        "file": "Motion_06.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5859332212511691
+      },
+      {
+        "index": 7,
+        "file": "Motion_07.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.5102555049895581
+      },
+      {
+        "index": 8,
+        "file": "Motion_08.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.397436874403266
+      },
+      {
+        "index": 9,
+        "file": "Motion_09.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.29087218525688985
+      },
+      {
+        "index": 10,
+        "file": "Motion_10.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.21292754398099004
+      },
+      {
+        "index": 11,
+        "file": "Motion_11.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.16226727175142908
+      },
+      {
+        "index": 12,
+        "file": "Motion_12.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.1294181543419842
+      },
+      {
+        "index": 13,
+        "file": "Motion_13.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.10625857212974038
+      },
+      {
+        "index": 14,
+        "file": "Motion_14.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.08799584230576185
+      },
+      {
+        "index": 15,
+        "file": "Motion_15.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.07241301622548879
+      },
+      {
+        "index": 16,
+        "file": "Motion_16.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.058131781072234365
+      },
+      {
+        "index": 17,
+        "file": "Motion_17.dat",
+        "rows": 6503,
+        "final_inward_displacement_m": 0.043853659918692806
+      },
+      {
+        "index": 18,
+        "file": "Motion_18.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.030760505149435038
+      },
+      {
+        "index": 19,
+        "file": "Motion_19.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.04793319087283827
+      },
+      {
+        "index": 20,
+        "file": "Motion_20.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.06783041124588314
+      },
+      {
+        "index": 21,
+        "file": "Motion_21.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.08895593265601788
+      },
+      {
+        "index": 22,
+        "file": "Motion_22.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.11211828257315028
+      },
+      {
+        "index": 23,
+        "file": "Motion_23.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 0.13823894073422685
+      },
+      {
+        "index": 24,
+        "file": "Motion_24.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.16824116004455425
+      },
+      {
+        "index": 25,
+        "file": "Motion_25.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.2035219355245904
+      },
+      {
+        "index": 26,
+        "file": "Motion_26.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.24571984861262083
+      },
+      {
+        "index": 27,
+        "file": "Motion_27.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 0.2964519417969479
+      },
+      {
+        "index": 28,
+        "file": "Motion_28.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 0.35684063661701293
+      },
+      {
+        "index": 29,
+        "file": "Motion_29.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.426327587907
+      },
+      {
+        "index": 30,
+        "file": "Motion_30.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.5013544527605216
+      },
+      {
+        "index": 31,
+        "file": "Motion_31.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 0.5831450585390787
+      },
+      {
+        "index": 32,
+        "file": "Motion_32.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 0.669927288496927
+      },
+      {
+        "index": 33,
+        "file": "Motion_33.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 1.1345794706797387
+      },
+      {
+        "index": 34,
+        "file": "Motion_34.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 1.263551781414515
+      },
+      {
+        "index": 35,
+        "file": "Motion_35.dat",
+        "rows": 6501,
+        "final_inward_displacement_m": 1.3884659228580316
+      },
+      {
+        "index": 36,
+        "file": "Motion_36.dat",
+        "rows": 6502,
+        "final_inward_displacement_m": 1.0082533089094718
+      }
+    ]
+  },
+  "damping_zones": [
+    {
+      "segment_start": 0,
+      "segment_end": 6,
+      "limitmin": [
+        -54.37150587851415,
+        -34.90725489791985,
+        0
+      ],
+      "limitmax": [
+        -53.766630000000006,
+        -35.943655,
+        0
+      ],
+      "domain_xy": [
+        [
+          -58.364576011493035,
+          -37.2065200557949
+        ],
+        [
+          -50.37649451505011,
+          -32.611315862881625
+        ],
+        [
+          -43.08795484949891,
+          -43.6166413711838
+        ],
+        [
+          -52.36719988506966,
+          -48.96540944205102
+        ]
+      ],
+      "width_m": 1.1999999999999993,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 6,
+      "segment_end": 12,
+      "limitmin": [
+        -46.674338019442196,
+        -29.693083490164614,
+        0
+      ],
+      "limitmax": [
+        -45.928695000000005,
+        -30.633305,
+        0
+      ],
+      "domain_xy": [
+        [
+          -50.37649451505011,
+          -32.611315862881625
+        ],
+        [
+          -42.966729714338356,
+          -26.781725598160126
+        ],
+        [
+          -33.911092856616406,
+          -36.38565401839877
+        ],
+        [
+          -43.08795484949891,
+          -43.6166413711838
+        ]
+      ],
+      "width_m": 1.1999999999999993,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 12,
+      "segment_end": 18,
+      "limitmin": [
+        -39.84122047707353,
+        -23.240847806804233,
+        0
+      ],
+      "limitmax": [
+        -38.909805,
+        -24.086370000000002,
+        0
+      ],
+      "domain_xy": [
+        [
+          -43.00648652316703,
+          -26.739561634188664
+        ],
+        [
+          -36.67033754614235,
+          -19.747232886302687
+        ],
+        [
+          -26.191963961076915,
+          -27.86985384545425
+        ],
+        [
+          -33.911092856616406,
+          -36.38565401839877
+        ]
+      ],
+      "width_m": 1.2579517360052783,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 18,
+      "segment_end": 24,
+      "limitmin": [
+        -34.409728567727036,
+        -15.868974855192953,
+        0
+      ],
+      "limitmax": [
+        -33.183295,
+        -16.65681,
+        0
+      ],
+      "domain_xy": [
+        [
+          -36.828190022542515,
+          -19.624868874096688
+        ],
+        [
+          -31.981684296053096,
+          -12.119236636412447
+        ],
+        [
+          -20.060840182508723,
+          -18.364439405665543
+        ],
+        [
+          -26.191963961076915,
+          -27.86985384545425
+        ]
+      ],
+      "width_m": 1.4576774373779706,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 24,
+      "segment_end": 30,
+      "limitmin": [
+        -30.81302598721262,
+        -7.989770782977556,
+        0
+      ],
+      "limitmax": [
+        -28.954954999999998,
+        -8.78275,
+        0
+      ],
+      "domain_xy": [
+        [
+          -32.47997602669739,
+          -11.858186926637288
+        ],
+        [
+          -29.134426343420234,
+          -4.126326405286966
+        ],
+        [
+          -15.844459624172233,
+          -8.592089614252894
+        ],
+        [
+          -20.060840182508723,
+          -18.364439405665543
+        ]
+      ],
+      "width_m": 2.020208858546763,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 30,
+      "segment_end": 36,
+      "limitmin": [
+        -30.0973273218932,
+        -0.08726483589173717,
+        0
+      ],
+      "limitmax": [
+        -26.496425,
+        -0.8867399999999999,
+        0
+      ],
+      "domain_xy": [
+        [
+          -30.715905007445045,
+          -3.594909782298899
+        ],
+        [
+          -29.438560395921087,
+          3.4114572637653113
+        ],
+        [
+          -13.849648789953058,
+          1.6458046926547898
+        ],
+        [
+          -15.844459624172233,
+          -8.592089614252894
+        ]
+      ],
+      "width_m": 3.68858483294634,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 36,
+      "segment_end": 42,
+      "limitmin": [
+        -30.425490424512752,
+        8.049387563072585,
+        0
+      ],
+      "limitmax": [
+        -24.874789999999997,
+        6.34937,
+        0
+      ],
+      "domain_xy": [
+        [
+          -31.54172717723504,
+          3.649669008675043
+        ],
+        [
+          -29.121010530042227,
+          12.391452736342453
+        ],
+        [
+          -13.341205233135335,
+          4.143855834792357
+        ],
+        [
+          -13.849648789953058,
+          1.6458046926547898
+        ]
+      ],
+      "width_m": 5.8051989558878425,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 42,
+      "segment_end": 48,
+      "limitmin": [
+        -28.39908401085039,
+        16.85787414025215,
+        0
+      ],
+      "limitmax": [
+        -22.104815000000002,
+        12.208960000000001,
+        0
+      ],
+      "domain_xy": [
+        [
+          -30.911030626986776,
+          13.32703869114293
+        ],
+        [
+          -25.737103636120075,
+          20.277895440706434
+        ],
+        [
+          -11.793339958979377,
+          6.1853063861838535
+        ],
+        [
+          -13.341205233135335,
+          4.143855834792357
+        ]
+      ],
+      "width_m": 7.824974444967083,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 48,
+      "segment_end": 54,
+      "limitmin": [
+        -23.08639999332327,
+        23.835711548960237,
+        0
+      ],
+      "limitmax": [
+        -17.648715,
+        16.66413,
+        0
+      ],
+      "domain_xy": [
+        [
+          -26.56355003076547,
+          21.11316271036211
+        ],
+        [
+          -19.515577265968748,
+          26.434718598094356
+        ],
+        [
+          -9.128493645375002,
+          8.183458535874186
+        ],
+        [
+          -11.793339958979377,
+          6.1853063861838535
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 54,
+      "segment_end": 60,
+      "limitmin": [
+        -15.455759684677272,
+        28.240668966917465,
+        0
+      ],
+      "limitmax": [
+        -11.913985,
+        19.966865,
+        0
+      ],
+      "domain_xy": [
+        [
+          -19.515577265968748,
+          26.434718598094356
+        ],
+        [
+          -11.350819433625382,
+          29.94120999796514
+        ],
+        [
+          -5.314907421832822,
+          9.827340002713147
+        ],
+        [
+          -9.128493645375002,
+          8.183458535874186
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 60,
+      "segment_end": 66,
+      "limitmin": [
+        -7.003604474202655,
+        30.72707212871368,
+        0
+      ],
+      "limitmax": [
+        -5.458985,
+        21.86061,
+        0
+      ],
+      "domain_xy": [
+        [
+          -11.350819433625382,
+          29.94120999796514
+        ],
+        [
+          -2.634520544026011,
+          31.387401463701224
+        ],
+        [
+          -1.513235941298652,
+          10.41735804839837
+        ],
+        [
+          -5.314907421832822,
+          9.827340002713147
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 66,
+      "segment_end": 72,
+      "limitmin": [
+        1.1814438742341409,
+        31.351317661246924,
+        0
+      ],
+      "limitmax": [
+        1.0536499999999998,
+        22.352225,
+        0
+      ],
+      "domain_xy": [
+        [
+          -2.634520544026011,
+          31.387401463701224
+        ],
+        [
+          4.996824187266248,
+          31.274101863205217
+        ],
+        [
+          3.2805310836450023,
+          10.34435418239305
+        ],
+        [
+          -1.513235941298652,
+          10.41735804839837
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 72,
+      "segment_end": 78,
+      "limitmin": [
+        8.72061631438245,
+        30.670932611817467,
+        0
+      ],
+      "limitmax": [
+        7.1505849999999995,
+        21.808934999999998,
+        0
+      ],
+      "domain_xy": [
+        [
+          4.996824187266248,
+          31.274101863205217
+        ],
+        [
+          12.4306853357545,
+          29.990303675888804
+        ],
+        [
+          6.8521862189939995,
+          9.74480176548159
+        ],
+        [
+          3.2805310836450023,
+          10.34435418239305
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 78,
+      "segment_end": 84,
+      "limitmin": [
+        15.998874700798968,
+        28.664094844093015,
+        0
+      ],
+      "limitmax": [
+        12.801185,
+        20.25132,
+        0
+      ],
+      "domain_xy": [
+        [
+          12.4306853357545,
+          29.990303675888804
+        ],
+        [
+          19.53861167763357,
+          27.26303086430506
+        ],
+        [
+          10.260947763155238,
+          8.423578847593255
+        ],
+        [
+          6.8521862189939995,
+          9.74480176548159
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 84,
+      "segment_end": 90,
+      "limitmin": [
+        23.13505004741517,
+        24.994150181774152,
+        0
+      ],
+      "limitmax": [
+        18.106055,
+        17.53029,
+        0
+      ],
+      "domain_xy": [
+        [
+          19.53861167763357,
+          27.26303086430506
+        ],
+        [
+          26.63954889551379,
+          22.588816047102014
+        ],
+        [
+          12.663094805981618,
+          6.915311937197316
+        ],
+        [
+          10.260947763155238,
+          8.423578847593255
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 90,
+      "segment_end": 96,
+      "limitmin": [
+        29.46046875362173,
+        19.23606063366832,
+        0
+      ],
+      "limitmax": [
+        22.56717,
+        13.449660000000002,
+        0
+      ],
+      "domain_xy": [
+        [
+          26.63954889551379,
+          22.588816047102014
+        ],
+        [
+          32.13820113174846,
+          15.763110208454325
+        ],
+        [
+          14.280031824335392,
+          4.713866388727567
+        ],
+        [
+          12.663094805981618,
+          6.915311937197316
+        ]
+      ],
+      "width_m": 9.0,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 96,
+      "segment_end": 102,
+      "limitmin": [
+        32.38093342169936,
+        11.852687881100588,
+        0
+      ],
+      "limitmax": [
+        26.133775,
+        8.228945,
+        0
+      ],
+      "domain_xy": [
+        [
+          30.62628110311014,
+          14.82765188992341
+        ],
+        [
+          34.130532638328404,
+          8.874792756877829
+        ],
+        [
+          17.235729654106397,
+          -0.2933125420575209
+        ],
+        [
+          14.280031824335392,
+          4.713866388727567
+        ]
+      ],
+      "width_m": 7.2220842430794505,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 102,
+      "segment_end": 108,
+      "limitmin": [
+        33.89876508534478,
+        5.11523093541586,
+        0
+      ],
+      "limitmax": [
+        29.32492,
+        2.4640150000000003,
+        0
+      ],
+      "domain_xy": [
+        [
+          32.429455793389145,
+          7.951689264605763
+        ],
+        [
+          35.3644552083119,
+          2.276674765499772
+        ],
+        [
+          20.658397123233357,
+          -6.809645963249606
+        ],
+        [
+          17.235729654106397,
+          -0.2933125420575209
+        ]
+      ],
+      "width_m": 5.2866818327695455,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 108,
+      "segment_end": 114,
+      "limitmin": [
+        35.75305997549903,
+        -0.6182951764750975,
+        0
+      ],
+      "limitmax": [
+        33.085885000000005,
+        -2.956095,
+        0
+      ],
+      "domain_xy": [
+        [
+          33.884230629874935,
+          1.362099616099068
+        ],
+        [
+          37.548355602138855,
+          -2.6631428515349214
+        ],
+        [
+          27.71382100133653,
+          -14.703991116695873
+        ],
+        [
+          20.658397123233357,
+          -6.809645963249606
+        ]
+      ],
+      "width_m": 3.546706974758596,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 114,
+      "segment_end": 120,
+      "limitmin": [
+        39.44017798988396,
+        -5.563724683482108,
+        0
+      ],
+      "limitmax": [
+        38.20234,
+        -7.35547,
+        0
+      ],
+      "domain_xy": [
+        [
+          36.6823807834311,
+          -3.7233934700705107
+        ],
+        [
+          42.189994388421354,
+          -7.415607954046122
+        ],
+        [
+          35.09318026907043,
+          -19.689312309189276
+        ],
+        [
+          27.71382100133653,
+          -14.703991116695873
+        ]
+      ],
+      "width_m": 2.177749794733952,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 120,
+      "segment_end": 126,
+      "limitmin": [
+        45.10509816427966,
+        -9.63147610891539,
+        0
+      ],
+      "limitmax": [
+        44.417725000000004,
+        -11.005765,
+        0
+      ],
+      "domain_xy": [
+        [
+          41.86906245895029,
+          -7.970649068863111
+        ],
+        [
+          48.33862160756756,
+          -11.297326001174445
+        ],
+        [
+          43.02590500603704,
+          -23.747815545892145
+        ],
+        [
+          35.09318026907043,
+          -19.689312309189276
+        ]
+      ],
+      "width_m": 1.5366039903405166,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 126,
+      "segment_end": 132,
+      "limitmin": [
+        52.11289706432575,
+        -12.629137418714587,
+        0
+      ],
+      "limitmax": [
+        51.725170000000006,
+        -13.89874,
+        0
+      ],
+      "domain_xy": [
+        [
+          48.25654956095739,
+          -11.489663977180772
+        ],
+        [
+          55.96481639150871,
+          -13.783110812489657
+        ],
+        [
+          53.45464309898571,
+          -26.872073811250225
+        ],
+        [
+          43.02590500603704,
+          -23.747815545892145
+        ]
+      ],
+      "width_m": 1.3274874729417405,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 132,
+      "segment_end": 138,
+      "limitmin": [
+        60.69974685185811,
+        -14.416664076455362,
+        0
+      ],
+      "limitmax": [
+        60.57834,
+        -15.61505,
+        0
+      ],
+      "domain_xy": [
+        [
+          55.94165601327575,
+          -13.903877508012869
+        ],
+        [
+          65.45688714030751,
+          -14.938833359971381
+        ],
+        [
+          65.29248137020706,
+          -28.142329841506193
+        ],
+        [
+          53.45464309898571,
+          -26.872073811250225
+        ]
+      ],
+      "width_m": 1.2045200062381838,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 138,
+      "segment_end": 144,
+      "limitmin": [
+        70.17696094915966,
+        -14.399083223670898,
+        0
+      ],
+      "limitmax": [
+        70.30544499999999,
+        -15.592185,
+        0
+      ],
+      "domain_xy": [
+        [
+          65.45683086297929,
+          -14.943353015849382
+        ],
+        [
+          74.89893058938816,
+          -13.871895514350864
+        ],
+        [
+          77.86969410611836,
+          -26.733254856491367
+        ],
+        [
+          65.29248137020706,
+          -28.142329841506193
+        ]
+      ],
+      "width_m": 1.1999999999999993,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    },
+    {
+      "segment_start": 144,
+      "segment_end": 146,
+      "limitmin": [
+        76.47822236508928,
+        -13.446056033772852,
+        0
+      ],
+      "limitmax": [
+        76.779675,
+        -14.607575,
+        0
+      ],
+      "domain_xy": [
+        [
+          74.89893058938816,
+          -13.871895514350864
+        ],
+        [
+          78.05773272070182,
+          -13.021058757519327
+        ],
+        [
+          81.71652279298178,
+          -25.703852424806737
+        ],
+        [
+          77.86969410611836,
+          -26.733254856491367
+        ]
+      ],
+      "width_m": 1.1999999999999993,
+      "redumax_s_inverse": 3.0,
+      "factor_xyz": [
+        1,
+        1,
+        0.5
+      ],
+      "shoreward_buffer_m": 1.0
+    }
+  ],
+  "normal_audit": {
+    "count": 8438296,
+    "physical_fields_unchanged": true,
+    "near_zero_floor_offsets_regularized": 28795,
+    "method": "Local tangent projection on exact sampled bed; inward wall-distance vectors; exact translated piston planes.",
+    "near_zero_offset_rule": "Only interface-coincident floor normals receive a 0.00001*dp offset; no particle fields moved."
+  },
+  "numerical_parameters": {
+    "SavePosDouble": 1,
+    "Boundary": 1,
+    "SlipMode": 1,
+    "NoPenetration": 0,
+    "StepAlgorithm": 2,
+    "Kernel": 2,
+    "ViscoTreatment": 1,
+    "Visco": 0.01,
+    "ViscoBoundFactor": 1,
+    "DensityDT": 2,
+    "DensityDTvalue": 0.1,
+    "Shifting": 0,
+    "RigidAlgorithm": 1,
+    "FtPause": 0,
+    "CoefDtMin": 0.01,
+    "DtIni": 5e-05,
+    "DtMin": 0,
+    "DtFixed": 0,
+    "DtAllParticles": 0,
+    "TimeMax": 13.0,
+    "TimeOut": 0.065,
+    "RhopOutMin": 700,
+    "RhopOutMax": 1300,
+    "MinFluidStop": 0.995
+  },
+  "pressure_initialization": "GenCase hydrostatic rhopgradient=2",
+  "lattice_origin_m": [
+    0,
+    0,
+    0.05
+  ],
+  "chamber_water_clearance_m": 0.05,
+  "boundary_formulation": "Native dynamic boundary condition (DBC); imported normals retained as provenance but unused by DBC.",
+  "estimated_native_bytes": 310809874584,
+  "limitations": [
+    "Exploratory water-only WCSPH; no resolved air phase or demonstrated convergence.",
+    "Uniform 10cm production cannot resolve spray or lip sheets below several particle spacings.",
+    "Recessed hydraulic pistons preserve reference commanded push volumes; eastern firing delays are revised. Pneumatic machinery is not resolved.",
+    "The peninsula absorber is an uncalibrated numerical momentum sink behind the breaking corridor, not a measured porous material.",
+    "Earlier breaking, two peeling lips and reduced reflection must be checked in actual pilot and production fields."
+  ]
+}

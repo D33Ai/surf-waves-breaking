@@ -1,0 +1,399 @@
+{
+  "revision": "barrel_v4",
+  "native_states": 201,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "geometry_thinning": false,
+  "variants": {
+    "desert_metallic_face_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 325216020,
+        "sha256": "73ad6c0c62c7f9fcaaad73d1af31869920ec751b38ecc0fce2d2636cb863e2a5"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 40136652,
+        "sha256": "522222dfaad6c3a433354de7797c38963a4e15750e5df2c378832c6635521502"
+      }
+    },
+    "desert_metallic_face_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 309960690,
+        "sha256": "4d3d1d5ac83155bc56e17723046cb8a0670831067df4bf067341d00f43377303"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 40065437,
+        "sha256": "df0cad8711cc1c4ecfec30f5742ffac4db781e7ae11bd35bdcb036201078bb9b"
+      }
+    },
+    "desert_metallic_elevated_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 472135199,
+        "sha256": "e1a7d43c579b0e4d7a2035c79d2e0bbe824c8a49d4c048ea41ca10a3d881ba59"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 58714898,
+        "sha256": "2600599ee0bc7518cf81b49ff7e88aa7d658af26cecf5cad6c06cc8066bf740a"
+      }
+    },
+    "desert_metallic_elevated_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 406942337,
+        "sha256": "8f18222a61e7ae9ae65db87609a45a045936cedd28230b79232875d8ee9891c1"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 51188688,
+        "sha256": "817e93de50fa47b3d114099f65ead67adb99bab1a2625f36ac1992fe00e9624b"
+      }
+    },
+    "desert_hawaii_face_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 320940779,
+        "sha256": "8e0341dce939e7dc548bbe9ee075e087a64ba303e1e93c5b571daa5ae7348aa3"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 40913762,
+        "sha256": "60d7abea0d2599ae5d665e3a97fe1383a593e284c35e0627c4d96a776a3165da"
+      }
+    },
+    "desert_hawaii_face_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 304368567,
+        "sha256": "76481095ae12790f1abfd89f560a72a7d0cbf7b337f27a55fb111a5f0f8a3d5a"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 40588570,
+        "sha256": "732efd2eea076ed9399501e47381b98b7002866abf76b2a1a5f46cc9a894aa75"
+      }
+    },
+    "desert_hawaii_elevated_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 465326932,
+        "sha256": "e35c1e080b0191f6d084febb8a3f222cf20dbd6f5cdabbc1c7844b536660d38b"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 60056122,
+        "sha256": "1d88a0ce7e4a5ae2edcdec44f0b2c46f72f68ea657d45316b3a843de7717eea9"
+      }
+    },
+    "desert_hawaii_elevated_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 400115126,
+        "sha256": "807c7fad1332524196760bd4b743429c7f1d60b8039695dee070b7122c9af97c"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 51729962,
+        "sha256": "bdad2e2325c8121ef4c1119b58153e24eb362a6f6d36e032d9a2c8cecb0733af"
+      }
+    },
+    "coast_metallic_face_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 231129224,
+        "sha256": "17d464357f9cd7c5a35bdfa1bf7fbbc31157cd6787903635414ac928e2978b75"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 31354187,
+        "sha256": "4fa4b8dc8125f5d32bb64b2cb555ea0d71e70f773c19559ae67a6a931312f1cf"
+      }
+    },
+    "coast_metallic_face_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 226508764,
+        "sha256": "4be0edb84cab936642a2a42b6cc635fd26bd5282981291d3bba56540fefd2a02"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 31728182,
+        "sha256": "0143f98ca1cd780695b7cdcae074c9481f55f60670205c21391afac231f996d6"
+      }
+    },
+    "coast_metallic_elevated_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 331781619,
+        "sha256": "e0868f039397318b4e4edc907e6736bc51c8854acb6d2f36476e46a74a70d190"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 46514961,
+        "sha256": "7a3802f6574e4ead50284abfc55776fd8e7fd570098f2496d29d95b52f6847fb"
+      }
+    },
+    "coast_metallic_elevated_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 284460547,
+        "sha256": "a6b739dc22c6ac11d2b414945741628e2d3c4f02591ee10feb71d523da8fc668"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 38761078,
+        "sha256": "cf131113dafbf198b90b1a3cd58fa3b2b8c1c8e7d2802b3c21d48d6a9cfad398"
+      }
+    },
+    "coast_hawaii_face_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 228624031,
+        "sha256": "282bcdfcdc390ac6971ea20cdcc04cc663ecf9889886d59056dec80361a3729e"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 32527730,
+        "sha256": "0fc5db59dcadd4aeb59139d6c9a284c1da79b7dc5c9d2fe782f8ebcca80c3bc8"
+      }
+    },
+    "coast_hawaii_face_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 223546240,
+        "sha256": "cda8ec666a8875bf45db292b318f6daca8d284dc6e4c1186a8bc82af95923399"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 32491761,
+        "sha256": "234093b553edaf53a41ea4793c2b277cefc14e3ec0d2622f2e012f67748d41b9"
+      }
+    },
+    "coast_hawaii_elevated_left": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 327550740,
+        "sha256": "d6f30d46a7fb83e98a3a04cb598a0e44f3a52bec13dfc4d034669a8bbc558343"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 48086056,
+        "sha256": "a2ab1d05d3e5adcd2c66a537ebda7d2d19c2dbe98f949dff54e5441a85e0a83e"
+      }
+    },
+    "coast_hawaii_elevated_right": {
+      "lossless": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 201,
+        "bytes": 280126513,
+        "sha256": "820fa4eb8386d4cddb00acc1eec6da6fbb8c270c0d420b5f2b21a21f9853c099"
+      },
+      "compatible": {
+        "decoded_frames": 201,
+        "all_frame_timestamps_sequential": true,
+        "decoded_dimensions": [
+          3840,
+          2160
+        ],
+        "pixel_identical_frames": 0,
+        "bytes": 40001209,
+        "sha256": "72cca72933d5ec94c32d7ddca9769f8ebd1a668ccc20c54ce3a6bee3730f92ca"
+      }
+    }
+  },
+  "all_3216_lossless_RGB_frames_match": true,
+  "all_32_movie_files_have_201_sequential_frames": true,
+  "all_201_source_vertex_and_index_buffers_unchanged": true,
+  "elapsed_s": 192.6
+}

@@ -1,0 +1,34 @@
+{
+  "build": "v4-hifi-embedded-dual-wave",
+  "base": "SlabLab_DeathPeak_Wedge_v3.html",
+  "baseSHA256": "9a6fa19c9e50bedf16d1898501d0f6f6e83adfdb2af4f01b340836f9efc039d7",
+  "immutableComponents": {
+    "meta": "7e64e6639e5964a44a41766c777773658519bb22881fcd6272312258d0f2d98b",
+    "wedgeMeta": "3757fbb76f997720bf4615e50b456c6b516b53e40bfd3c8b3e058245f77ba970",
+    "kernelSource": "a7e1db6d0087207f0337aa12b5e1315161412714ec7b7151d895e3383e4bd06a",
+    "recipeSource": "18607a166c56385f6d7ad2c4eea6f5e5481769c11dc28d4996acaf1e08a93dfd",
+    "poolSource": "5dfb52961991e0d12463400d75ecbdc09aacfc45f51a1526058dd935643d96d3",
+    "replay": "8aef8acdde3256447c3a7163c4a14d7a537ff437751e59b327a50039719f5654",
+    "wedgeReplay": "2ab84e766695c99a137c6eae6ff56606f35f36b10cab0c0dccf7ea6f31079cef",
+    "engineURL": "81832772ef78b44526df11b0bd86e2e3cd901b7f6f8d03eb083ebb80036d9806"
+  },
+  "changes": [
+    "Three rendering quality tiers",
+    "Seeded GPU secondary foam and spray",
+    "Static architectural reflection probe",
+    "Procedural flow-following foam shading and micro-normals",
+    "Folded-surface sample-point inspection mode"
+  ],
+  "numericalChanges": false,
+  "notPerformed": [
+    "SPH/VOF simulation",
+    "Grid refinement or convergence",
+    "Physical wave validation"
+  ],
+  "particleBudgets": {
+    "balanced": 16000,
+    "high": 48000,
+    "ultra": 96000
+  },
+  "budgetDefinition": "GPU point slots; visible particles vary by source mask, phase and occlusion. Not physical fluid particles."
+}

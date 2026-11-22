@@ -1,0 +1,100 @@
+{
+  "status": "pilot",
+  "width": 504,
+  "height": 291,
+  "cell_m": 0.4,
+  "bounds": [
+    -100.8,
+    -43.2,
+    100.8,
+    73.2
+  ],
+  "texture_bytes": 146664,
+  "frames": [
+    {
+      "part": 0,
+      "time_s": 0.0,
+      "underside_vertices": 0,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0000.bin"
+    },
+    {
+      "part": 75,
+      "time_s": 4.875058150318019,
+      "underside_vertices": 9,
+      "contact_vertices": 0,
+      "whitewash_cells": 0,
+      "sha256": "b05b17d1b3a0feec0a9644af2ddbc7dbdc627253a9966ea8579e1dc25240cbd1",
+      "file": "whitewash_0075.bin"
+    },
+    {
+      "part": 100,
+      "time_s": 6.500049057896291,
+      "underside_vertices": 1061,
+      "contact_vertices": 728,
+      "seed_cells": 346,
+      "whitewash_cells": 346,
+      "sha256": "7a993aba5fc262721fb42aeea133196bd7b7c2c165c81f957a03ed4eab21d5b8",
+      "file": "whitewash_0100.bin"
+    },
+    {
+      "part": 120,
+      "time_s": 7.800081803094412,
+      "underside_vertices": 1597,
+      "contact_vertices": 897,
+      "seed_cells": 565,
+      "whitewash_cells": 565,
+      "sha256": "49f28532bed11d2a658121f70b7a07863c495d84a2799943d09aa21e46a5676b",
+      "file": "whitewash_0120.bin"
+    },
+    {
+      "part": 150,
+      "time_s": 9.75011631746961,
+      "underside_vertices": 2917,
+      "contact_vertices": 1009,
+      "seed_cells": 528,
+      "whitewash_cells": 528,
+      "sha256": "9671611f7964e05dffdcf5f6e5f5bb31677a1bdc8cd508d174f6d16f527a132c",
+      "file": "whitewash_0150.bin"
+    },
+    {
+      "part": 180,
+      "time_s": 11.7000388239009,
+      "underside_vertices": 2792,
+      "contact_vertices": 938,
+      "seed_cells": 460,
+      "whitewash_cells": 460,
+      "sha256": "a84352f2e35a8ea1dd09e70d682db933b90b2a1d2cdf146ae14c313977b41b74",
+      "file": "whitewash_0180.bin"
+    },
+    {
+      "part": 200,
+      "time_s": 13.00006421579038,
+      "underside_vertices": 1114,
+      "contact_vertices": 283,
+      "seed_cells": 192,
+      "whitewash_cells": 192,
+      "sha256": "2565c50228650bd81706e0eb35e9bb5559c62dcaa98e3fe3a04a7039934ed8d6",
+      "file": "whitewash_0200.bin"
+    }
+  ],
+  "description": "Cosmetic whitewash seeded by proximity of fast descending underside surface to a lower upward-facing surface. Saved positions, normals and speed are read without modification. Seeds persist with a 2.4-second visual decay and 1.5 m/s shoreward visual drift. This is an appearance mask, not a simulated air/foam field.",
+  "criteria": {
+    "underside_normal_z_below": -0.3,
+    "underside_height_m": [
+      -0.05,
+      0.85
+    ],
+    "minimum_speed_m_s": 1.2,
+    "lower_surface_gap_m": [
+      0.065,
+      0.2
+    ],
+    "horizontal_proximity_m": 0.24,
+    "native_spacing_m": 0.1
+  },
+  "native_geometry_changed": false,
+  "elapsed_s": 1.2
+}

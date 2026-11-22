@@ -1,0 +1,1049 @@
+<?xml version='1.0' encoding='utf-8'?>
+<case>
+  <casedef>
+    <constantsdef>
+      <lattice bound="1" fluid="1" />
+      <gravity x="0" y="0" z="-9.81" />
+      <rhop0 value="1000" />
+      <rhopgradient value="2" />
+      <gamma value="7" />
+      <coefsound value="20" />
+      <coefh value="0.7505553499465135" />
+      <cflnumber value="0.2" />
+      <hswl value="3.5" auto="false" />
+      <speedsystem value="12" auto="false" />
+      <speedsound value="160.0" auto="false" />
+    </constantsdef>
+    <mkconfig boundcount="240" fluidcount="9" />
+    <geometry>
+      <definition dp="0.1">
+        <pointmin x="-111.0" y="-54.900000000000006" z="-4.2" />
+        <pointmax x="111.1" y="77.8" z="8.0" />
+        <pointref x="0" y="0" z="0.05" />
+      </definition>
+      <commands>
+        <mainlist>
+          <setshapemode>dp | bound</setshapemode>
+          <setdrawmode mode="full" />
+          <setmkbound mk="0" />
+          <drawfilevtk file="Floor.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="1" />
+          <drawfilevtk file="Walls.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="10" />
+          <drawfilevtk file="Piston00.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="11" />
+          <drawfilevtk file="Piston01.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="12" />
+          <drawfilevtk file="Piston02.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="13" />
+          <drawfilevtk file="Piston03.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="14" />
+          <drawfilevtk file="Piston04.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="15" />
+          <drawfilevtk file="Piston05.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="16" />
+          <drawfilevtk file="Piston06.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="17" />
+          <drawfilevtk file="Piston07.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="18" />
+          <drawfilevtk file="Piston08.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="19" />
+          <drawfilevtk file="Piston09.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="20" />
+          <drawfilevtk file="Piston10.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="21" />
+          <drawfilevtk file="Piston11.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="22" />
+          <drawfilevtk file="Piston12.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="23" />
+          <drawfilevtk file="Piston13.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="24" />
+          <drawfilevtk file="Piston14.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="25" />
+          <drawfilevtk file="Piston15.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="26" />
+          <drawfilevtk file="Piston16.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="27" />
+          <drawfilevtk file="Piston17.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="28" />
+          <drawfilevtk file="Piston18.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="29" />
+          <drawfilevtk file="Piston19.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="30" />
+          <drawfilevtk file="Piston20.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="31" />
+          <drawfilevtk file="Piston21.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="32" />
+          <drawfilevtk file="Piston22.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="33" />
+          <drawfilevtk file="Piston23.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="34" />
+          <drawfilevtk file="Piston24.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="35" />
+          <drawfilevtk file="Piston25.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="36" />
+          <drawfilevtk file="Piston26.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="37" />
+          <drawfilevtk file="Piston27.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="38" />
+          <drawfilevtk file="Piston28.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="39" />
+          <drawfilevtk file="Piston29.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="40" />
+          <drawfilevtk file="Piston30.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="41" />
+          <drawfilevtk file="Piston31.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="42" />
+          <drawfilevtk file="Piston32.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="43" />
+          <drawfilevtk file="Piston33.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="44" />
+          <drawfilevtk file="Piston34.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="45" />
+          <drawfilevtk file="Piston35.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkbound mk="46" />
+          <drawfilevtk file="Piston36.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+          <setmkfluid mk="0" />
+          <drawfilevtk file="Fluid.vtk">
+            <polyselec>points</polyselec>
+          </drawfilevtk>
+        </mainlist>
+      </commands>
+    </geometry>
+    <motion>
+      <objreal ref="10">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_00.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="11">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_01.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="12">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_02.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="13">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_03.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="14">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_04.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="15">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_05.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="16">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_06.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="17">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_07.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="18">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_08.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="19">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_09.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="20">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_10.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="21">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_11.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="22">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_12.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="23">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_13.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="24">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_14.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="25">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_15.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="26">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_16.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="27">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_17.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="28">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_18.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="29">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_19.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="30">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_20.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="31">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_21.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="32">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_22.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="33">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_23.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="34">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_24.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="35">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_25.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="36">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_26.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="37">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_27.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="38">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_28.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="39">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_29.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="40">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_30.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="41">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_31.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="42">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_32.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="43">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_33.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="44">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_34.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="45">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_35.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+      <objreal ref="46">
+        <begin mov="1" start="0" />
+        <mvfile id="1" duration="14.0">
+          <file name="Motion_36.dat" fields="4" fieldtime="0" fieldx="1" fieldy="2" fieldz="3" />
+        </mvfile>
+      </objreal>
+    </motion>
+  </casedef>
+  <execution>
+    <special>
+      <damping>
+        <dampingzone>
+          <limitmin x="-54.37150587851415" y="-34.90725489791985" z="0" />
+          <limitmax x="-53.766630000000006" y="-35.943655" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-58.364576011493035" y="-37.2065200557949" />
+            <point2 x="-50.37649451505011" y="-32.611315862881625" />
+            <point3 x="-43.08795484949891" y="-43.6166413711838" />
+            <point4 x="-52.36719988506966" y="-48.96540944205102" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-46.674338019442196" y="-29.693083490164614" z="0" />
+          <limitmax x="-45.928695000000005" y="-30.633305" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-50.37649451505011" y="-32.611315862881625" />
+            <point2 x="-42.966729714338356" y="-26.781725598160126" />
+            <point3 x="-33.911092856616406" y="-36.38565401839877" />
+            <point4 x="-43.08795484949891" y="-43.6166413711838" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-39.84122047707353" y="-23.240847806804233" z="0" />
+          <limitmax x="-38.909805" y="-24.086370000000002" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-43.00648652316703" y="-26.739561634188664" />
+            <point2 x="-36.67033754614235" y="-19.747232886302687" />
+            <point3 x="-26.191963961076915" y="-27.86985384545425" />
+            <point4 x="-33.911092856616406" y="-36.38565401839877" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-34.409728567727036" y="-15.868974855192953" z="0" />
+          <limitmax x="-33.183295" y="-16.65681" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-36.828190022542515" y="-19.624868874096688" />
+            <point2 x="-31.981684296053096" y="-12.119236636412447" />
+            <point3 x="-20.060840182508723" y="-18.364439405665543" />
+            <point4 x="-26.191963961076915" y="-27.86985384545425" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-30.81302598721262" y="-7.989770782977556" z="0" />
+          <limitmax x="-28.954954999999998" y="-8.78275" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-32.47997602669739" y="-11.858186926637288" />
+            <point2 x="-29.134426343420234" y="-4.126326405286966" />
+            <point3 x="-15.844459624172233" y="-8.592089614252894" />
+            <point4 x="-20.060840182508723" y="-18.364439405665543" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-30.0973273218932" y="-0.08726483589173717" z="0" />
+          <limitmax x="-26.496425" y="-0.8867399999999999" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-30.715905007445045" y="-3.594909782298899" />
+            <point2 x="-29.438560395921087" y="3.4114572637653113" />
+            <point3 x="-13.849648789953058" y="1.6458046926547898" />
+            <point4 x="-15.844459624172233" y="-8.592089614252894" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-30.425490424512752" y="8.049387563072585" z="0" />
+          <limitmax x="-24.874789999999997" y="6.34937" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-31.54172717723504" y="3.649669008675043" />
+            <point2 x="-29.121010530042227" y="12.391452736342453" />
+            <point3 x="-13.341205233135335" y="4.143855834792357" />
+            <point4 x="-13.849648789953058" y="1.6458046926547898" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-28.39908401085039" y="16.85787414025215" z="0" />
+          <limitmax x="-22.104815000000002" y="12.208960000000001" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-30.911030626986776" y="13.32703869114293" />
+            <point2 x="-25.737103636120075" y="20.277895440706434" />
+            <point3 x="-11.793339958979377" y="6.1853063861838535" />
+            <point4 x="-13.341205233135335" y="4.143855834792357" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-23.08639999332327" y="23.835711548960237" z="0" />
+          <limitmax x="-17.648715" y="16.66413" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-26.56355003076547" y="21.11316271036211" />
+            <point2 x="-19.515577265968748" y="26.434718598094356" />
+            <point3 x="-9.128493645375002" y="8.183458535874186" />
+            <point4 x="-11.793339958979377" y="6.1853063861838535" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-15.455759684677272" y="28.240668966917465" z="0" />
+          <limitmax x="-11.913985" y="19.966865" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-19.515577265968748" y="26.434718598094356" />
+            <point2 x="-11.350819433625382" y="29.94120999796514" />
+            <point3 x="-5.314907421832822" y="9.827340002713147" />
+            <point4 x="-9.128493645375002" y="8.183458535874186" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="-7.003604474202655" y="30.72707212871368" z="0" />
+          <limitmax x="-5.458985" y="21.86061" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-11.350819433625382" y="29.94120999796514" />
+            <point2 x="-2.634520544026011" y="31.387401463701224" />
+            <point3 x="-1.513235941298652" y="10.41735804839837" />
+            <point4 x="-5.314907421832822" y="9.827340002713147" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="1.1814438742341409" y="31.351317661246924" z="0" />
+          <limitmax x="1.0536499999999998" y="22.352225" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="-2.634520544026011" y="31.387401463701224" />
+            <point2 x="4.996824187266248" y="31.274101863205217" />
+            <point3 x="3.2805310836450023" y="10.34435418239305" />
+            <point4 x="-1.513235941298652" y="10.41735804839837" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="8.72061631438245" y="30.670932611817467" z="0" />
+          <limitmax x="7.1505849999999995" y="21.808934999999998" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="4.996824187266248" y="31.274101863205217" />
+            <point2 x="12.4306853357545" y="29.990303675888804" />
+            <point3 x="6.8521862189939995" y="9.74480176548159" />
+            <point4 x="3.2805310836450023" y="10.34435418239305" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="15.998874700798968" y="28.664094844093015" z="0" />
+          <limitmax x="12.801185" y="20.25132" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="12.4306853357545" y="29.990303675888804" />
+            <point2 x="19.53861167763357" y="27.26303086430506" />
+            <point3 x="10.260947763155238" y="8.423578847593255" />
+            <point4 x="6.8521862189939995" y="9.74480176548159" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="23.13505004741517" y="24.994150181774152" z="0" />
+          <limitmax x="18.106055" y="17.53029" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="19.53861167763357" y="27.26303086430506" />
+            <point2 x="26.63954889551379" y="22.588816047102014" />
+            <point3 x="12.663094805981618" y="6.915311937197316" />
+            <point4 x="10.260947763155238" y="8.423578847593255" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="29.46046875362173" y="19.23606063366832" z="0" />
+          <limitmax x="22.56717" y="13.449660000000002" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="26.63954889551379" y="22.588816047102014" />
+            <point2 x="32.13820113174846" y="15.763110208454325" />
+            <point3 x="14.280031824335392" y="4.713866388727567" />
+            <point4 x="12.663094805981618" y="6.915311937197316" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="32.38093342169936" y="11.852687881100588" z="0" />
+          <limitmax x="26.133775" y="8.228945" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="30.62628110311014" y="14.82765188992341" />
+            <point2 x="34.130532638328404" y="8.874792756877829" />
+            <point3 x="17.235729654106397" y="-0.2933125420575209" />
+            <point4 x="14.280031824335392" y="4.713866388727567" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="33.89876508534478" y="5.11523093541586" z="0" />
+          <limitmax x="29.32492" y="2.4640150000000003" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="32.429455793389145" y="7.951689264605763" />
+            <point2 x="35.3644552083119" y="2.276674765499772" />
+            <point3 x="20.658397123233357" y="-6.809645963249606" />
+            <point4 x="17.235729654106397" y="-0.2933125420575209" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="35.75305997549903" y="-0.6182951764750975" z="0" />
+          <limitmax x="33.085885000000005" y="-2.956095" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="33.884230629874935" y="1.362099616099068" />
+            <point2 x="37.548355602138855" y="-2.6631428515349214" />
+            <point3 x="27.71382100133653" y="-14.703991116695873" />
+            <point4 x="20.658397123233357" y="-6.809645963249606" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="39.44017798988396" y="-5.563724683482108" z="0" />
+          <limitmax x="38.20234" y="-7.35547" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="36.6823807834311" y="-3.7233934700705107" />
+            <point2 x="42.189994388421354" y="-7.415607954046122" />
+            <point3 x="35.09318026907043" y="-19.689312309189276" />
+            <point4 x="27.71382100133653" y="-14.703991116695873" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="45.10509816427966" y="-9.63147610891539" z="0" />
+          <limitmax x="44.417725000000004" y="-11.005765" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="41.86906245895029" y="-7.970649068863111" />
+            <point2 x="48.33862160756756" y="-11.297326001174445" />
+            <point3 x="43.02590500603704" y="-23.747815545892145" />
+            <point4 x="35.09318026907043" y="-19.689312309189276" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="52.11289706432575" y="-12.629137418714587" z="0" />
+          <limitmax x="51.725170000000006" y="-13.89874" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="48.25654956095739" y="-11.489663977180772" />
+            <point2 x="55.96481639150871" y="-13.783110812489657" />
+            <point3 x="53.45464309898571" y="-26.872073811250225" />
+            <point4 x="43.02590500603704" y="-23.747815545892145" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="60.69974685185811" y="-14.416664076455362" z="0" />
+          <limitmax x="60.57834" y="-15.61505" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="55.94165601327575" y="-13.903877508012869" />
+            <point2 x="65.45688714030751" y="-14.938833359971381" />
+            <point3 x="65.29248137020706" y="-28.142329841506193" />
+            <point4 x="53.45464309898571" y="-26.872073811250225" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="70.17696094915966" y="-14.399083223670898" z="0" />
+          <limitmax x="70.30544499999999" y="-15.592185" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="65.45683086297929" y="-14.943353015849382" />
+            <point2 x="74.89893058938816" y="-13.871895514350864" />
+            <point3 x="77.86969410611836" y="-26.733254856491367" />
+            <point4 x="65.29248137020706" y="-28.142329841506193" />
+          </domain>
+        </dampingzone>
+        <dampingzone>
+          <limitmin x="76.47822236508928" y="-13.446056033772852" z="0" />
+          <limitmax x="76.779675" y="-14.607575" z="0" />
+          <overlimit value="12" />
+          <redumax value="3" />
+          <factorxyz x="1" y="1" z="0.5" />
+          <domain zmin="-5" zmax="8.0">
+            <point1 x="74.89893058938816" y="-13.871895514350864" />
+            <point2 x="78.05773272070182" y="-13.021058757519327" />
+            <point3 x="81.71652279298178" y="-25.703852424806737" />
+            <point4 x="77.86969410611836" y="-26.733254856491367" />
+          </domain>
+        </dampingzone>
+      </damping>
+      <gauges>
+        <default>
+          <output value="true" />
+          <computedt value="0.02" />
+          <outputdt value="0.02" />
+        </default>
+        <swl name="west_00_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="3.096198602019412" y="54.41093087426627" z="-2.15" />
+          <point2 x="3.096198602019412" y="54.41093087426627" z="5.0" />
+        </swl>
+        <swl name="west_00_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.958262882953879" y="49.41283386266216" z="-0.9" />
+          <point2 x="2.958262882953879" y="49.41283386266216" z="5.0" />
+        </swl>
+        <swl name="west_00_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.820327163888346" y="44.41473685105806" z="-0.9" />
+          <point2 x="2.820327163888346" y="44.41473685105806" z="5.0" />
+        </swl>
+        <swl name="west_10_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-16.20354604000664" y="52.38949062913427" z="-2.1533542466541014" />
+          <point2 x="-16.20354604000664" y="52.38949062913427" z="5.0" />
+        </swl>
+        <swl name="west_10_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-14.875072577753404" y="47.5692045110611" z="-0.9011209360359264" />
+          <point2 x="-14.875072577753404" y="47.5692045110611" z="5.0" />
+        </swl>
+        <swl name="west_10_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-13.546599115500168" y="42.74891839298793" z="-0.8991203976180296" />
+          <point2 x="-13.546599115500168" y="42.74891839298793" z="5.0" />
+        </swl>
+        <swl name="west_20_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-33.56881530392175" y="43.072759873556194" z="-2.122461740147438" />
+          <point2 x="-33.56881530392175" y="43.072759873556194" z="5.0" />
+        </swl>
+        <swl name="west_20_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-30.824820839435226" y="38.89298782488329" z="-0.8849565819467357" />
+          <point2 x="-30.824820839435226" y="38.89298782488329" z="5.0" />
+        </swl>
+        <swl name="west_20_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-28.0808263749487" y="34.71321577621039" z="-0.8848771811644284" />
+          <point2 x="-28.0808263749487" y="34.71321577621039" z="5.0" />
+        </swl>
+        <swl name="west_30_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-48.09871279485862" y="23.999195549468183" z="-2.1068862558371664" />
+          <point2 x="-48.09871279485862" y="23.999195549468183" z="5.0" />
+        </swl>
+        <swl name="west_30_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-43.73275522590525" y="21.562309317799013" z="-0.8560666254716992" />
+          <point2 x="-43.73275522590525" y="21.562309317799013" z="5.0" />
+        </swl>
+        <swl name="west_30_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-39.36679765695188" y="19.125423086129835" z="-0.8550085431277338" />
+          <point2 x="-39.36679765695188" y="19.125423086129835" z="5.0" />
+        </swl>
+        <swl name="west_45_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-49.81680613990957" y="2.8641994576809964" z="-2.004665431458928" />
+          <point2 x="-49.81680613990957" y="2.8641994576809964" z="5.0" />
+        </swl>
+        <swl name="west_45_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-45.03871532553537" y="1.391159006915002" z="-0.7992049533590438" />
+          <point2 x="-45.03871532553537" y="1.391159006915002" z="5.0" />
+        </swl>
+        <swl name="west_45_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-40.26062451116117" y="-0.08188144385099161" z="-0.7982222892271748" />
+          <point2 x="-40.26062451116117" y="-0.08188144385099161" z="5.0" />
+        </swl>
+        <swl name="west_60_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-51.491685127716735" y="-5.62934474025595" z="-1.9902842103658873" />
+          <point2 x="-51.491685127716735" y="-5.62934474025595" z="5.0" />
+        </swl>
+        <swl name="west_60_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-47.33464902515667" y="-8.40766272817818" z="-0.739961779687286" />
+          <point2 x="-47.33464902515667" y="-8.40766272817818" z="5.0" />
+        </swl>
+        <swl name="west_60_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-43.17761292259661" y="-11.18598071610041" z="-1.2747848321996027" />
+          <point2 x="-43.17761292259661" y="-11.18598071610041" z="5.0" />
+        </swl>
+        <swl name="west_75_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-57.307427406409886" y="-12.754694865946234" z="-1.9521598615917193" />
+          <point2 x="-57.307427406409886" y="-12.754694865946234" z="5.0" />
+        </swl>
+        <swl name="west_75_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-54.04426522103304" y="-16.543068204455338" z="-0.7042771360271055" />
+          <point2 x="-54.04426522103304" y="-16.543068204455338" z="5.0" />
+        </swl>
+        <swl name="west_75_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-50.78110303565619" y="-20.331441542964438" z="-1.3038808089751748" />
+          <point2 x="-50.78110303565619" y="-20.331441542964438" z="5.0" />
+        </swl>
+        <swl name="west_90_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-65.81414538882336" y="-18.54334584612351" z="-2.5500000000000003" />
+          <point2 x="-65.81414538882336" y="-18.54334584612351" z="5.0" />
+        </swl>
+        <swl name="west_90_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="-63.4602548105385" y="-22.954604073144665" z="-1.9249999999999998" />
+          <point2 x="-63.4602548105385" y="-22.954604073144665" z="5.0" />
+        </swl>
+        <swl name="west_90_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="-61.10636423225365" y="-27.365862300165816" z="-1.2999999999999998" />
+          <point2 x="-61.10636423225365" y="-27.365862300165816" z="5.0" />
+        </swl>
+        <swl name="east_10_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="23.06515617051597" y="50.63787173221709" z="-2.1524229440360636" />
+          <point2 x="23.06515617051597" y="50.63787173221709" z="5.0" />
+        </swl>
+        <swl name="east_10_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="21.335171694355896" y="45.94669344608842" z="-0.9006408656529225" />
+          <point2 x="21.335171694355896" y="45.94669344608842" z="5.0" />
+        </swl>
+        <swl name="east_10_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="19.60518721819582" y="41.25551515995974" z="-0.8991233241507507" />
+          <point2 x="19.60518721819582" y="41.25551515995974" z="5.0" />
+        </swl>
+        <swl name="east_20_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="41.74873000957003" y="37.936780152038935" z="-2.1458174657585336" />
+          <point2 x="41.74873000957003" y="37.936780152038935" z="5.0" />
+        </swl>
+        <swl name="east_20_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="38.30046405707133" y="34.31608105920642" z="-0.889821820712685" />
+          <point2 x="38.30046405707133" y="34.31608105920642" z="5.0" />
+        </swl>
+        <swl name="east_20_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="34.85219810457263" y="30.6953819663739" z="-0.8837413225886125" />
+          <point2 x="34.85219810457263" y="30.6953819663739" z="5.0" />
+        </swl>
+        <swl name="east_30_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="50.445680471458076" y="22.14031681409977" z="-2.081826937393137" />
+          <point2 x="50.445680471458076" y="22.14031681409977" z="5.0" />
+        </swl>
+        <swl name="east_30_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="46.16119844901097" y="19.562873546183376" z="-0.8555321698970905" />
+          <point2 x="46.16119844901097" y="19.562873546183376" z="5.0" />
+        </swl>
+        <swl name="east_30_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="41.87671642656386" y="16.985430278266982" z="-0.8553556747948249" />
+          <point2 x="41.87671642656386" y="16.985430278266982" z="5.0" />
+        </swl>
+        <swl name="east_45_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="49.94572453754567" y="13.354927429176026" z="-1.5992421124804732" />
+          <point2 x="49.94572453754567" y="13.354927429176026" z="5.0" />
+        </swl>
+        <swl name="east_45_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="46.711228104045055" y="9.542050192538083" z="-0.8083544995627144" />
+          <point2 x="46.711228104045055" y="9.542050192538083" z="5.0" />
+        </swl>
+        <swl name="east_45_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="43.47673167054444" y="5.729172955900143" z="-0.8014956113654886" />
+          <point2 x="43.47673167054444" y="5.729172955900143" z="5.0" />
+        </swl>
+        <swl name="east_60_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="56.15241201037357" y="7.1314354269282845" z="-1.9926255938088748" />
+          <point2 x="56.15241201037357" y="7.1314354269282845" z="5.0" />
+        </swl>
+        <swl name="east_60_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="54.109175430543786" y="2.567973552556431" z="-0.7390508902742253" />
+          <point2 x="54.109175430543786" y="2.567973552556431" z="5.0" />
+        </swl>
+        <swl name="east_60_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="52.065938850714" y="-1.9954883218154222" z="-1.2766841885965055" />
+          <point2 x="52.065938850714" y="-1.9954883218154222" z="5.0" />
+        </swl>
+        <swl name="east_75_offshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="63.98323537838378" y="5.171533564081457" z="-1.9535089066280782" />
+          <point2 x="63.98323537838378" y="5.171533564081457" z="5.0" />
+        </swl>
+        <swl name="east_75_crest">
+          <pointdp coefdp="0.25" />
+          <point0 x="63.48844854231538" y="0.19607519455876243" z="-0.703369288077497" />
+          <point2 x="63.48844854231538" y="0.19607519455876243" z="5.0" />
+        </swl>
+        <swl name="east_75_inshore">
+          <pointdp coefdp="0.25" />
+          <point0 x="62.99366170624698" y="-4.779383174963931" z="-1.3034342391652645" />
+          <point2 x="62.99366170624698" y="-4.779383174963931" z="5.0" />
+        </swl>
+        <swl name="driver_01">
+          <pointdp coefdp="0.25" />
+          <point0 x="-63.73565869763078" y="41.16504799483075" z="-3.4" />
+          <point2 x="-63.73565869763078" y="41.16504799483075" z="5.0" />
+        </swl>
+        <swl name="driver_07">
+          <pointdp coefdp="0.25" />
+          <point0 x="-45.81401336523567" y="55.38495540271092" z="-3.4" />
+          <point2 x="-45.81401336523567" y="55.38495540271092" z="5.0" />
+        </swl>
+        <swl name="driver_13">
+          <pointdp coefdp="0.25" />
+          <point0 x="-24.411423032423553" y="61.81357642461257" z="-3.4" />
+          <point2 x="-24.411423032423553" y="61.81357642461257" z="5.0" />
+        </swl>
+        <swl name="driver_19">
+          <pointdp coefdp="0.25" />
+          <point0 x="-1.1901393511330824" y="62.38110802201419" z="-3.4" />
+          <point2 x="-1.1901393511330824" y="62.38110802201419" z="5.0" />
+        </swl>
+        <swl name="driver_25">
+          <pointdp coefdp="0.25" />
+          <point0 x="22.056811128248096" y="61.130934131727244" z="-3.4" />
+          <point2 x="22.056811128248096" y="61.130934131727244" z="5.0" />
+        </swl>
+        <swl name="driver_31">
+          <pointdp coefdp="0.25" />
+          <point0 x="42.79516361014231" y="53.034522883263634" z="-3.4" />
+          <point2 x="42.79516361014231" y="53.034522883263634" z="5.0" />
+        </swl>
+        <swl name="driver_37">
+          <pointdp coefdp="0.25" />
+          <point0 x="59.125851562230956" y="36.183601523103924" z="-3.4" />
+          <point2 x="59.125851562230956" y="36.183601523103924" z="5.0" />
+        </swl>
+        <swl name="nose_beach_02">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.28837968438118" y="24.421704392672957" z="-0.14999999999999988" />
+          <point2 x="2.28837968438118" y="24.421704392672957" z="5.0" />
+        </swl>
+        <swl name="nose_beach_04">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.3633493687623606" y="26.420298785345913" z="-0.3999999999999998" />
+          <point2 x="2.3633493687623606" y="26.420298785345913" z="5.0" />
+        </swl>
+        <swl name="nose_beach_08">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.513288737524721" y="30.41748757069183" z="-0.9" />
+          <point2 x="2.513288737524721" y="30.41748757069183" z="5.0" />
+        </swl>
+        <swl name="nose_beach_12">
+          <pointdp coefdp="0.25" />
+          <point0 x="2.6632281062870815" y="34.414676356037745" z="-1.4000000000000001" />
+          <point2 x="2.6632281062870815" y="34.414676356037745" z="5.0" />
+        </swl>
+      </gauges>
+    </special>
+    <parameters>
+      <parameter key="SavePosDouble" value="1" />
+      <parameter key="Boundary" value="1" />
+      <parameter key="SlipMode" value="1" />
+      <parameter key="NoPenetration" value="0" />
+      <parameter key="StepAlgorithm" value="2" />
+      <parameter key="Kernel" value="2" />
+      <parameter key="ViscoTreatment" value="1" />
+      <parameter key="Visco" value="0.01" />
+      <parameter key="ViscoBoundFactor" value="1" />
+      <parameter key="DensityDT" value="2" />
+      <parameter key="DensityDTvalue" value="0.1" />
+      <parameter key="Shifting" value="0" />
+      <parameter key="RigidAlgorithm" value="1" />
+      <parameter key="FtPause" value="0" />
+      <parameter key="CoefDtMin" value="0.01" />
+      <parameter key="DtIni" value="5e-05" />
+      <parameter key="DtMin" value="0" />
+      <parameter key="DtFixed" value="0" />
+      <parameter key="DtAllParticles" value="0" />
+      <parameter key="TimeMax" value="13.0" />
+      <parameter key="TimeOut" value="0.065" />
+      <parameter key="RhopOutMin" value="700" />
+      <parameter key="RhopOutMax" value="1300" />
+      <parameter key="MinFluidStop" value="0.995" />
+      <simulationdomain>
+        <posmin x="-111.0" y="-54.900000000000006" z="-4.2" />
+        <posmax x="111.1" y="77.8" z="8.0" />
+      </simulationdomain>
+    </parameters>
+  </execution>
+</case>

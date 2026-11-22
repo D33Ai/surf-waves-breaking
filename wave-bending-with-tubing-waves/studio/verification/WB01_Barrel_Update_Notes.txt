@@ -1,0 +1,52 @@
+WB01 BARREL PRESENTATION — REVISION 4
+October 12, 2026
+
+The new presentation makes the wave fill more of the view and separates the
+barrel opening from the illuminated lip using a deeper blue colour range.
+
+Barrel face: approximately 11 m from the target, with a 1.15 m nominal eye.
+Close oblique: approximately 14 m away, with a 2.2 m nominal eye. The eye is
+raised when nearby native surface samples require clearance. Camera targets
+follow the outboard underside of the actual saved surface and are gently eased.
+They are viewing cues, not validated surfer paths or measurements of surfability.
+Surf left stays east/+x, and surf right stays west/-x for a rider facing shore/-y.
+
+The cinematic blue spectrum follows illumination, surface orientation, elevation
+and actual sun occlusion. Navy and cobalt show shaded folds; brighter blues and
+turquoise show the illuminated face and lip. The separate native-speed view
+continues to show the recorded speed field.
+
+Barrel shadows come from the full native surface, rendered into an 8192 x 8192
+depth map on the retained workstation. No dark cavity or wave geometry is
+invented. Soft depth comparisons and a bias suppress fine shadow-map artifacts;
+these are rendering approximations, not a new optical or two-phase CFD model.
+
+Clean reflections filter only shading normals over existing connected edges.
+The edge radius is 0.26 m, the initial feature-angle threshold is 35 degrees,
+and two averaging passes are limited to a final 15-degree normal adjustment.
+The additional display normals use float16 storage. Native coordinates, native
+normals, speed and every triangle stay in their original buffers. The checkbox
+can restore original normals. Contour bumps and native splash geometry remain.
+
+The previous blended cosmetic impact-whitewash mask remains. It preserves blue
+lip and rebound details; this single-phase run has no simulated air or foam field.
+Arabian sand dunes and the coastal backdrop remain selectable, as do Metallic
+ocean blue and Hawaii tropical blue.
+
+Sixteen new 4K film variants cover two environments x two palettes x two angles
+x two surf branches. Every variant requires all 201 native states, full source
+vertices and triangles, and four-sample antialiasing. Lossless RGB files are
+checked against their original renders; compatible MP4s preserve every state but
+use lossy compression. Every-frame playback adapts pace rather than skipping.
+Orbit this state in 3D loads the same source state and matching camera profile.
+
+The source run, reef and water shape are unchanged. No solver was rerun, no
+surface positions were smoothed, and the wave was not scaled up. Original wide
+films remain as separate historical files. The current V4 studio zip contains
+the current films, scenery, reflection-normal cache, viewer and verification.
+Native water/particle buffers remain in the original source viewer archive.
+
+The compact Drive reuse package contains setup, reference code, camera tracks,
+normal-cache metadata and verification rather than the large normal cache or
+movie files. The supplied tooling can regenerate the cache from the retained
+native viewer meshes. Original workstation paths must be adjusted on another PC.

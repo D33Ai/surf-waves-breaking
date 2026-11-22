@@ -1,0 +1,622 @@
+{
+  "status": "ready",
+  "revision": "barrel_v4",
+  "native_states": 201,
+  "rendered_states": 201,
+  "variants": 16,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "renderer": "D3D12 (NVIDIA GeForce RTX 5070)",
+  "geometry_thinning": false,
+  "surroundings": [
+    "Arabian sand dunes",
+    "Coastal backdrop"
+  ],
+  "shadow_map_size": 8192,
+  "clean_shading_normals": true,
+  "scenery_changes_source_water": false,
+  "roughness": 0.26,
+  "cosmetic_normal_ripples": false,
+  "elapsed_s": 1377.0,
+  "source": "production_dp100_reef2aim",
+  "surf_convention": "Rider facing shore/native -y: left=east/+x, right=west/-x",
+  "palettes": {
+    "metallic": "Metallic ocean blue",
+    "hawaii": "Hawaii tropical blue"
+  },
+  "angles": {
+    "face": "Barrel face",
+    "elevated": "Close oblique"
+  },
+  "whitewash": "cosmetic contact mask with height/orientation/patch blend",
+  "all_saved_states_required": true,
+  "movies": {
+    "metallic": {
+      "face": {
+        "left": {
+          "lossless": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        },
+        "right": {
+          "lossless": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        }
+      },
+      "elevated": {
+        "left": {
+          "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        },
+        "right": {
+          "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        }
+      }
+    },
+    "hawaii": {
+      "face": {
+        "left": {
+          "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        },
+        "right": {
+          "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        }
+      },
+      "elevated": {
+        "left": {
+          "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        },
+        "right": {
+          "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.webm",
+          "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.mp4",
+          "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.png",
+          "frames": 201,
+          "width": 3840,
+          "height": 2160,
+          "fps": 15.384539389972574,
+          "duration_s": 13.06506453686933,
+          "keyframe_interval": 8,
+          "ultra": {
+            "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.webm",
+            "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.mp4",
+            "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.png",
+            "frames": 201,
+            "width": 3840,
+            "height": 2160,
+            "fps": 15.384539389972574,
+            "duration_s": 13.06506453686933,
+            "keyframe_interval": 8
+          }
+        }
+      }
+    }
+  },
+  "environments": {
+    "desert": {
+      "label": "Arabian sand dunes",
+      "movies": {
+        "metallic": {
+          "face": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Metallic_Face_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Metallic_Face_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Metallic_Face_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Metallic_Face_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          },
+          "elevated": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          }
+        },
+        "hawaii": {
+          "face": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Hawaii_Face_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Hawaii_Face_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Hawaii_Face_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Hawaii_Face_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          },
+          "elevated": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Desert_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          }
+        }
+      }
+    },
+    "coast": {
+      "label": "Coastal backdrop",
+      "movies": {
+        "metallic": {
+          "face": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Metallic_Face_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Metallic_Face_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Metallic_Face_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Metallic_Face_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Metallic_Face_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Metallic_Face_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Metallic_Face_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Metallic_Face_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Metallic_Face_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Metallic_Face_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Metallic_Face_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Metallic_Face_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          },
+          "elevated": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Metallic_Elevated_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Metallic_Elevated_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          }
+        },
+        "hawaii": {
+          "face": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Hawaii_Face_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Hawaii_Face_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Hawaii_Face_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Hawaii_Face_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Hawaii_Face_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Hawaii_Face_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Hawaii_Face_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Hawaii_Face_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          },
+          "elevated": {
+            "left": {
+              "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Left_Hawaii_Elevated_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            },
+            "right": {
+              "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_4K_r4.webm",
+              "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_4K_r4.mp4",
+              "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_4K_r4.png",
+              "frames": 201,
+              "width": 3840,
+              "height": 2160,
+              "fps": 15.384539389972574,
+              "duration_s": 13.06506453686933,
+              "keyframe_interval": 8,
+              "ultra": {
+                "lossless": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_Ultra_4K_r5.webm",
+                "compatible": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_Ultra_4K_r5.mp4",
+                "poster": "/media/WB01_Surf_Right_Hawaii_Elevated_Coast_Ultra_4K_r5.png",
+                "frames": 201,
+                "width": 3840,
+                "height": 2160,
+                "fps": 15.384539389972574,
+                "duration_s": 13.06506453686933,
+                "keyframe_interval": 8
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "default_environment": "desert",
+  "lossless_verification": "All 3216 decoded RGB frames match their original renders exactly; all 32 files contain every saved state with sequential timestamps.",
+  "ultra_status": "ready",
+  "ultra_revision": "ultra_v5",
+  "surface_finishes": {
+    "cinematic": "Cinematic sheen",
+    "ultra": "Ultra shiny metallic"
+  },
+  "ultra_verification": "All 3216 decoded RGB frames match their original renders exactly; all 32 files contain every saved state with sequential timestamps."
+}
