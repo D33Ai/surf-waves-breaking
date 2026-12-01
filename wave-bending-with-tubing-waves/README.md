@@ -1,6 +1,6 @@
-# Artificial Surfing Waves: 35M Fluid Particle 3D SPH CFD. Linear & Nonlinear Bathymetries with hollow tubing Waves. Early Research and Development with AI assisted Ultra-Complex CFD run.
+# Artificial Surfing Waves: 35M Fluid Particle 3D SPH CFD. Linear & Nonlinear Bathymetric Profiles with Hollow tubing Waves. Early Research and Development into AI assisted Ultra-Complex Computational Fluid Dynamics CFD run.
 
-Completed native 3D SPH research case, published with source inputs, numerical evidence, a cinematic viewer and a separate full-resolution surface sample.
+We understand the lack of publicly available research on artificial waves, our intent is to change that. The following covers the completed native 3D SPH research case, published with source inputs, numerical evidence, a cinematic viewer and a separate full-resolution surface sample.
 
 See the [repository README](../README.md) for installation and model boundaries.
 
