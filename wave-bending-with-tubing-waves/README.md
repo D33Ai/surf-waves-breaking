@@ -1,4 +1,4 @@
-# Wave Bending with Tubing Waves
+# Artificial Surfing Waves: 35M Fluid Particle 3D SPH CFD. Linear & Nonlinear Bathymetries with hollow tubing Waves. Early Research and Development with AI assisted Ultra-Complex CFD run.
 
 Completed native 3D SPH research case, published with source inputs, numerical evidence, a cinematic viewer and a separate full-resolution surface sample.
 
